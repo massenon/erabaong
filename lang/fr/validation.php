@@ -1,0 +1,63 @@
+<?php
+
+// Messages de validation en français (Laravel ne fournit aucun fichier de langue par défaut).
+return [
+    'accepted' => 'Le champ :attribute doit être accepté.',
+    'array' => 'Le champ :attribute doit être une liste.',
+    'between' => [
+        'numeric' => 'Le champ :attribute doit être compris entre :min et :max.',
+        'file' => 'Le fichier :attribute doit peser entre :min et :max Ko.',
+        'string' => 'Le champ :attribute doit contenir entre :min et :max caractères.',
+    ],
+    'boolean' => 'Le champ :attribute doit être vrai ou faux.',
+    'confirmed' => 'La confirmation du champ :attribute ne correspond pas.',
+    'date' => 'Le champ :attribute n\'est pas une date valide.',
+    'email' => 'Le champ :attribute doit être une adresse e-mail valide.',
+    'exists' => 'La valeur choisie pour :attribute est invalide.',
+    'file' => 'Le champ :attribute doit être un fichier.',
+    'filled' => 'Le champ :attribute doit avoir une valeur.',
+    'image' => 'Le fichier :attribute doit être une image.',
+    'in' => 'La valeur choisie pour :attribute est invalide.',
+    'integer' => 'Le champ :attribute doit être un nombre entier.',
+    'max' => [
+        'numeric' => 'Le champ :attribute ne peut pas dépasser :max.',
+        'file' => 'Le fichier :attribute ne peut pas dépasser :max Ko.',
+        'string' => 'Le champ :attribute ne peut pas dépasser :max caractères.',
+        'array' => 'Le champ :attribute ne peut pas contenir plus de :max éléments.',
+    ],
+    'mimes' => 'Le fichier :attribute doit être de type : :values.',
+    'mimetypes' => 'Le fichier :attribute doit être de type : :values.',
+    'min' => [
+        'numeric' => 'Le champ :attribute doit être au moins :min.',
+        'file' => 'Le fichier :attribute doit peser au moins :min Ko.',
+        'string' => 'Le champ :attribute doit contenir au moins :min caractères.',
+        'array' => 'Le champ :attribute doit contenir au moins :min éléments.',
+    ],
+    'not_in' => 'La valeur choisie pour :attribute est invalide.',
+    'numeric' => 'Le champ :attribute doit être un nombre.',
+    'regex' => 'Le format du champ :attribute est invalide.',
+    'required' => 'Le champ :attribute est obligatoire.',
+    'required_if' => 'Le champ :attribute est obligatoire lorsque :other vaut :value.',
+    'required_with' => 'Le champ :attribute est obligatoire lorsque :values est présent.',
+    'same' => 'Les champs :attribute et :other doivent être identiques.',
+    'size' => [
+        'numeric' => 'Le champ :attribute doit valoir :size.',
+        'file' => 'Le fichier :attribute doit peser :size Ko.',
+        'string' => 'Le champ :attribute doit contenir :size caractères.',
+    ],
+    'string' => 'Le champ :attribute doit être un texte.',
+    'unique' => 'La valeur de :attribute est déjà utilisée.',
+    'url' => 'Le champ :attribute doit être une adresse web valide.',
+    'password' => [
+        'letters' => 'Le champ :attribute doit contenir au moins une lettre.',
+        'mixed' => 'Le champ :attribute doit contenir une majuscule et une minuscule.',
+        'numbers' => 'Le champ :attribute doit contenir au moins un chiffre.',
+        'symbols' => 'Le champ :attribute doit contenir au moins un symbole.',
+    ],
+    'custom' => [],
+    'attributes' => [
+        'name' => 'nom', 'email' => 'e-mail', 'phone' => 'téléphone', 'message' => 'message',
+        'subject' => 'sujet', 'password' => 'mot de passe', 'title' => 'titre', 'content' => 'contenu',
+        'newsletter_email' => 'adresse e-mail',
+    ],
+];
