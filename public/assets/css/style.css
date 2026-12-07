@@ -9422,3 +9422,49 @@ iframe {
     justify-content: center;
   }
 }
+
+/* Header entre 1200 et 1399 px : trop de blocs pour la largeur (le logo était écrasé et le bloc
+   « Besoin d'aide ? » dépassait du conteneur). Le logo garde sa taille, le reste se compacte. */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .header-layout1 .navbar-brand {
+    flex-shrink: 0;
+  }
+  .header-layout1 .navbar-brand img {
+    width: 140px;
+    height: auto;
+    max-height: 50px;
+    object-fit: contain;
+  }
+  .header-layout1 .navbar .navbar-nav > .nav-item {
+    margin-right: 14px;
+  }
+  .header-layout1 .contact-area {
+    padding: 0 24px;
+  }
+  .header-layout1 .contact-area .contact-icon,
+  .header-layout1 .contact-area .contact-phone .color-gray {
+    display: none; /* icône décorative et libellé : on garde seulement le numéro */
+  }
+}
+@media (min-width: 1200px) and (max-width: 1299.98px) {
+  .header-layout1 .contact-area .contact-phone {
+    display: none !important; /* le numéro reste disponible dans le pied de page et la page Contact */
+  }
+  .header-layout1 .contact-area .btn-contact {
+    margin-right: 0 !important;
+  }
+}
+@media (min-width: 1400px) and (max-width: 1439.98px) {
+  .header-layout1 .navbar-brand {
+    flex-shrink: 0;
+  }
+  .header-layout1 .navbar-brand img {
+    width: 140px;
+    height: auto;
+    max-height: 50px;
+    object-fit: contain;
+  }
+  .header-layout1 .navbar .navbar-nav > .nav-item {
+    margin-right: 14px;
+  }
+}
