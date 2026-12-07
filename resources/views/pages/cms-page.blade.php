@@ -8,7 +8,7 @@
 
 @section('content')
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/1.jpg') }}" alt="" role="presentation"></div>
+      <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/1.webp') }}" alt="" role="presentation"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-8 offset-xl-2">

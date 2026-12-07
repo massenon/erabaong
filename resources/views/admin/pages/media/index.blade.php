@@ -7,7 +7,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Médiathèque</h4>
+            <h2 class="fs-18 fw-semibold m-0">Médiathèque</h2>
             <small class="text-muted">
                 {{ $media->total() }} fichier(s) · {{ number_format($totalSize / 1048576, 1, ',', ' ') }} Mo
                 @if($savedBytes > 0) · {{ number_format($savedBytes / 1048576, 1, ',', ' ') }} Mo économisés par la compression @endif

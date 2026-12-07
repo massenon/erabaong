@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/5.jpg') }}" alt="Communauté d'initiés ERABA partageant un moment de joie" title="Communauté d'initiés ERABA partageant un moment de joie"></div>
+      <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Communauté d'initiés ERABA partageant un moment de joie" title="Communauté d'initiés ERABA partageant un moment de joie"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
@@ -25,7 +25,7 @@
                 <span> Partager votre Histoire </span>
               </a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Témoignages</li>
@@ -44,8 +44,8 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
             <div class="heading-layout2 text-center px-xl-5 mb-50">
-              <h2 class="heading-subtitle">La Preuve par la Transformation</h2>
-              <h3 class="heading-title">Ils ont fait confiance à ERABA. Leurs vies ont changé.</h3>
+              <p class="heading-subtitle">La Preuve par la Transformation</p>
+              <h2 class="heading-title">Ils ont fait confiance à ERABA. Leurs vies ont changé.</h2>
             </div><!-- /heading -->
           </div><!-- /.col-xl-6 -->
         </div><!-- /.row -->
@@ -59,7 +59,7 @@
                 <div class="testimonial-rating"><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i></div>
                 <h3 class="testimonial-title">"J'étais perdu dans les difficultés financières. Les 16 principes m'ont ouvert les yeux. Aujourd'hui, mon commerce prospère et j'ai retrouvé la paix intérieure. ERABA m'a sauvé."</h3>
                 <div class="testimonial-meta d-flex align-items-center">
-                  <div class="testimonial-thmb"><img src="{{ asset('assets/images/testimonials/thumbs/1.jpg') }}" alt="Photo de Jean-C." title="Photo de Jean-C." loading="lazy" decoding="async"></div>
+                  <div class="testimonial-thmb"><img width="60" height="60" src="{{ asset('assets/images/testimonials/thumbs/1.webp') }}" alt="Photo de Jean-C." title="Photo de Jean-C." loading="lazy" decoding="async"></div>
                   <div><h4 class="testimonial-meta-title">Jean-C.</h4><p class="testimonial-meta-desc">Cotonou, Bénin</p></div>
                 </div>
               </div>
@@ -69,7 +69,7 @@
                 <div class="testimonial-rating"><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i></div>
                 <h3 class="testimonial-title">"Après mon divorce, je pensais ma vie finie. Le rituel à l'étang de SOCLOGBO a été une renaissance. J'ai laissé mon passé derrière moi et j'ai rencontré l'amour à nouveau."</h3>
                 <div class="testimonial-meta d-flex align-items-center">
-                  <div class="testimonial-thmb"><img src="{{ asset('assets/images/testimonials/thumbs/2.jpg') }}" alt="Photo de Amélie D." title="Photo de Amélie D." loading="lazy" decoding="async"></div>
+                  <div class="testimonial-thmb"><img width="80" height="76" src="{{ asset('assets/images/testimonials/thumbs/2.webp') }}" alt="Photo de Amélie D." title="Photo de Amélie D." loading="lazy" decoding="async"></div>
                   <div><h4 class="testimonial-meta-title">Amélie D.</h4><p class="testimonial-meta-desc">Paris, France</p></div>
                 </div>
               </div>
@@ -88,13 +88,13 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-7 col-xl-6 order-2 order-xl-1">
             <div class="banner-img">
-              <img src="{{ asset('assets/images/banners/10.jpg') }}" alt="Personne écrivant son histoire de transformation avec gratitude" class="w-100" title="Personne écrivant son histoire de transformation avec gratitude" loading="lazy" decoding="async">
+              <img width="499" height="546" src="{{ asset('assets/images/banners/10.webp') }}" alt="Personne écrivant son histoire de transformation avec gratitude" class="w-100" title="Personne écrivant son histoire de transformation avec gratitude" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="col-sm-12 col-md-12 col-lg-5 col-xl-6 order-1 order-xl-2">
             <div class="heading heading-layout2 mb-50">
-              <h2 class="heading-subtitle">Votre Histoire Compte</h2>
-              <h3 class="heading-title">Partagez Votre Propre Transformation</h3>
+              <p class="heading-subtitle">Votre Histoire Compte</p>
+              <h2 class="heading-title">Partagez Votre Propre Transformation</h2>
             </div>
             <div class="banner-text">
               <div class="banner-text-inner">

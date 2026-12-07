@@ -5,8 +5,7 @@
     <title>Erreur 403 | Forbidden Error</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- App favicon -->
-    <link rel="shortcut icon" href="{{ asset('admin-assets/images/favicon.ico') }}">
+    @include('layouts.partials.favicon')
     <!-- App css -->
     <link href="{{ asset('admin-assets/css/app.min.css') }}" rel="stylesheet" type="text/css" id="app-style" />
     <!-- Icons -->

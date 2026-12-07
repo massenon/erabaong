@@ -3,7 +3,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Commandes de la Boutique</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Commandes de la Boutique</h2></div>
     <div class="card">
         <div class="card-body">
             <div class="table-responsive">

@@ -11,7 +11,7 @@
                     <div class="auth-brand">
                         <a class='logo logo-dark' href='/'>
                             <span class="logo-lg">
-                                <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" alt="ERABA Logo" height="24">
+                                <img width="480" height="150" src="{{ asset('assets/images/logo/eraba-logo.png') }}" alt="ERABA Logo">
                             </span>
                         </a>
                     </div>

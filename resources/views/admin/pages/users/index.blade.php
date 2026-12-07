@@ -5,7 +5,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Gestion des Administrateurs</h4>
+        <h2 class="fs-18 fw-semibold m-0">Gestion des Administrateurs</h2>
         <a href="{{ route('admin.users.create') }}" class="btn btn-primary"><i class="mdi mdi-plus"></i> Ajouter un Administrateur</a>
     </div>
 
@@ -19,7 +19,7 @@
                     <form action="{{ route('admin.users.index') }}" method="GET">
                         <div class="input-group">
                             <input type="text" name="q" class="form-control" placeholder="Rechercher par nom ou email..." value="{{ request()->get('q') }}">
-                            <button class="btn btn-primary" type="submit"><i class="mdi mdi-magnify"></i></button>
+                            <button class="btn btn-primary" type="submit" aria-label="Rechercher"><i class="mdi mdi-magnify" aria-hidden="true"></i></button>
                         </div>
                     </form>
                 </div>

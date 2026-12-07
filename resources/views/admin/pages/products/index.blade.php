@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Produits de la Boutique</h4>
+        <h2 class="fs-18 fw-semibold m-0">Produits de la Boutique</h2>
         <a href="{{ route('admin.products.create') }}" class="btn btn-primary"><i class="mdi mdi-plus"></i> Ajouter un produit</a>
     </div>
 

@@ -15,7 +15,7 @@
                 {{-- Si l'utilisateur a choisi le paiement manuel, on affiche les instructions --}}
                 @if($order->payment_method == 'manual' && !empty($manualInstructions))
                 <div class="alert alert-info">
-                    <h5>Instructions pour le paiement manuel :</h5>
+                    <h3 class="hs-5">Instructions pour le paiement manuel :</h3>
                     <p class="mb-0">{!! nl2br(e($manualInstructions)) !!}</p>
                 </div>
                 @endif

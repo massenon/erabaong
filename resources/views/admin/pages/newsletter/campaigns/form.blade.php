@@ -5,7 +5,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex align-items-center justify-content-between">
-        <h4 class="fs-18 fw-semibold m-0">{{ $campaign->exists ? 'Modifier la campagne' : 'Nouvelle campagne' }}</h4>
+        <h2 class="fs-18 fw-semibold m-0">{{ $campaign->exists ? 'Modifier la campagne' : 'Nouvelle campagne' }}</h2>
         <a href="{{ route('admin.campaigns.index') }}" class="btn btn-light btn-sm">Retour</a>
     </div>
 

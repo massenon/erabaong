@@ -9,13 +9,13 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/shop.jpg') }}" alt="Boutique spirituelle ERABA" title="Boutique spirituelle ERABA"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Boutique spirituelle ERABA" title="Boutique spirituelle ERABA"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Boutique Spirituelle</h1>
             <p class="pagetitle-desc">Objets Sacrés et Livres de Sagesse pour accompagner votre cheminement.</p>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Boutique</li>
@@ -55,7 +55,7 @@
                       @if($product->image)
                           <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}" loading="lazy" title="{{ $product->name }}">
                       @else
-                          <img src="{{ asset('assets/images/products/1.jpg') }}" alt="{{ $product->name }}" loading="lazy" title="{{ $product->name }}">
+                          <img width="130" height="167" loading="lazy" decoding="async" src="{{ asset('assets/images/products/1.webp') }}" alt="{{ $product->name }}" title="{{ $product->name }}">
                       @endif
                     </a>
                     <div class="product-action">
@@ -70,7 +70,7 @@
                     </div>
                   </div>
                   <div class="product-info">
-                    <h4 class="product-title"><a href="{{ route('products.show', $product->slug) }}">{{ $product->name }}</a></h4>
+                    <h2 class="product-title"><a href="{{ route('products.show', $product->slug) }}">{{ $product->name }}</a></h2>
                     <span class="product-price">{{ number_format($product->price, 2, ',', ' ') }} €</span>
                   </div>
                 </div>
@@ -78,7 +78,7 @@
               @empty
                 <div class="col-12">
                     <div class="alert alert-info text-center py-5">
-                        <h4>La boutique est vide pour le moment.</h4>
+                        <h2 class="hs-4">La boutique est vide pour le moment.</h2>
                         <p>Revenez bientôt pour découvrir nos objets sacrés et nos livres de sagesse.</p>
                     </div>
                 </div>
@@ -98,14 +98,14 @@
           </div><!-- /.col-lg-9 -->
 
           <div class="col-sm-12 col-md-4 col-lg-3">
-            <aside class="sidebar-layout2 has-marign-start">
+            <div class="sidebar-layout2 has-marign-start">
               @php
                 // On récupère les catégories qui ont au moins un produit
                 $categories = \App\Models\ProductCategory::whereHas('products')->withCount('products')->get();
               @endphp
               @if($categories->isNotEmpty())
               <div class="widget widget-categories-layout2">
-                <h5 class="widget-title">Catégories</h5>
+                <h2 class="widget-title hs-4">Catégories</h2>
                 <div class="widget-content">
                   <ul class="list-unstyled mb-0">
                     @foreach($categories as $category)
@@ -119,7 +119,7 @@
               
               {{-- ... (les autres widgets de la sidebar peuvent être ajoutés ici) ... --}}
               
-            </aside>
+            </div>
           </div>
         </div>
       </div>

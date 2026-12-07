@@ -9,7 +9,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3">
-        <h4 class="fs-18 fw-semibold m-0">Journal d'activité</h4>
+        <h2 class="fs-18 fw-semibold m-0">Journal d'activité</h2>
         <small class="text-muted">Historique des modifications faites dans l'administration. Conservé 12 mois. Les connexions sont dans <a href="{{ route('admin.login-logs.index') }}">Journal des connexions</a>.</small>
     </div>
 

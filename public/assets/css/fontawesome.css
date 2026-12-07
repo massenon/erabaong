@@ -1,0 +1,49 @@
+/* Font Awesome 5 Free (sous-ensemble auto-hébergé : uniquement les icônes utilisées par le site) */
+@font-face{font-family:"Font Awesome 5 Free";font-style:normal;font-weight:900;font-display:swap;src:url(../fonts/web/fa-solid-900.woff2) format("woff2")}
+@font-face{font-family:"Font Awesome 5 Brands";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/web/fa-brands-400.woff2) format("woff2")}
+.fa,.fas,.far,.fab{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:inline-block;font-style:normal;font-variant:normal;text-rendering:auto;line-height:1}
+.fa,.fas{font-family:"Font Awesome 5 Free";font-weight:900}
+.far{font-family:"Font Awesome 5 Free";font-weight:400}
+.fab{font-family:"Font Awesome 5 Brands";font-weight:400}
+.fa-2x{font-size:2em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}
+.fa-spin{animation:fa-spin 2s linear infinite}
+@keyframes fa-spin{to{transform:rotate(360deg)}}
+.fa-balance-scale:before{content:"\f24e"}
+.fa-book-open:before{content:"\f518"}
+.fa-building:before{content:"\f1ad"}
+.fa-bullhorn:before{content:"\f0a1"}
+.fa-calendar-alt:before{content:"\f073"}
+.fa-cc-mastercard:before{content:"\f1f1"}
+.fa-cc-paypal:before{content:"\f1f4"}
+.fa-cc-visa:before{content:"\f1f0"}
+.fa-check-circle:before{content:"\f058"}
+.fa-comments:before{content:"\f086"}
+.fa-donate:before{content:"\f4b9"}
+.fa-facebook-f:before{content:"\f39e"}
+.fa-globe-africa:before{content:"\f57c"}
+.fa-hands:before{content:"\f4c2"}
+.fa-hands-helping:before{content:"\f4c4"}
+.fa-heart:before{content:"\f004"}
+.fa-key:before{content:"\f084"}
+.fa-landmark:before{content:"\f66f"}
+.fa-leaf:before{content:"\f06c"}
+.fa-lightbulb:before{content:"\f0eb"}
+.fa-list-ol:before{content:"\f0cb"}
+.fa-map-marked-alt:before{content:"\f5a0"}
+.fa-play:before{content:"\f04b"}
+.fa-plus:before{content:"\f067"}
+.fa-question-circle:before{content:"\f059"}
+.fa-retweet:before{content:"\f079"}
+.fa-seedling:before{content:"\f4d8"}
+.fa-shield-alt:before{content:"\f3ed"}
+.fa-shopping-basket:before{content:"\f291"}
+.fa-star:before{content:"\f005"}
+.fa-sync-alt:before{content:"\f2f1"}
+.fa-times:before{content:"\f00d"}
+.fa-times-circle:before{content:"\f057"}
+.fa-tint:before{content:"\f043"}
+.fa-twitter:before{content:"\f099"}
+.fa-users:before{content:"\f0c0"}
+.fa-wave-square:before{content:"\f83e"}
+.fa-youtube:before{content:"\f167"}
+.fa-spinner:before{content:"\f110"}

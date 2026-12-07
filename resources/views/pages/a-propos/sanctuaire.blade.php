@@ -9,13 +9,13 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/12.jpg') }}" alt="Vue panoramique du Sanctuaire SOCLOGBO" title="Vue panoramique du Sanctuaire SOCLOGBO"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/12.jpg') }}" alt="Vue panoramique du Sanctuaire SOCLOGBO" title="Vue panoramique du Sanctuaire SOCLOGBO"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Le Sanctuaire SOCLOGBO</h1>
             <p class="pagetitle-desc">Le cœur battant d'ERABA. Un lieu de pouvoir et un héritage ancestral où la nature offre ses bénédictions pour la protection, la purification et l'abondance.</p>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Le Sanctuaire SOCLOGBO</li>
@@ -34,8 +34,8 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
             <div class="heading-layout2 text-center px-xl-5 mb-50">
-              <h2 class="heading-subtitle">Un Lieu, Trois Sources de Bénédictions</h2>
-              <h3 class="heading-title">Chaque élément du sanctuaire possède un pouvoir unique et une mission sacrée.</h3>
+              <p class="heading-subtitle">Un Lieu, Trois Sources de Bénédictions</p>
+              <h2 class="heading-title">Chaque élément du sanctuaire possède un pouvoir unique et une mission sacrée.</h2>
             </div><!-- /heading -->
           </div><!-- /.col-lg-8 -->
         </div><!-- /.row -->
@@ -43,11 +43,11 @@
           <!-- Trésor #1 : La Roche Mystique -->
           <div class="pricing-item d-flex">
             <div class="pricing-img">
-              <div class="bg-img"><img src="{{ asset('assets/images/banners/13.jpg') }}" alt="La roche mystique de SOCLOGBO, symbole de protection" title="La roche mystique de SOCLOGBO, symbole de protection"></div>
+              <div class="bg-img"><img width="598" height="448" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/13.webp') }}" alt="La roche mystique de SOCLOGBO, symbole de protection" title="La roche mystique de SOCLOGBO, symbole de protection"></div>
             </div>
             <div class="pricing-widget">
               <div class="pricing-body">
-                <h4 class="pricing-title">La Roche Mystique Protectrice</h4>
+                <h3 class="pricing-title">La Roche Mystique Protectrice</h3>
                 <p class="pricing-desc">Incarnation de la divinité SOCLOGBO, cette roche n'est pas inerte. Elle est une gardienne qui a servi de refuge au peuple de Danhomey, utilisant sa force pour repousser les adversaires.</p>
                 <ul class="features-list-layout2 list-unstyled mb-30">
                   <li class="feature-item"><h4 class="feature-title mb-0">Protection Divine</h4></li>
@@ -62,7 +62,7 @@
           <!-- Trésor #2 : Le Palmier d'Abondance -->
           <div class="pricing-item d-flex palmier" id="palmier">
             <div class="pricing-img">
-              <div class="bg-img"><img src="{{ asset('assets/images/banners/14.jpg') }}" alt="Le palmier sacré poussant sur la roche, symbole d'abondance" title="Le palmier sacré poussant sur la roche, symbole d'abondance"></div>
+              <div class="bg-img"><img width="840" height="629" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/14.webp') }}" alt="Le palmier sacré poussant sur la roche, symbole d'abondance" title="Le palmier sacré poussant sur la roche, symbole d'abondance"></div>
             </div>
             <div class="pricing-widget">
               <div class="pricing-body">
@@ -81,7 +81,7 @@
           <!-- Trésor #3 : L'Étang de Purification -->
           <div class="pricing-item d-flex etang" id="etang">
             <div class="pricing-img">
-              <div class="bg-img"><img src="{{ asset('assets/images/banners/15.jpg') }}" alt="L'étang d'eau froide, source de purification et de prospérité" title="L'étang d'eau froide, source de purification et de prospérité"></div>
+              <div class="bg-img"><img width="840" height="629" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/15.webp') }}" alt="L'étang d'eau froide, source de purification et de prospérité" title="L'étang d'eau froide, source de purification et de prospérité"></div>
             </div>
             <div class="pricing-widget">
               <div class="pricing-body">

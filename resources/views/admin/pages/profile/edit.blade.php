@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3">
-        <h4 class="fs-18 fw-semibold m-0">Profil de l'Administrateur</h4>
+        <h2 class="fs-18 fw-semibold m-0">Profil de l'Administrateur</h2>
     </div>
 
     <div class="row">
@@ -12,7 +12,7 @@
             <!-- Formulaire de mise à jour des informations du profil -->
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-4">Informations du Profil</h5>
+                    <h3 class="card-title mb-4 fs-16">Informations du Profil</h3>
                     <p class="card-subtitle mb-4">Mettez à jour les informations de profil et l'adresse e-mail de votre compte.</p>
 
                     <form method="post" action="{{ route('profile.update') }}">
@@ -46,7 +46,7 @@
             <!-- Formulaire de mise à jour du mot de passe -->
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-4">Mettre à Jour le Mot de Passe</h5>
+                    <h3 class="card-title mb-4 fs-16">Mettre à Jour le Mot de Passe</h3>
                     <p class="card-subtitle mb-4">Assurez-vous que votre compte utilise un mot de passe long et aléatoire pour rester sécurisé.</p>
 
                     <form method="post" action="{{ route('password.update') }}">
@@ -87,7 +87,7 @@
             <!-- Section de suppression du compte -->
             <div class="card">
                  <div class="card-body">
-                    <h5 class="card-title text-danger mb-4">Supprimer le Compte</h5>
+                    <h3 class="card-title text-danger mb-4 fs-16">Supprimer le Compte</h3>
                     <p class="card-subtitle mb-4">Une fois votre compte supprimé, toutes ses ressources et données seront définitivement effacées. Avant de supprimer votre compte, veuillez télécharger toutes les données ou informations que vous souhaitez conserver.</p>
 
                     <!-- Vous pouvez utiliser un Modal Bootstrap pour la confirmation -->

@@ -9,12 +9,12 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/2.jpg') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
+      <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/2.webp') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Politique de Confidentialité</h1>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Politique de Confidentialité</li>
@@ -37,7 +37,7 @@
             </div>
             
             <div class="text-block">
-              <h4 class="text-block-title">1. Collecte des données personnelles</h4>
+              <h2 class="text-block-title">1. Collecte des données personnelles</h2>
               <p class="text-block-desc">Nous collectons les données que vous nous transmettez volontairement via nos formulaires, notamment :</p>
               <ul class="list-items list-items-layout2 list-unstyled">
                   <li>Formulaire "Devenir Initié" : nom, prénom, email, téléphone, votre quête et message.</li>
@@ -48,7 +48,7 @@
             </div>
 
             <div class="text-block">
-              <h4 class="text-block-title">2. Utilisation de vos données</h4>
+              <h3 class="text-block-title">2. Utilisation de vos données</h3>
               <p class="text-block-desc">Vos données sont utilisées exclusivement pour :</p>
                <ul class="list-items list-items-layout2 list-unstyled">
                   <li>Répondre à vos demandes et vous recontacter.</li>

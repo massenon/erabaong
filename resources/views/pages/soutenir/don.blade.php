@@ -9,13 +9,13 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-        <div class="bg-img"><img src="{{ asset('assets/images/page-titles/5.jpg') }}" alt="Mains tenant avec soin une jeune plante symbolisant le don et la croissance" title="Mains tenant avec soin une jeune plante symbolisant le don et la croissance"></div>
+        <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Mains tenant avec soin une jeune plante symbolisant le don et la croissance" title="Mains tenant avec soin une jeune plante symbolisant le don et la croissance"></div>
         <div class="container">
           <div class="row">
             <div class="col-12 col-xl-6 offset-xl-3">
               <h1 class="pagetitle-heading">Votre Don, une Bénédiction pour l'Avenir</h1>
               <p class="pagetitle-desc">Chaque contribution, petite ou grande, est une pierre ajoutée à l'édifice d'ERABA. Elle nous permet de préserver notre héritage sacré et de continuer à guider ceux qui cherchent la lumière.</p>
-              <nav>
+              <nav aria-label="Fil d\'Ariane">
                 <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                   <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                   <li class="breadcrumb-item"><a href="#">Nous Soutenir</a></li>
@@ -31,7 +31,7 @@
         contact layout 2 - Transformé en page de don
     =========================== -->
     <section class="contact-layout2 bg-overlay bg-overlay-primary-200-gradient pb-0">
-      <div class="bg-img"><img src="{{ asset('assets/images/backgrounds/4.jpg') }}" alt="bg" title="bg"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/4.webp') }}" alt="bg" title="bg"></div>
       <div class="container">
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-7 col-xl-7 order-2 order-lg-1">
@@ -44,17 +44,17 @@
                   <div class="alert alert-danger" role="alert">Veuillez corriger les erreurs dans le formulaire.</div>
               @endif
 
-              <form class="contact-panel-form" method="POST" action="{{ route('donations.store') }}">
+              <form class="contact-panel-form" method="POST" action="{{ route('soutenir.donations.store') }}">
                 <x-honeypot />
                 @csrf
-                <h4 class="contact-panel-title">Faites Votre Don</h4>
+                <h2 class="contact-panel-title">Faites Votre Don</h2>
                 <p class="contact-panel-desc mb-30">Choisissez votre montant et remplissez vos informations. Le processus est simple, rapide et 100% sécurisé.</p>
                 
                 <input type="hidden" name="amount" id="final-amount" value="50">
 
                 <div class="row">
                   <div class="col-12"><div class="form-group mb-20"><label>Je souhaite donner :</label><div class="d-flex flex-wrap checkbox-controls"><div class="custom-control custom-radio mb-20 mr-20"><input type="radio" class="custom-control-input" name="amount-radio" id="amount1" value="20"><label class="custom-control-label" for="amount1">20 €</label></div><div class="custom-control custom-radio mb-20 mr-20"><input type="radio" class="custom-control-input" name="amount-radio" id="amount2" value="50" checked><label class="custom-control-label" for="amount2">50 €</label></div><div class="custom-control custom-radio mb-20 mr-20"><input type="radio" class="custom-control-input" name="amount-radio" id="amount3" value="100"><label class="custom-control-label" for="amount3">100 €</label></div><div class="custom-control custom-radio mb-20"><input type="radio" class="custom-control-input" name="amount-radio" id="amount4" value="custom"><label class="custom-control-label" for="amount4">Autre</label></div></div></div></div>
-                  <div class="col-12"><div class="form-group" id="custom-amount-group" style="display: none;"><input type="number" class="form-control" placeholder="Entrez votre montant" id="custom-amount"></div>@error('amount')<span class="text-danger d-block mt-1">{{$message}}</span>@enderror</div>
+                  <div class="col-12"><div class="form-group" id="custom-amount-group" style="display: none;"><input type="number" class="form-control" placeholder="Entrez votre montant" id="custom-amount" aria-label="Montant du don personnalisé" min="1"></div>@error('amount')<span class="text-danger d-block mt-1">{{$message}}</span>@enderror</div>
                   
                   <div class="col-sm-6"><div class="form-group"><label for="first_name">Prénom</label><input type="text" class="form-control" placeholder="Votre prénom" id="first_name" name="first_name" value="{{ old('first_name') }}" required>@error('first_name')<span class="text-danger d-block mt-1">{{$message}}</span>@enderror</div></div>
                   <div class="col-sm-6"><div class="form-group"><label for="last_name">Nom</label><input type="text" class="form-control" placeholder="Votre nom" id="last_name" name="last_name" value="{{ old('last_name') }}" required>@error('last_name')<span class="text-danger d-block mt-1">{{$message}}</span>@enderror</div></div>
@@ -77,7 +77,7 @@
           </div>
           <div class="col-sm-12 col-md-12 col-lg-5 col-xl-5 order-1 order-lg-2">
             <div class="heading-layout2 heading-light mb-50">
-              <h3 class="heading-title">Votre Don a un Impact Direct et Puissant.</h3>
+              <h2 class="heading-title">Votre Don a un Impact Direct et Puissant.</h2>
               <p class="heading-desc fw-600">Grâce à votre générosité, nous pouvons continuer à faire vivre cet héritage unique et à guider ceux qui en ont besoin. Votre soutien est la source qui alimente notre mission.</p>
             </div>
             <div class="offset-xl-2">
@@ -96,7 +96,7 @@
             <div class="col-sm-12 col-md-12 col-lg-5 col-xl-5 offset-lg-7 offset-xl-7">
               <div class="contact-cta d-flex">
                 <div class="contact-avatar d-flex">
-                  <img src="{{ asset('assets/images/testimonials/thumbs/5.jpg') }}" width="50" height="50" class="rounded-circle" alt="Guide Edomahoussi" title="Guide Edomahoussi" loading="lazy" decoding="async">
+                  <img width="50" height="50" src="{{ asset('assets/images/testimonials/thumbs/5.webp') }}" class="rounded-circle" alt="Guide Edomahoussi" title="Guide Edomahoussi" loading="lazy" decoding="async">
                   <div class="phone-icon"><i class="fas fa-heart"></i></div>
                 </div>
                 <div class="contact-text">
@@ -112,7 +112,7 @@
 @endsection
 
 @push('scripts')
-<script>
+<script nonce="{{ $cspNonce ?? '' }}">
     // Script pour afficher le champ de montant personnalisé et mettre à jour le bouton
     document.addEventListener('DOMContentLoaded', function () {
         const amountRadios = document.querySelectorAll('input[name="amount-radio"]');

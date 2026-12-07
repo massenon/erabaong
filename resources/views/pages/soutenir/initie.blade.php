@@ -9,13 +9,13 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/11.jpg') }}" alt="Une porte s'ouvrant sur un chemin lumineux" title="Une porte s'ouvrant sur un chemin lumineux"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/11.webp') }}" alt="Une porte s'ouvrant sur un chemin lumineux" title="Une porte s'ouvrant sur un chemin lumineux"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Devenir Initié</h1>
             <p class="pagetitle-desc">Rejoindre ERABA, ce n'est pas adhérer à un dogme, c'est choisir de marcher sur un chemin de connaissance de soi, de vérité et d'abondance. C'est faire le premier pas pour créer votre paradis sur Terre.</p>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Devenir Initié</li>
@@ -30,14 +30,14 @@
       <div class="container">
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-4">
-            <aside class="sidebar has-marign-end sticky-top mb-50">
+            <div class="sidebar has-marign-end sticky-top mb-50">
               <div class="widget widget-banner bg-overlay bg-overlay-primary overflow-hidden rounded-1">
-                <div class="bg-img"><img src="{{ asset('assets/images/banners/4.jpg') }}" alt="Le Guide Edomahoussi vous accueille" title="Le Guide Edomahoussi vous accueille"></div>
+                <div class="bg-img"><img width="548" height="599" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/4.webp') }}" alt="Le Guide Edomahoussi vous accueille" title="Le Guide Edomahoussi vous accueille"></div>
                 <div class="widget-content">
-                  <h4 class="widget-title">Le Chemin est Ouvert à Tous</h4>
+                  <h2 class="widget-title">Le Chemin est Ouvert à Tous</h2>
                   <p class="widget-desc">Quelle que soit votre histoire, votre origine ou vos croyances, si votre cœur cherche sincèrement la vérité, vous êtes le bienvenu.</p>
                   <ul class="contact-list list-unstyled">
-                    <li><h5 class="text-white mt-20">Quelques questions fréquentes :</h5></li>
+                    <li><h3 class="text-white mt-20 hs-5">Quelques questions fréquentes :</h3></li>
                     <li><strong>Est-ce pour moi ?</strong> Si vous aspirez à plus de bonheur, de succès et de paix, la réponse est oui.</li>
                     <li><strong>Y a-t-il des obligations ?</strong> La seule obligation est l'engagement envers vous-même et le respect des principes de vie.</li>
                     <li><strong>Comment commencer ?</strong> Simplement en faisant le premier pas. Remplissez ce formulaire et un guide vous contactera.</li>
@@ -45,7 +45,7 @@
                   <a href="{{ route('contact') }}" class="btn btn-white-style2 mt-30 btn-block"><span>Poser une autre question</span><i class="icon-arrow-right-up"></i></a>
                 </div><!-- /.widget-content -->
               </div><!-- /.widget-banner -->
-            </aside><!-- /.sidebar -->
+            </div><!-- /.sidebar -->
           </div><!-- /.col-lg-4 -->
           <div class="col-sm-12 col-md-12 col-lg-8">
             <div class="contact-panel">
@@ -69,7 +69,7 @@
               @endif
 
 
-              <form class="contact-panel-form" method="POST" action="{{ route('initie.store') }}">
+              <form class="contact-panel-form" method="POST" action="{{ route('soutenir.initie.store') }}">
                 <x-honeypot />
                 @csrf
 

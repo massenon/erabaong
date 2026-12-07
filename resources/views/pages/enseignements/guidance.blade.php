@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/7.jpg') }}" alt="Le Guide Edomahoussi en posture d'écoute et de guidance" title="Le Guide Edomahoussi en posture d'écoute et de guidance"></div>
+      <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/7.webp') }}" alt="Le Guide Edomahoussi en posture d'écoute et de guidance" title="Le Guide Edomahoussi en posture d'écoute et de guidance"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
@@ -22,7 +22,7 @@
                 <span>  Visiter le Sanctuaire </span>
               </a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                  <li class="breadcrumb-item"><a href="{{ route('enseignements.principes') }}">Nos Enseignements</a></li>
@@ -42,8 +42,8 @@
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <div class="heading-layout2 text-center mb-50">
-              <h2 class="heading-subtitle">Des solutions pour l'Âme</h2>
-              <h3 class="heading-title">Nos Accompagnements pour Votre Bien-Être</h3>
+              <p class="heading-subtitle">Des solutions pour l'Âme</p>
+              <h2 class="heading-title">Nos Accompagnements pour Votre Bien-Être</h2>
             </div>
           </div>
         </div>
@@ -53,11 +53,11 @@
             <div class="service-item">
               <div class="service-body">
                 <div class="service-icon"><i class="fas fa-comments"></i></div>
-                <h4 class="service-title"><a href="{{ route('enseignements.consultation') }}">Consultation Personnelle</a></h4>
+                <h3 class="service-title"><a href="{{ route('enseignements.consultation') }}">Consultation Personnelle</a></h3>
                 <p class="service-desc">Un entretien privé et confidentiel avec le Guide pour éclaircir votre situation, comprendre vos blocages et recevoir des conseils adaptés.</p>
                 <a href="{{ route('enseignements.consultation') }}" class="btn btn-primary btn-link btn-underlined"><span>En savoir plus</span><i class="icon-arrow-right-up"></i></a>
               </div>
-              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img src="{{ asset('assets/images/services/13.jpg') }}" alt="service" title="service"></div></div>
+              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/13.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
           <!-- Service item #2: Bain de Purification -->
@@ -69,7 +69,7 @@
                 <p class="service-desc">Utilisant l'eau sacrée de l'étang de SOCLOGBO, ce rituel nettoie les énergies négatives accumulées et revitalise votre être.</p>
                 <a href="{{ route('enseignements.bain-de-purification') }}" class="btn btn-primary btn-link btn-underlined"><span>En savoir plus</span><i class="icon-arrow-right-up"></i></a>
               </div>
-              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img src="{{ asset('assets/images/services/12.jpg') }}" alt="service" title="service"></div></div>
+              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/12.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
           <!-- Service item #3: Rituels de Bénédiction -->
@@ -81,7 +81,7 @@
                 <p class="service-desc">Grâce aux noix du palmier sacré, nous effectuons des rituels pour attirer la chance, la prospérité et une protection durable sur vous et vos projets.</p>
                 <a href="{{ route('enseignements.rituels-de-benediction') }}" class="btn btn-primary btn-link btn-underlined"><span>En savoir plus</span><i class="icon-arrow-right-up"></i></a>
               </div>
-              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img src="{{ asset('assets/images/services/11.jpg') }}" alt="service" title="service"></div></div>
+              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/11.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
           <!-- Service item #4: Désenvoûtement -->
@@ -93,7 +93,7 @@
                 <p class="service-desc">Pour vous libérer des influences négatives, des blocages persistants et des obstacles spirituels qui entravent votre chemin de vie.</p>
                 <a href="{{ route('enseignements.desenvoutement') }}" class="btn btn-primary btn-link btn-underlined"><span>En savoir plus</span><i class="icon-arrow-right-up"></i></a>
               </div>
-              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img src="{{ asset('assets/images/services/14.jpg') }}" alt="service" title="service"></div></div>
+              <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/14.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
         </div>
@@ -111,13 +111,13 @@
         contact layout 3 - Formulaire de Demande
     =========================== -->
     <section id="demande-guidance" class="contact-layout3 pt-100 pb-100 bg-overlay bg-overlay-primary-200-gradient">
-      <div class="bg-img"><img src="{{ asset('assets/images/backgrounds/2.jpg') }}" alt="backgrounds" title="backgrounds"></div>
+      <div class="bg-img"><img width="1600" height="1286" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/2.webp') }}" alt="backgrounds" title="backgrounds"></div>
       <div class="container">
         <div class="row row-gutter-0 banners-wrap">
           <div class="col-sm-12 col-md-12 col-lg-6">
             <div
               class="banner-statistics bg-transparent bg-overlay bg-overlay-primary-gradient position-relative h-100 d-flex flex-column justify-content-center">
-              <div class="bg-img"><img src="{{ asset('assets/images/banners/11.jpg') }}" alt="Le Guide Edomahoussi" title="Le Guide Edomahoussi"></div>
+              <div class="bg-img"><img width="580" height="810" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/11.webp') }}" alt="Le Guide Edomahoussi" title="Le Guide Edomahoussi"></div>
               <h3 class="statistics-title">Le Processus de Demande</h3>
               <p class="statistics-desc">1. Remplissez le formulaire avec le plus de détails possible.<br>2. Votre demande sera examinée en toute confidentialité.<br>3. Un membre de notre équipe ou le Guide lui-même vous contactera pour discuter de la meilleure approche pour vous.<br>4. Nous fixerons ensemble les modalités de votre accompagnement.</p>
               <p class="statistics-desc">N'ayez aucune crainte. Le premier pas est le plus important.</p>
@@ -136,7 +136,7 @@
                 <div class="alert alert-danger" role="alert">Veuillez corriger les erreurs ci-dessous.</div>
               @endif
 
-              <form class="contact-panel-form" method="POST" action="{{ route('guidance.store') }}">
+              <form class="contact-panel-form" method="POST" action="{{ route('enseignements.guidance.store') }}">
                 <x-honeypot />
                 @csrf
                 <h4 class="contact-panel-title">Demander une Guidance</h4>

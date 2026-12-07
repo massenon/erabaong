@@ -22,9 +22,12 @@ class Setting extends Model
     /**
      * Tous les réglages sous forme clé => valeur (mis en cache).
      */
+    /** Copie en mémoire pour la durée de la requête : évite une lecture du cache (donc de la base) par appel à get(). */
+    private static ?array $memo = null;
+
     public static function allCached(): array
     {
-        return Cache::rememberForever(self::CACHE_KEY, fn () => static::pluck('value', 'key')->all());
+        return self::$memo ??= Cache::rememberForever(self::CACHE_KEY, fn () => static::pluck('value', 'key')->all());
     }
 
     public static function get(string $key, mixed $default = null): mixed
@@ -36,6 +39,7 @@ class Setting extends Model
 
     public static function flushCache(): void
     {
+        self::$memo = null;
         Cache::forget(self::CACHE_KEY);
     }
 

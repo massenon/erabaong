@@ -7,7 +7,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Détail de l'Article</h4>
+            <h2 class="fs-18 fw-semibold m-0">Détail de l'Article</h2>
         </div>
         <div class="flex-shrink-0">
             <a href="{{ route('admin.posts.index') }}" class="btn btn-secondary btn-sm me-1">
@@ -43,7 +43,7 @@
         <div class="col-lg-4">
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-3">Informations</h5>
+                    <h3 class="card-title mb-3 fs-16">Informations</h3>
                     <div class="d-flex mb-3">
                         <i data-feather="grid" class="me-2 text-muted"></i>
                         <div>
@@ -76,7 +76,7 @@
             </div>
             <div class="card">
                  <div class="card-body">
-                    <h5 class="card-title mb-3">Informations SEO</h5>
+                    <h3 class="card-title mb-3 fs-16">Informations SEO</h3>
                      <div class="mb-3">
                         <h6 class="m-0">Meta Titre</h6>
                         <p class="m-0 text-muted">{{ $post->meta_title }}</p>

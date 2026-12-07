@@ -9,12 +9,12 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/6.jpg') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/6.jpg') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Plan du Site</h1>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Plan du Site</li>
@@ -34,7 +34,7 @@
           
           <div class="col-sm-12 col-md-4">
             <div class="text-block">
-              <h5 class="text-block-title">Pages Principales</h5>
+              <h2 class="text-block-title">Pages Principales</h2>
               <ul class="list-items list-items-layout2 list-unstyled">
                 <li><a href="{{ route('home') }}">Accueil</a></li>
                 <li><a href="{{ route('actualites') }}">Actualités</a></li>
@@ -44,7 +44,7 @@
               </ul>
             </div>
             <div class="text-block">
-              <h5 class="text-block-title">Nous Soutenir</h5>
+              <h3 class="text-block-title">Nous Soutenir</h3>
               <ul class="list-items list-items-layout2 list-unstyled">
                 <li><a href="{{ route('soutenir.don') }}">Faire un Don</a></li>
                 <li><a href="{{ route('soutenir.initie') }}">Devenir Initié</a></li>
@@ -55,7 +55,7 @@
 
           <div class="col-sm-12 col-md-4">
             <div class="text-block">
-              <h5 class="text-block-title">À Propos</h5>
+              <h4 class="text-block-title">À Propos</h4>
               <ul class="list-items list-items-layout2 list-unstyled">
                 <li><a href="{{ route('a-propos.mission') }}">Notre Mission</a></li>
                 <li><a href="{{ route('a-propos.histoire') }}">Notre Histoire</a></li>

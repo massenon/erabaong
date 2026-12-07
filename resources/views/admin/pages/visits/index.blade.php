@@ -5,10 +5,10 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Demandes de Visite</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Demandes de Visite</h2></div>
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title mb-3">Liste des demandes de visite du sanctuaire</h5>
+            <h3 class="card-title mb-3 fs-16">Liste des demandes de visite du sanctuaire</h3>
             <div class="table-responsive">
                 @include('admin.partials.lead-toolbar', ['leadType' => 'visits'])
 <table class="table table-centered table-hover mb-0">

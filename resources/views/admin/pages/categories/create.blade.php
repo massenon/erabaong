@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Ajouter une nouvelle catégorie</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Ajouter une nouvelle catégorie</h2></div>
     @if ($errors->any())
         <div class="alert alert-danger"><ul>@foreach ($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>
     @endif

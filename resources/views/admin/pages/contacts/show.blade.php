@@ -8,7 +8,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Détail du Message</h4>
+            <h2 class="fs-18 fw-semibold m-0">Détail du Message</h2>
         </div>
         <div class="flex-shrink-0">
             <a href="{{ route('admin.contacts.index') }}" class="btn btn-secondary btn-sm">
@@ -25,7 +25,7 @@
 
                     <div class="row">
                         <div class="col-lg-8">
-                            <h5 class="card-title mb-4">Message de : {{ $message->name }}</h5>
+                            <h3 class="card-title mb-4 fs-16">Message de : {{ $message->name }}</h3>
                             
                             <div class="mb-4">
                                 <p class="mb-1"><strong>Sujet :</strong></p>
@@ -43,7 +43,7 @@
                         </div> <!-- end col -->
 
                         <div class="col-lg-4">
-                             <h5 class="card-title mb-4">Informations du contact</h5>
+                             <h3 class="card-title mb-4 fs-16">Informations du contact</h3>
                              <div class="d-flex mb-3">
                                 <i data-feather="user" class="me-2 text-muted"></i>
                                 <div>

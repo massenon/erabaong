@@ -7,7 +7,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Inscrits à la newsletter <span class="badge bg-success">{{ $activeCount }} actifs</span></h4>
+            <h2 class="fs-18 fw-semibold m-0">Inscrits à la newsletter <span class="badge bg-success">{{ $activeCount }} actifs</span></h2>
         </div>
         <a href="{{ route('admin.campaigns.index') }}" class="btn btn-primary btn-sm me-2">Campagnes</a>
         <a href="{{ route('admin.newsletter.export', ['state' => request('state')]) }}" class="btn btn-success btn-sm">

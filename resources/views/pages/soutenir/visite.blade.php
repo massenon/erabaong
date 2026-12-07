@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/5.jpg') }}" alt="Un chemin accueillant menant au Sanctuaire SOCLOGBO" title="Un chemin accueillant menant au Sanctuaire SOCLOGBO"></div>
+      <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Un chemin accueillant menant au Sanctuaire SOCLOGBO" title="Un chemin accueillant menant au Sanctuaire SOCLOGBO"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
@@ -20,7 +20,7 @@
               <a href="{{ route('a-propos.sanctuaire') }}" class="btn btn-white-style2 mb-10 mx-3"><span> Découvrir le Lieu </span><i class="icon-arrow-right-up"></i></a>
               <a href="#formulaire-visite" class="btn btn-white btn-outlined mb-10 mx-3"><span> Faire une Demande </span></a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                  <li class="breadcrumb-item"><a href="#">Nous Soutenir</a></li>
@@ -40,8 +40,8 @@
         <div class="row">
           <div class="col-12 col-xl-8 offset-xl-2">
             <div class="heading text-center mb-50">
-              <h2 class="heading-subtitle color-primary">Une Expérience pour Chacun</h2>
-              <h3 class="heading-title px-xl-5">Trouvez la Visite qui Correspond à Votre Quête</h3>
+              <p class="heading-subtitle color-primary">Une Expérience pour Chacun</p>
+              <h2 class="heading-title px-xl-5">Trouvez la Visite qui Correspond à Votre Quête</h2>
             </div>
           </div>
         </div>
@@ -50,7 +50,7 @@
             <div class="slick-carousel" data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "arrows": false, "dots": true, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 2}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
               <div class="job-item">
                 <div class="job-meta d-flex align-items-center"><span class="job-type">Individuel</span><span class="job-location">Au Sanctuaire</span></div>
-                <h4 class="job-title">Visite de Recueillement</h4>
+                <h3 class="job-title">Visite de Recueillement</h3>
                 <p class="job-desc">Pour ceux qui cherchent la paix et la connexion personnelle. Visitez le sanctuaire à votre rythme, méditez près de la roche sacrée et ressentez l'énergie du lieu en toute quiétude.</p>
                 <a href="#formulaire-visite" class="btn btn-primary-200 btn-outlined"><span>Faire une demande</span><i class="icon-arrow-right-up"></i></a>
               </div>
@@ -82,14 +82,14 @@
               <div class="banner-text-wrap">
                 <div class="banner-text">
                   <div class="heading-layout2 heading-light mb-50">
-                    <h2 class="heading-subtitle color-secondary">Informations Pratiques</h2>
-                    <h3 class="heading-title mb-30">Ce qu'il faut savoir avant votre venue</h3>
+                    <p class="heading-subtitle color-secondary">Informations Pratiques</p>
+                    <h2 class="heading-title mb-30">Ce qu'il faut savoir avant votre venue</h2>
                     <p class="heading-desc mb-30">Pour préserver la sacralité et l'harmonie du lieu, nous vous demandons de bien vouloir respecter quelques principes simples. Votre coopération garantit une expérience bénéfique pour tous.</p>
                   </div>
                 </div>
                 <div class="animated-Progressbars">
-                  <div class="progress-item"><h5 class="progress-title">Respect des lieux et du silence</h5><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
-                  <div class="progress-item"><h5 class="progress-title">Tenue correcte et décente exigée</h5><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
+                  <div class="progress-item"><h3 class="progress-title">Respect des lieux et du silence</h3><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
+                  <div class="progress-item"><h4 class="progress-title">Tenue correcte et décente exigée</h4><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
                   <div class="progress-item"><h5 class="progress-title">Esprit d'ouverture et de bienveillance</h5><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
                 </div>
               </div>
@@ -99,7 +99,7 @@
                     @if(session('success'))<div class="alert alert-success" role="alert">{{ session('success') }}</div>@endif
                     @if($errors->any())<div class="alert alert-danger" role="alert">Veuillez corriger les erreurs.</div>@endif
 
-                    <form class="contact-panel-form" method="POST" action="{{ route('visits.store') }}">
+                    <form class="contact-panel-form" method="POST" action="{{ route('soutenir.visits.store') }}">
                 <x-honeypot />
                       @csrf
                       <h4 class="contact-panel-title text-white">Formulaire de Demande de Visite</h4>

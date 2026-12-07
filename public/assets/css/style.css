@@ -1127,7 +1127,6 @@ a.color-white-hover:hover {
   opacity: 0.2;
   background-repeat: no-repeat;
   background-position: bottom right;
-  background-image: url(../images/backgrounds/pattern2.png);
 }
 
 /*-------------------------
@@ -1345,7 +1344,7 @@ h6 {
   background-position: 0 0;
   background-size: 100% 100%;
   background-repeat: no-repeat;
-  background-image: url(../images/patterns/5.png);
+  background-image: url(../images/patterns/5.webp);
 }
 [class*=page-title].bg-overlay:after {
   content: "";
@@ -4926,7 +4925,7 @@ input[type=radio] {
   background-position: 0 0;
   background-size: 100% 100%;
   background-repeat: no-repeat;
-  background-image: url(../images/patterns/5.png);
+  background-image: url(../images/patterns/5.webp);
 }
 .slider .slide-item.bg-overlay:after {
   content: "";

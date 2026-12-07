@@ -3,7 +3,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Demande de {{ $initiation->first_name }} {{ $initiation->last_name }}</h4>
+        <h2 class="fs-18 fw-semibold m-0">Demande de {{ $initiation->first_name }} {{ $initiation->last_name }}</h2>
         <a href="{{ route('admin.initiations.index') }}" class="btn btn-secondary btn-sm"><i class="mdi mdi-arrow-left"></i> Retour</a>
     </div>
     <div class="card">

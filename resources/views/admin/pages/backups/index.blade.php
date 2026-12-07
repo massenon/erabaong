@@ -5,7 +5,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3">
-        <h4 class="fs-18 fw-semibold m-0">Sauvegardes</h4>
+        <h2 class="fs-18 fw-semibold m-0">Sauvegardes</h2>
         <small class="text-muted">Base de données + fichiers téléversés (images, PDF, vidéos) + configuration. Sauvegarde automatique chaque nuit à 01h30 (tâche planifiée), conservée {{ $keepDays }} jours minimum.</small>
     </div>
 

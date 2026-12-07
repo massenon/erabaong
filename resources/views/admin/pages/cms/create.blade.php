@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Nouvelle page</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Nouvelle page</h2></div>
     <form action="{{ route('admin.cms-pages.store') }}" method="POST">
         @csrf
         @include('admin.pages.cms._form')

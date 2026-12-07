@@ -1,4 +1,4 @@
-<aside class="sidebar has-marign-end sticky-top mb-50">
+<div class="sidebar has-marign-end sticky-top mb-50">
   <div class="widget widget-categories">
     <h5 class="widget-title">Nos Enseignements</h5>
     <div class="widget-content">
@@ -20,7 +20,7 @@
   </div>
 
   <div class="widget widget-banner bg-overlay bg-overlay-secondary overflow-hidden rounded-1">
-    <div class="bg-img"><img src="{{ asset('assets/images/banners/4.jpg') }}" alt="Le Guide Edomahoussi"></div>
+    <div class="bg-img"><img width="548" height="599" loading="lazy" decoding="async" src="{{ asset('assets/images/banners/4.webp') }}" alt="Le Guide Edomahoussi"></div>
     <div class="widget-content">
       <h4 class="widget-title">Une Parole du Guide</h4>
       <p class="widget-desc">"Votre Paradis n'est pas une destination lointaine à atteindre, c'est une création quotidienne. Je suis là pour vous montrer comment devenir l'architecte de votre propre vie."</p>
@@ -33,4 +33,4 @@
     <a href="{{ route('a-propos.temoignages') }}" class="btn btn-primary-200 btn-block"><i class="fas fa-comments btn-icon"></i><span class="btn-text">Lire les Témoignages</span></a>
     <a href="{{ route('faq') }}" class="btn btn-primary-200 btn-block"><i class="fas fa-question-circle btn-icon"></i><span class="btn-text">Consulter la FAQ</span></a>
   </div>
-</aside>
+</div>

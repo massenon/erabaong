@@ -6,7 +6,7 @@
 <div class="container-fluid">
     <div class="py-3 d-flex align-items-center justify-content-between">
         <div>
-            <h4 class="fs-18 fw-semibold m-0">{{ $config['label'] }}</h4>
+            <h2 class="fs-18 fw-semibold m-0">{{ $config['label'] }}</h2>
             <small class="text-muted">Adresse inchangée : <code>{{ parse_url($url, PHP_URL_PATH) }}</code></small>
         </div>
         <div class="d-flex gap-2">

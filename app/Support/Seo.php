@@ -18,7 +18,7 @@ class Seo
 
     public static function description(?string $description): string
     {
-        $description = trim(preg_replace('/\s+/', ' ', strip_tags((string) $description)));
+        $description = trim(preg_replace('/\s+/', ' ', html_entity_decode(strip_tags((string) $description), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
 
         return Str::limit($description ?: Setting::get('seo_default_description', self::DEFAULT_DESCRIPTION), 160);
     }
@@ -131,6 +131,38 @@ class Seo
             'inLanguage' => 'fr',
             'publisher' => ['@id' => url('/') . '#organization'],
         ];
+    }
+
+    /**
+     * Schéma FAQPage construit à partir des accordéons de la page (question = bouton .accordion-title,
+     * réponse = .accordion-body du même élément). Retourne null s'il n'y a aucune paire question/réponse.
+     */
+    public static function faqSchema(string $html): ?array
+    {
+        if (! str_contains($html, 'accordion-item')) {
+            return null;
+        }
+
+        $dom = new \DOMDocument();
+        @$dom->loadHTML('<?xml encoding="utf-8" ?><div>' . $html . '</div>');
+        $xpath = new \DOMXPath($dom);
+        $entities = [];
+
+        foreach ($xpath->query("//*[contains(concat(' ', normalize-space(@class), ' '), ' accordion-item ')]") as $item) {
+            $q = $xpath->query(".//*[contains(concat(' ', normalize-space(@class), ' '), ' accordion-title ')]", $item)->item(0);
+            $a = $xpath->query(".//*[contains(concat(' ', normalize-space(@class), ' '), ' accordion-body ')]", $item)->item(0);
+            $question = $q ? trim(preg_replace('/\s+/u', ' ', $q->textContent)) : '';
+            $answer = $a ? trim(preg_replace('/\s+/u', ' ', $a->textContent)) : '';
+            if ($question !== '' && $answer !== '') {
+                $entities[] = [
+                    '@type' => 'Question',
+                    'name' => $question,
+                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => $answer],
+                ];
+            }
+        }
+
+        return $entities ? ['@type' => 'FAQPage', 'mainEntity' => $entities] : null;
     }
 
     /**

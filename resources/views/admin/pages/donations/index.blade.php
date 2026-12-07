@@ -5,10 +5,10 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Dons Reçus</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Dons Reçus</h2></div>
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title mb-3">Historique des dons</h5>
+            <h3 class="card-title mb-3 fs-16">Historique des dons</h3>
             <div class="table-responsive">
                 <table class="table table-centered table-hover mb-0">
                     <thead>

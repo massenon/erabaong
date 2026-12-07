@@ -3,7 +3,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Renommer : {{ $album->title }}</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Renommer : {{ $album->title }}</h2></div>
     @if ($errors->any())<div class="alert alert-danger">...</div>@endif
     <div class="card">
         <div class="card-body">

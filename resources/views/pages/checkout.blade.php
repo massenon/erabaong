@@ -3,10 +3,11 @@
 @section('robots', 'noindex,nofollow')
 
 @section('content')
+    <h1 class="visually-hidden">Finaliser la commande</h1>
     <section class="page-title-layout5 py-0">
       <div class="breadcrumb-area">
         <div class="container">
-          <nav><ol class="breadcrumb d-flex justify-content-center mb-0">
+          <nav aria-label="Fil d\'Ariane"><ol class="breadcrumb d-flex justify-content-center mb-0">
             <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
             <li class="breadcrumb-item"><a href="{{ route('boutique') }}">Boutique</a></li>
             <li class="breadcrumb-item"><a href="{{ route('cart.index') }}">Panier</a></li>
@@ -27,7 +28,7 @@
             @csrf
             <div class="row">
                 <div class="col-lg-7">
-                    <h5 class="form-title">Détails de facturation</h5>
+                    <h2 class="form-title">Détails de facturation</h2>
                     <div class="row">
                         <div class="col-sm-6"><div class="form-group"><input type="text" name="first_name" class="form-control" placeholder="Prénom" required></div></div>
                         <div class="col-sm-6"><div class="form-group"><input type="text" name="last_name" class="form-control" placeholder="Nom" required></div></div>
@@ -39,7 +40,7 @@
                     </div>
                 </div>
                 <div class="col-lg-5">
-                    <h5 class="form-title">Votre Commande</h5>
+                    <h3 class="form-title">Votre Commande</h3>
                     <div class="checkout-order-summary">
                         <table class="table">
                             <tbody>
@@ -57,7 +58,7 @@
                         </table>
                     </div>
                     
-                    <h5 class="form-title mt-4">Moyen de Paiement</h5>
+                    <h4 class="form-title mt-4">Moyen de Paiement</h4>
                     <div class="payment-methods">
                         @if(isset($paymentSettings['payment_manual_enabled']) && $paymentSettings['payment_manual_enabled'] == '1')
                         <div class="form-group payment-method-item">

@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Albums de la Galerie</h4>
+        <h2 class="fs-18 fw-semibold m-0">Albums de la Galerie</h2>
         <a href="{{ route('admin.albums.create') }}" class="btn btn-primary"><i class="mdi mdi-plus"></i> Créer un album</a>
     </div>
 

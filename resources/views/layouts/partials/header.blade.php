@@ -6,14 +6,14 @@
                     <div class="d-flex align-items-center justify-content-between">
                         <ul class="contact-list d-flex flex-wrap align-items-center list-unstyled mb-0">
                             <li>
-                                <i class="icon-location color-secondary"></i>
+                                <i class="icon-location color-secondary" aria-hidden="true"></i>
                                 {{-- Le lien pointe vers la page du sanctuaire, avec une ancre #acces --}}
                                 <a href="{{ route('a-propos.sanctuaire') }}#acces">
                                     <span class="color-secondary">Sanctuaire: </span> <span>Doudoua, Zone Nago, Bénin</span>
                                 </a>
                             </li>
                             <li>
-                                <i class="icon-email color-secondary"></i>
+                                <i class="icon-email color-secondary" aria-hidden="true"></i>
                                 <a href="mailto:{{ \App\Models\Setting::get('contact_email', 'contact@erabaong.com') }}">
                                     <span class="color-secondary">Email: </span> <span>{{ \App\Models\Setting::get('contact_email', 'contact@erabaong.com') }}</span>
                                 </a>
@@ -24,24 +24,20 @@
                                 <li><a href="{{ route('a-propos.sanctuaire') }}">Le Sanctuaire</a></li>
                                 <li><a href="{{ route('soutenir.don') }}">Nous Soutenir</a></li>
                                 <li><a href="{{ route('faq') }}">FAQ</a></li>
-                            </ul><!-- /.social-icons -->
-                            <ul class="social-icons list-unstyled mb-0">
-                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
-                            </ul><!-- /.social-icons -->
+                            </ul><!-- /.header-topbar-links -->
+                            @include('layouts.partials.social-links')
                         </div>
                     </div>
                 </div><!-- /.col-12 -->
             </div><!-- /.row -->
         </div><!-- /.container -->
     </div><!-- /.header-top -->
-    <nav class="navbar navbar-expand-lg sticky-navbar">
+    <nav class="navbar navbar-expand-lg sticky-navbar" aria-label="Navigation principale">
         <div class="container-fluid">
             <a class="navbar-brand" href="{{ route('home') }}">
-                <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA" title="ERABA - Accueil" fetchpriority="high">
+                <img width="480" height="150" src="{{ asset('assets/images/logo/eraba-logo.png') }}" alt="Logo de l'ONG ERABA" title="ERABA - Accueil" fetchpriority="high">
             </a>
-            <button class="navbar-toggler" type="button">
+            <button class="navbar-toggler" type="button" aria-label="Ouvrir le menu" aria-controls="mainNavigation" aria-expanded="false">
                 <span class="menu-lines"><span></span></span>
             </button>
             <div class="collapse navbar-collapse justify-content-center" id="mainNavigation">
@@ -50,7 +46,7 @@
                         <a href="{{ route('home') }}" class="nav-item-link {{ request()->routeIs('home') ? 'active' : '' }}">Accueil</a>
                     </li><!-- /.nav-item -->
                     <li class="nav-item has-dropdown">
-                        <a href="#" data-bs-toggle="dropdown" class="dropdown-toggle nav-item-link {{ request()->routeIs('a-propos.*') ? 'active' : '' }}">À Propos</a>
+                        <a href="#" data-bs-toggle="dropdown" aria-haspopup="true" class="dropdown-toggle nav-item-link {{ request()->routeIs('a-propos.*') ? 'active' : '' }}">À Propos</a>
                         <ul class="dropdown-menu">
                             <li class="nav-item"><a href="{{ route('a-propos.mission') }}" class="nav-item-link">Notre Mission</a></li>
                             <li class="nav-item"><a href="{{ route('a-propos.histoire') }}" class="nav-item-link">Notre Histoire</a></li>
@@ -62,7 +58,7 @@
                         </ul><!-- /.dropdown-menu -->
                     </li><!-- /.nav-item -->
                     <li class="nav-item has-dropdown has-dropdown">
-                    <a href="#" data-bs-toggle="dropdown" class="dropdown-toggle nav-item-link {{ request()->routeIs('enseignements.*') ? 'active' : '' }}">Nos Enseignements</a>
+                    <a href="#" data-bs-toggle="dropdown" aria-haspopup="true" class="dropdown-toggle nav-item-link {{ request()->routeIs('enseignements.*') ? 'active' : '' }}">Nos Enseignements</a>
                     <ul class="dropdown-menu wide-dropdown-menu">
                       <li class="nav-item">
                         <div class="row mx-0">
@@ -88,7 +84,7 @@
                     </ul>
                     </li>
                     <li class="nav-item has-dropdown">
-                        <a href="#" data-bs-toggle="dropdown" class="dropdown-toggle nav-item-link {{ request()->routeIs('soutenir.*') ? 'active' : '' }}">Nous Soutenir</a>
+                        <a href="#" data-bs-toggle="dropdown" aria-haspopup="true" class="dropdown-toggle nav-item-link {{ request()->routeIs('soutenir.*') ? 'active' : '' }}">Nous Soutenir</a>
                         <ul class="dropdown-menu">
                             <li class="nav-item"><a href="{{ route('soutenir.don') }}" class="nav-item-link">Faire un Don</a></li>
                             <li class="nav-item"><a href="{{ route('soutenir.initie') }}" class="nav-item-link">Devenir Initié</a></li>
@@ -105,9 +101,9 @@
                 <ul class="header-actions d-flex align-items-center position-relative list-unstyled mb-0">
                       <li>
                         {{-- MODIFICATION ICI --}}
-                        <a href="{{ route('cart.index') }}" class="action-btn action-btn-cart">
-                          <i class="icon-cart"></i>
-                          <span class="cart-counter">{{ Cart::getContent()->count() }}</span>
+                        <a href="{{ route('cart.index') }}" class="action-btn action-btn-cart" aria-label="Panier : {{ Cart::getContent()->count() }} article(s)" title="Panier">
+                          <i class="icon-cart" aria-hidden="true"></i>
+                          <span class="cart-counter" aria-hidden="true">{{ Cart::getContent()->count() }}</span>
                         </a>
                         
                         <div class="cart-minipopup">
@@ -117,9 +113,9 @@
                                 <ul class="list-unstyled">
                                     @foreach(Cart::getContent()->take(2) as $item)
                                     <li class="d-flex mb-2">
-                                        <div class="cart-minipopup-img"><img src="{{ asset('storage/' . $item->attributes->image) }}" alt="{{ $item->name }}" title="{{ $item->name }}" loading="lazy" decoding="async"></div>
+                                        <div class="cart-minipopup-img"><img src="{{ asset('storage/' . $item->attributes->image) }}" width="60" height="60" alt="{{ $item->name }}" title="{{ $item->name }}" loading="lazy" decoding="async"></div>
                                         <div class="cart-minipopup-body">
-                                            <h6><a href="{{ route('products.show', $item->attributes->slug) }}">{{ $item->name }}</a></h6>
+                                            <p class="h6"><a href="{{ route('products.show', $item->attributes->slug) }}">{{ $item->name }}</a></p>
                                             <p>{{ $item->quantity }} x {{ number_format($item->price, 2, ',', ' ') }} €</p>
                                         </div>
                                     </li>
@@ -131,18 +127,18 @@
                             @endif
                           <a href="{{ route('cart.index') }}" class="btn btn-primary btn-block">
                             <span>Voir le Panier</span>
-                            <i class="icon-arrow-right-up"></i>
+                            <i class="icon-arrow-right-up" aria-hidden="true"></i>
                           </a>
                         </div>
                       </li>
                     </ul>
-                <button class="close-mobile-menu d-block d-lg-none"><i class="fas fa-times"></i></button>
+                <button type="button" class="close-mobile-menu d-block d-lg-none" aria-label="Fermer le menu"><i class="fas fa-times" aria-hidden="true"></i></button>
             </div><!-- /.navbar-collapse -->
             <div class="contact-area d-none d-xl-flex align-items-center h-100 ml-30">
                 <a href="{{ route('soutenir.don') }}" class="btn btn-white btn-contact mr-20">Faire un Don</a>
                 @php($headerPhone = \App\Models\Setting::get('contact_phone', '+229 01 96 72 08 74'))
                 <a class="contact-phone d-flex align-items-center" href="https://wa.me/{{ preg_replace('/\D+/', '', $headerPhone) }}">
-                    <div class="contact-icon"><i class="icon-phone"></i></div>
+                    <div class="contact-icon"><i class="icon-phone" aria-hidden="true"></i></div>
                     <div>
                         <span class="d-block color-gray">Besoin d'aide ?</span>
                         <span class="phone-number d-block">{{ $headerPhone }}</span>

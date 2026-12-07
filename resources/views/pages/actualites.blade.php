@@ -9,13 +9,13 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/13.jpg') }}" alt="Un livre ancien ouvert sur une table en bois" title="Un livre ancien ouvert sur une table en bois"></div>
+      <div class="bg-img"><img width="1600" height="492" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/13.webp') }}" alt="Un livre ancien ouvert sur une table en bois" title="Un livre ancien ouvert sur une table en bois"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Actualités & Réflexions</h1>
             <p class="pagetitle-desc">Le cœur vivant d'ERABA. Partages, annonces et approfondissements de nos enseignements pour nourrir votre chemin spirituel.</p>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Actualités</li>
@@ -48,13 +48,13 @@
                         <img src="{{ asset('storage/' . $post->image) }}" alt="{{ $post->title }}" loading="lazy" title="{{ $post->title }}">
                     @else
                         {{-- Sinon, on affiche une image par défaut --}}
-                        <img src="{{ asset('assets/images/blog/grid/1.jpg') }}" alt="{{ $post->title }}" loading="lazy" title="{{ $post->title }}">
+                        <img width="400" height="267" loading="lazy" decoding="async" src="{{ asset('assets/images/blog/grid/1.webp') }}" alt="{{ $post->title }}" title="{{ $post->title }}">
                     @endif
                     </a>
                     <a href="{{ route('posts.show', $post->slug) }}" class="btn btn-primary btn-more"><span>Lire la Suite</span><i class="icon-arrow-right-up"></i></a>
                 </div>
                 <div class="post-body">
-                    <h4 class="post-title"><a href="{{ route('posts.show', $post->slug) }}">{{ $post->title }}</a></h4>
+                    <h2 class="post-title"><a href="{{ route('posts.show', $post->slug) }}">{{ $post->title }}</a></h2>
                     <p class="post-desc">{{ Str::limit(strip_tags($post->content), 150) }}</p>
                     <div class="post-meta d-flex align-items-center">
                         <span class="post-meta-date">{{ $post->created_at->format('d M, Y') }}</span>
@@ -67,7 +67,7 @@
             @empty
             <div class="col-12">
                 <div class="alert alert-info text-center py-5">
-                    <h4>Aucune actualité à afficher pour le moment.</h4>
+                    <h2 class="hs-4">Aucune actualité à afficher pour le moment.</h2>
                     <p>Revenez bientôt pour découvrir nos dernières réflexions et annonces.</p>
                 </div>
             </div>

@@ -6,7 +6,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Dashboard ERABA</h4>
+            <h2 class="fs-18 fw-semibold m-0">Dashboard ERABA</h2>
         </div>
     </div>
     
@@ -113,7 +113,7 @@
         <!-- Grand graphique (Rapport des dons) -->
         <div class="col-md-12 col-xl-8">
             <div class="card">
-                <div class="card-header"><h5 class="card-title mb-0">Rapport des Dons (30 derniers jours)</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Rapport des Dons (30 derniers jours)</h3></div>
                 <div class="card-body">
                     <div id="earning-reports-chart" class="apex-charts"></div>
                 </div>
@@ -125,7 +125,7 @@
     <div class="row">
         <div class="col-12">
             <div class="card">
-                <div class="card-header"><h5 class="card-title mb-0">Dernières Demandes d'Initiation</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Dernières Demandes d'Initiation</h3></div>
                 <div class="card-body">
                     <div class="table-responsive">
                         <table class="table table-centered table-hover mb-0">

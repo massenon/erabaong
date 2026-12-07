@@ -3,7 +3,7 @@
 @section('content')
 <div class="container-fluid">
 <div class="py-3 d-flex justify-content-between align-items-center">
-<h4 class="fs-18 fw-semibold m-0">Historique des Connexions</h4>
+<h2 class="fs-18 fw-semibold m-0">Historique des Connexions</h2>
 </div>
 <div class="card">
     <div class="card-body">

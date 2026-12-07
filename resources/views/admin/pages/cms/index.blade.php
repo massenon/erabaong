@@ -6,7 +6,7 @@
 <div class="container-fluid">
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Pages du site</h4>
+            <h2 class="fs-18 fw-semibold m-0">Pages du site</h2>
             <small class="text-muted">Pages libres (mentions, partenaires, annonces...) modifiables sans toucher au code.</small>
         </div>
         <a href="{{ route('admin.cms-pages.create') }}" class="btn btn-primary btn-sm">Nouvelle page</a>

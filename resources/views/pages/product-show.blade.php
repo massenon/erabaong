@@ -33,12 +33,12 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/shop.jpg') }}" alt="Boutique ERABA" title="Boutique ERABA"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Boutique ERABA" title="Boutique ERABA"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">{{ $product->name }}</h1>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item"><a href="{{ route('boutique') }}">Boutique</a></li>
@@ -67,13 +67,13 @@
                     @if($product->image)
                         <img src="{{ asset('storage/' . $product->image) }}" alt="{{ $product->name }}" loading="lazy" title="{{ $product->name }}">
                     @else
-                        <img src="{{ asset('assets/images/products/1.jpg') }}" alt="{{ $product->name }}" loading="lazy" title="{{ $product->name }}">
+                        <img width="130" height="167" loading="lazy" decoding="async" src="{{ asset('assets/images/products/1.webp') }}" alt="{{ $product->name }}" title="{{ $product->name }}">
                     @endif
                 </div><!-- /.product-img -->
               </div><!-- /.col-md-5 -->
               <div class="col-sm-12 col-md-7">
                 <div class="product-content">
-                  <h3 class="product-title">{{ $product->name }}</h3>
+                  <h2 class="product-title">{{ $product->name }}</h2>
                   <div class="product-price">
                     <span>{{ number_format($product->price, 2, ',', ' ') }} €</span>
                   </div>
@@ -87,7 +87,7 @@
                     <input type="hidden" name="product_id" value="{{ $product->id }}">
                     <div class="product-quantity d-flex align-items-center mb-30">
                       <label class="mr-20">Quantité:</label>
-                      <input type="number" name="quantity" value="1" min="1" class="form-control text-center">
+                      <input type="number" name="quantity" value="1" min="1" class="form-control text-center" aria-label="Quantité" id="product-quantity">
                     </div><!-- /.product-quantity -->
                     <button type="submit" class="btn btn-primary btn-block">
                       <i class="icon-cart"></i> <span>Ajouter au Panier</span>

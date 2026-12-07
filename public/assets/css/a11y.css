@@ -1,0 +1,405 @@
+/*==========================================================================
+   a11y.css : accessibilité (WCAG 2.2 AA), contrastes, cibles tactiles, mouvement réduit
+   et corrections d'affichage. Chargé APRÈS style.css.
+
+   Palette ERABA : vert #1a7e00 (blanc dessus : 5,2:1), vert profond #023021, rouge #CD161A
+   (5,5:1 sur blanc). Sur les fonds verts sombres, le rouge est remplacé par #ff9da0 (>= 4,5:1).
+ ==========================================================================*/
+
+/*--------------------------------------------------------------------------
+   1. Lien d'évitement, cible du lien et focus visible (WCAG 2.4.1, 2.4.7, 2.4.11)
+ --------------------------------------------------------------------------*/
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: 8px;
+  z-index: 10000;
+  padding: 12px 20px;
+  font-weight: 700;
+  color: #fff;
+  background-color: var(--color-primary-700);
+  border-radius: 0 0 4px 4px;
+  transition: top 0.15s ease;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 0;
+  color: #fff;
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+main:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+/* Fonds sombres : anneau blanc (contraste >= 3:1) */
+.footer :focus-visible,
+.header-topbar :focus-visible,
+.page-title-light :focus-visible,
+.bg-overlay :focus-visible,
+.slider :focus-visible,
+.bg-primary :focus-visible,
+.navbar .close-mobile-menu:focus-visible,
+.carousel-pause:focus-visible,
+.scroll-btn:focus-visible {
+  outline-color: #fff;
+}
+.form-control:focus-visible {
+  border-color: var(--color-primary);
+  outline-offset: 0;
+}
+
+/*--------------------------------------------------------------------------
+   2. Mouvement réduit (WCAG 2.3.3)
+ --------------------------------------------------------------------------*/
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*--------------------------------------------------------------------------
+   3. Contrastes (WCAG 1.4.3 et 1.4.11)
+ --------------------------------------------------------------------------*/
+/* Libellés rouges placés sur le bandeau vert foncé : rouge clair */
+.header-topbar .color-secondary,
+.footer .color-secondary,
+.bg-primary .color-secondary,
+.page-title-light .color-secondary {
+  color: #ff9da0 !important;
+}
+/* Messages de formulaire */
+.invalid-feedback,
+.text-danger {
+  color: #b02a37 !important;
+}
+.footer .text-danger {
+  color: #ffb3b6 !important;
+}
+.text-success {
+  color: #157347 !important;
+}
+/* Bordures de champs : 3:1 minimum sur fond blanc */
+.form-control {
+  border-color: #7d8e89;
+}
+.form-control:focus {
+  border-color: var(--color-primary);
+}
+/* Liens dans un paragraphe : soulignés, car la couleur seule ne suffit pas (WCAG 1.4.1) */
+main p a:not(.btn):not(.btn-link),
+main li a:not(.btn):not(.nav-item-link):not(.dropdown-title):not([class*="post"]):not([class*="widget"]),
+.accordion-body a,
+.rich-content a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/*--------------------------------------------------------------------------
+   4. Cibles tactiles >= 24 px (WCAG 2.5.8)
+ --------------------------------------------------------------------------*/
+.post-meta a,
+.post-meta-cat,
+.post-meta .post-meta-cat,
+.widget-tags ul li a,
+.footer-copyright-links a,
+.social-icons li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+.post-meta a {
+  padding: 4px 0;
+}
+.footer-widget-nav li a,
+.contact-list li a {
+  display: inline-block;
+  padding: 3px 0;
+}
+
+/*--------------------------------------------------------------------------
+   5. Menu mobile
+ --------------------------------------------------------------------------*/
+body.menu-lock {
+  overflow: hidden;
+}
+.navbar .navbar-toggler::before {
+  content: "";
+  position: absolute;
+  top: -16px;
+  bottom: -16px;
+  left: -12px;
+  right: -12px;
+}
+@media (max-width: 991px) {
+  .navbar .close-mobile-menu {
+    width: 44px;
+    height: 44px;
+    line-height: 42px;
+    font-size: 18px;
+  }
+  .navbar .navbar-collapse .navbar-nav .nav-item-link {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+/* Sous-menus ouverts aussi au focus clavier (en plus du survol) */
+@media (min-width: 992px) {
+  .navbar .nav-item.has-dropdown:focus-within > .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+/*--------------------------------------------------------------------------
+   6. Carrousels : bouton pause/lecture (WCAG 2.2.2)
+ --------------------------------------------------------------------------*/
+.carousel-pause {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(1, 34, 23, 0.8);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.carousel-pause:hover {
+  background: var(--color-primary-700);
+}
+.carousel-pause-icon {
+  display: block;
+  width: 12px;
+  height: 14px;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+}
+.carousel-pause.is-paused .carousel-pause-icon {
+  width: 0;
+  height: 0;
+  border-left: 12px solid #fff;
+  border-right: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  margin-left: 3px;
+}
+/* Points de navigation : cibles plus grandes et visibles */
+.slick-dots button {
+  min-width: 24px;
+}
+/* Anti-CLS : avant l'initialisation de Slick, seul le premier élément est affiché */
+.slick-carousel:not(.slick-initialized) > *:not(:first-child) {
+  display: none;
+}
+
+/*--------------------------------------------------------------------------
+   7. Image d'ouverture (hero) : balise <img> réelle, découverte tôt par le navigateur (LCP)
+ --------------------------------------------------------------------------*/
+.slider .slide-item {
+  position: relative;
+  overflow: hidden;
+}
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.slide-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.slider .slide-item > .container {
+  position: relative;
+  z-index: 2;
+}
+
+/*--------------------------------------------------------------------------
+   8. Images : dimensions réservées (anti-CLS) sans casser les hauteurs fixées par le thème
+ --------------------------------------------------------------------------*/
+:where(img[width][height]) {
+  height: auto;
+}
+.slider .slide-item.bg-overlay::before,
+.slider .slide-item.bg-overlay::after {
+  z-index: 1;
+}
+
+/*--------------------------------------------------------------------------
+   9. Maillage interne : bloc « Pour aller plus loin »
+ --------------------------------------------------------------------------*/
+.related-links {
+  padding: 50px 0 60px;
+  background-color: var(--color-gray-100);
+  border-top: 1px solid var(--color-gray-200);
+}
+.related-links-title {
+  margin-bottom: 24px;
+  font-size: 26px;
+  color: var(--color-primary-700);
+}
+.related-links-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+.related-links-list li {
+  padding: 18px 20px;
+  background: #fff;
+  border: 1px solid var(--color-gray-200);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: 4px;
+}
+.related-links-list a {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary-700);
+  text-decoration: none;
+}
+.related-links-list a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+.related-links-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4e655d;
+}
+
+/*--------------------------------------------------------------------------
+   10. Titres : le niveau de balise suit la hiérarchie du document, la taille d'origine est conservée
+ --------------------------------------------------------------------------*/
+.hs-1 { font-size: 52px; }
+.hs-2 { font-size: 42px; }
+.hs-3 { font-size: 38px; }
+.hs-4 { font-size: 32px; }
+.hs-5 { font-size: 24px; }
+.hs-6 { font-size: 18px; }
+/* Sur-titres (anciennement des h2) : même graisse et interligne que les titres */
+.heading-subtitle {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/*--------------------------------------------------------------------------
+   11. Accordéons : vrais boutons dans des titres (clavier, lecteurs d'écran, aria-expanded)
+ --------------------------------------------------------------------------*/
+.accordion-heading {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+button.accordion-title {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+:where(button.accordion-title) {
+  font: inherit;
+  color: inherit;
+}
+
+/* Citations des bandeaux (anciennement des h4) : même apparence en simple paragraphe */
+.banner-layout1 .cta-banner .cta-title {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--color-primary-700);
+}
+/* Libellés rouges sur fonds sombres (sections avec voile vert) */
+.bg-overlay .color-secondary,
+.heading-light .color-secondary,
+.work-process-layout2 .color-secondary {
+  color: #ff9da0 !important;
+}
+/* Listes de liens : cibles >= 24 px */
+.list-items li a {
+  display: inline-block;
+  padding: 3px 0;
+}
+
+/* Accordéons sur fond sombre : la question ouverte passe du vert (3,2:1) au vert clair (>= 7:1) */
+.accordion-light .accordion-item.opened .accordion-title,
+.accordion-light .accordion-item .accordion-title:hover {
+  color: #8be36a;
+}
+
+/* Lien « Rejoignez-nous » et textes de widgets : contrastes */
+.bg-overlay .text-secondary,
+.bg-primary .text-secondary,
+.text-white .text-secondary {
+  color: #ffb3b6 !important;
+}
+.widget-content > p,
+.widget-content p {
+  color: #4e655d;
+}
+
+/*--------------------------------------------------------------------------
+   12. Performance : les sections sous la ligne de flottaison ne sont mises en page qu'à l'approche de l'écran
+ --------------------------------------------------------------------------*/
+main > section.cv-auto,
+.related-links,
+.footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* Anti-CLS : l'espace des icônes est réservé avant le chargement de la police d'icônes */
+[class^="icon-"],
+[class*=" icon-"] {
+  display: inline-block;
+  min-width: 1em;
+  text-align: center;
+}
+
+/* Anti-CLS : l'image « .bg-img » du balisage est remplacée par un arrière-plan CSS par le script ; en attendant,
+   elle ne doit pas occuper de place dans le flux (sinon le contenu saute vers le haut quand le script s'exécute). */
+div.bg-img > img:only-child {
+  display: none;
+}
+
+/* Anti-CLS : images envoyées depuis l'administration (dimensions inconnues du balisage) : un ratio provisoire
+   est réservé jusqu'au chargement, puis le ratio réel de l'image prend le relais (mot-clé « auto »). */
+:where(img:not([width]):not([height])) {
+  aspect-ratio: auto 4 / 3;
+}
+.product-img img {
+  aspect-ratio: auto 130 / 167;
+}

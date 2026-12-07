@@ -1,5 +1,5 @@
 <!-- Left Sidebar Start -->
-<div class="app-sidebar-menu">
+<nav class="app-sidebar-menu" aria-label="Menu d'administration">
     <div class="h-100" data-simplebar>
 
         <!--- Sidemenu -->
@@ -8,20 +8,20 @@
             <div class="logo-box">
                 <a class='logo logo-light' href="{{ route('admin.dashboard') }}">
                     <span class="logo-sm">
-                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA">
+                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA" title="ERABA - Tableau de bord">
                     </span>
                     <span class="logo-lg">
                         {{-- Vous pouvez mettre votre logo ERABA ici --}}
-                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA">
+                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA" title="ERABA - Tableau de bord">
                     </span>
                 </a>
                 <a class='logo logo-dark' href="{{ route('admin.dashboard') }}">
                     <span class="logo-sm">
-                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA">
+                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA" title="ERABA - Tableau de bord">
                     </span>
                     <span class="logo-lg">
                         {{-- Et ici pour le mode sombre --}}
-                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA">
+                        <img src="{{ asset('assets/images/logo/eraba-logo.png') }}" width="160" height="50" alt="Logo de l'ONG ERABA" title="ERABA - Tableau de bord">
                     </span>
                 </a>
             </div>
@@ -196,22 +196,11 @@
                 @endif
 
             </ul>
-                    </div>
-                </li>
-
-                <li>
-                    <a href="{{ route('admin.login-logs.index') }}">
-                        <i data-feather="shield"></i>
-                        <span> Logs de Connexion </span>
-                    </a>
-                </li>
-
-            </ul>
         </div>
         <!-- End Sidebar -->
 
         <div class="clearfix"></div>
 
     </div>
-</div>
+</nav>
 <!-- Left Sidebar End -->

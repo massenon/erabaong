@@ -3,7 +3,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Modifier : {{ $user->name }}</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Modifier : {{ $user->name }}</h2></div>
 
     @if ($errors->any())
         <div class="alert alert-danger">

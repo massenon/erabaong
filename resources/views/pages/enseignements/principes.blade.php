@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout2 page-title-light bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/8.jpg') }}" alt="Un livre de sagesse ancien ouvert" title="Un livre de sagesse ancien ouvert"></div>
+      <div class="bg-img"><img width="1600" height="707" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/8.webp') }}" alt="Un livre de sagesse ancien ouvert" title="Un livre de sagesse ancien ouvert"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-lg-8 col-xl-7">
@@ -19,7 +19,7 @@
               <a href="{{ route('soutenir.initie') }}" class="btn btn-white-style2 mb-10 mr-30"><span>Devenir Initié</span><i class="icon-arrow-right-up"></i></a>
               <a href="{{ route('faq') }}" class="btn btn-white btn-outlined mb-10"><span>Consulter la FAQ</span></a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex  align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Nos Enseignements</li>
@@ -38,8 +38,8 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-8 offset-lg-2 col-xl-6 offset-xl-3">
             <div class="text-center px-xl-4">
-              <h2 class="heading-subtitle">Les Fondements de la Sagesse d'ERABA</h2>
-              <h3 class="heading-title mb-50">Trois Piliers pour Votre Transformation</h3>
+              <p class="heading-subtitle">Les Fondements de la Sagesse d'ERABA</p>
+              <h2 class="heading-title mb-50">Trois Piliers pour Votre Transformation</h2>
             </div>
           </div>
         </div>
@@ -47,10 +47,10 @@
           <!-- Pilier #1 -->
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
-              <div class="service-img"><img src="{{ asset('assets/images/services/5.jpg') }}" alt="Symbole des 16 principes" title="Symbole des 16 principes" loading="lazy" decoding="async"></div>
+              <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/5.webp') }}" alt="Symbole des 16 principes" title="Symbole des 16 principes" loading="lazy" decoding="async"></div>
               <div class="service-body">
                 <div class="service-icon"><i class="fas fa-list-ol"></i></div>
-                <h4 class="service-title"><a href="{{ route('enseignements.les-16-principes') }}">Les 16 Principes de Mahou</a></h4>
+                <h3 class="service-title"><a href="{{ route('enseignements.les-16-principes') }}">Les 16 Principes de Mahou</a></h3>
                 <p class="service-desc">Le cadre de vie. Les lois universelles de la réussite et de l'harmonie. Connaître et respecter ces principes est la condition pour créer son propre paradis.</p>
                 <div class="divider"></div>
                 <a href="{{ route('enseignements.les-16-principes') }}" class="btn btn-primary-200 btn-link btn-underlined"><span>Découvrir</span><i class="icon-arrow-right-up"></i></a>
@@ -60,7 +60,7 @@
           <!-- Pilier #2 -->
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
-              <div class="service-img"><img src="{{ asset('assets/images/services/6.jpg') }}" alt="Symbole du Vodoun Sacré" title="Symbole du Vodoun Sacré" loading="lazy" decoding="async"></div>
+              <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/6.webp') }}" alt="Symbole du Vodoun Sacré" title="Symbole du Vodoun Sacré" loading="lazy" decoding="async"></div>
               <div class="service-body">
                 <div class="service-icon"><i class="fas fa-book-open"></i></div>
                 <h4 class="service-title"><a href="{{ route('enseignements.vodoun-parole-vivante') }}">Le Vodoun, Parole Vivante</a></h4>
@@ -73,7 +73,7 @@
           <!-- Pilier #3 -->
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
-              <div class="service-img"><img src="{{ asset('assets/images/services/7.jpg') }}" alt="Personne épanouie dans un lieu paradisiaque" title="Personne épanouie dans un lieu paradisiaque" loading="lazy" decoding="async"></div>
+              <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/7.webp') }}" alt="Personne épanouie dans un lieu paradisiaque" title="Personne épanouie dans un lieu paradisiaque" loading="lazy" decoding="async"></div>
               <div class="service-body">
                 <div class="service-icon"><i class="fas fa-heart"></i></div>
                 <h4 class="service-title"><a href="{{ route('enseignements.creer-son-paradis') }}">Créer son Paradis sur Terre</a></h4>
@@ -97,22 +97,22 @@
             <div class="banner-text-wrap">
               <div class="banner-text">
                 <div class="heading-layout2 heading-light mb-50">
-                  <h2 class="heading-subtitle color-secondary">La Carte de la Vie</h2>
-                  <h3 class="heading-title mb-30">Les 16 Principes de Mahou-Adimoula</h3>
+                  <p class="heading-subtitle color-secondary">La Carte de la Vie</p>
+                  <h2 class="heading-title mb-30">Les 16 Principes de Mahou-Adimoula</h2>
                   <p class="heading-desc">Transmis par le divin, ces 16 principes sont les lois fondamentales qui régissent l'univers et le succès. Les ignorer, c'est naviguer à l'aveugle. Les maîtriser, c'est prendre la barre de votre destinée.</p>
                 </div>
               </div>
               <div class="accordion accordion-light" id="accordion1">
                 <div class="accordion-item opened">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse1"><a class="accordion-title" href="#">Principe 1 : La Loi de la Cause et de l'Effet</a></div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">Principe 1 : La Loi de la Cause et de l'Effet</button></h3></div>
                   <div id="collapse1" class="collapse show" data-bs-parent="#accordion1"><div class="accordion-body"><p>Chaque pensée, parole et action est une graine que vous plantez. Vous récolterez inévitablement les fruits de ce que vous avez semé. Apprenez à semer consciemment.</p></div></div>
                 </div>
                 <div class="accordion-item">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse2"><a class="accordion-title" href="#">Principe 2 : La Loi de la Vibration</a></div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">Principe 2 : La Loi de la Vibration</button></h3></div>
                   <div id="collapse2" class="collapse" data-bs-parent="#accordion1"><div class="accordion-body"><p>Tout dans l'univers est énergie et vibration. Vous attirez à vous ce qui vibre à la même fréquence que vous. Élevez votre vibration pour attirer le meilleur.</p></div></div>
                 </div>
                 <div class="accordion-item">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse3"><a class="accordion-title" href="#">Principe 3 : La Loi du Rythme</a></div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">Principe 3 : La Loi du Rythme</button></h3></div>
                   <div id="collapse3" class="collapse" data-bs-parent="#accordion1"><div class="accordion-body"><p>Tout a des cycles, des marées, des hauts et des bas. Comprendre ce principe vous permet de ne pas désespérer dans les moments difficiles et de ne pas être arrogant dans le succès.</p></div></div>
                 </div>
               </div>
@@ -121,7 +121,7 @@
           </div>
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6">
             <div class="banner-img">
-              <img src="{{ asset('assets/images/banners/4.jpg') }}" alt="Symboles mystiques représentant les lois de l'univers" class="w-100" title="Symboles mystiques représentant les lois de l'univers" loading="lazy" decoding="async">
+              <img width="548" height="599" src="{{ asset('assets/images/banners/4.webp') }}" alt="Symboles mystiques représentant les lois de l'univers" class="w-100" title="Symboles mystiques représentant les lois de l'univers" loading="lazy" decoding="async">
             </div>
           </div>
         </div>
@@ -136,16 +136,16 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6">
             <div class="heading-layout2 mb-70">
-              <h2 class="heading-subtitle">La Source de la Connaissance</h2>
-              <h3 class="heading-title">Le Vodoun, Parole Vivante</h3>
+              <p class="heading-subtitle">La Source de la Connaissance</p>
+              <h2 class="heading-title">Le Vodoun, Parole Vivante</h2>
             </div>
           </div>
         </div>
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="slider-nav-thumbnails z-index-1">
-              <div class="testimonial-thmb"><img src="{{ asset('assets/images/testimonials/thumbs/3.jpg') }}" alt="Symbole de la spiritualité africaine" title="Symbole de la spiritualité africaine" loading="lazy" decoding="async"></div>
-              <div class="testimonial-thmb"><img src="{{ asset('assets/images/testimonials/thumbs/2.jpg') }}" alt="Portrait du Guide Edomahoussi" title="Portrait du Guide Edomahoussi" loading="lazy" decoding="async"></div>
+              <div class="testimonial-thmb"><img width="76" height="76" src="{{ asset('assets/images/testimonials/thumbs/3.webp') }}" alt="Symbole de la spiritualité africaine" title="Symbole de la spiritualité africaine" loading="lazy" decoding="async"></div>
+              <div class="testimonial-thmb"><img width="80" height="76" src="{{ asset('assets/images/testimonials/thumbs/2.webp') }}" alt="Portrait du Guide Edomahoussi" title="Portrait du Guide Edomahoussi" loading="lazy" decoding="async"></div>
             </div>
           </div>
           <div class="col-sm-12 col-md-12 col-lg-8">
@@ -178,8 +178,8 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-10 col-xl-7">
             <div class="heading-layout2 mb-60">
-              <h2 class="heading-subtitle">L'Objectif Ultime</h2>
-              <h3 class="heading-title">Créer Votre Paradis sur Terre</h3>
+              <p class="heading-subtitle">L'Objectif Ultime</p>
+              <h2 class="heading-title">Créer Votre Paradis sur Terre</h2>
               <p class="heading-desc">La connaissance n'est rien sans l'application. Le but de nos enseignements est de vous donner les outils concrets pour transformer votre vie quotidienne en un royaume d'amour, de bonheur et d'abondance. Votre paradis n'est pas un lieu lointain, il est dans votre cœur et attend d'être manifesté.</p>
             </div>
           </div>
@@ -188,7 +188,7 @@
           <div class="col-sm-12 col-md-12 col-lg-8">
             <div class="sticky-top">
               <div class="map-wrapper position-relative">
-                <img src="{{ asset('assets/images/maps/world-map2.png') }}" class="w-100" alt="Personne épanouie contemplant un paysage magnifique" title="Personne épanouie contemplant un paysage magnifique" loading="lazy" decoding="async">
+                <img width="840" height="452" src="{{ asset('assets/images/maps/world-map2.png') }}" class="w-100" alt="Personne épanouie contemplant un paysage magnifique" title="Personne épanouie contemplant un paysage magnifique" loading="lazy" decoding="async">
               </div>
             </div>
           </div>

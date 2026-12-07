@@ -5,7 +5,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Catégories d'Actualités</h4>
+        <h2 class="fs-18 fw-semibold m-0">Catégories d'Actualités</h2>
         <a href="{{ route('admin.categories.create') }}" class="btn btn-primary"><i class="mdi mdi-plus"></i> Ajouter une catégorie</a>
     </div>
 

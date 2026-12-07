@@ -1,12 +1,14 @@
+@if(! request()->is('admin*'))
+    @include('errors.public-404')
+@else
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="utf-8" />
     <title>Erreur 404 | Page Introuvable</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- App favicon -->
-    <link rel="shortcut icon" href="{{ asset('admin-assets/images/favicon.ico') }}">
+    @include('layouts.partials.favicon')
     <!-- App css -->
     <link href="{{ asset('admin-assets/css/app.min.css') }}" rel="stylesheet" type="text/css" id="app-style" />
     <!-- Icons -->
@@ -54,3 +56,4 @@
     <script src="{{ asset('admin-assets/js/app.js') }}"></script>
 </body>
 </html>
+@endif

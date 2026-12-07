@@ -3,13 +3,14 @@
 @section('robots', 'noindex,follow')
 
 @section('content')
+    <h1 class="visually-hidden">Votre panier</h1>
     <!-- ========================
        page title 
     =========================== -->
     <section class="page-title-layout5 py-0">
       <div class="breadcrumb-area">
         <div class="container">
-          <nav>
+          <nav aria-label="Fil d\'Ariane">
             <ol class="breadcrumb d-flex justify-content-center mb-0">
               <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
               <li class="breadcrumb-item"><a href="{{ route('boutique') }}">Boutique</a></li>
@@ -34,7 +35,7 @@
             @if(Cart::isEmpty())
                 <div class="cart-empty text-center mt-50">
                     <i class="fas fa-shopping-basket fa-4x text-gray mb-30"></i>
-                    <h4 class="mb-30">Votre panier est actuellement vide.</h4>
+                    <h2 class="mb-30 hs-4">Votre panier est actuellement vide.</h2>
                     <a href="{{ route('boutique') }}" class="btn btn-primary">
                         <span>Retourner à la boutique</span><i class="icon-arrow-right-up"></i>
                     </a>
@@ -56,14 +57,14 @@
                       <tr>
                         <td class="cart-product">
                           <div class="cart-product-img"><img src="{{ asset('storage/' . $item->attributes->image) }}" alt="{{ $item->name }}" title="{{ $item->name }}" loading="lazy" decoding="async"></div>
-                          <h5 class="cart-product-title"><a href="{{ route('products.show', $item->attributes->slug) }}">{{ $item->name }}</a></h5>
+                          <h3 class="cart-product-title"><a href="{{ route('products.show', $item->attributes->slug) }}">{{ $item->name }}</a></h3>
                         </td>
                         <td class="cart-product-price">{{ number_format($item->price, 2, ',', ' ') }} €</td>
                         <td class="cart-product-quantity">
                             <form action="{{ route('cart.update') }}" method="POST">
                                 @csrf
                                 <input type="hidden" name="id" value="{{ $item->id }}">
-                                <input type="number" name="quantity" value="{{ $item->quantity }}" min="1" class="form-control" onchange="this.form.submit()">
+                                <input type="number" name="quantity" value="{{ $item->quantity }}" min="1" class="form-control" aria-label="Quantité de {{ $item->name }}" data-autosubmit>
                             </form>
                         </td>
                         <td class="cart-product-total">{{ number_format($item->price * $item->quantity, 2, ',', ' ') }} €</td>
@@ -71,7 +72,7 @@
                             <form action="{{ route('cart.remove') }}" method="POST">
                                 @csrf
                                 <input type="hidden" name="id" value="{{ $item->id }}">
-                                <button type="submit" class="btn btn-link"><i class="fas fa-times"></i></button>
+                                <button type="submit" class="btn btn-link" aria-label="Retirer {{ $item->name }} du panier"><i class="fas fa-times" aria-hidden="true"></i></button>
                             </form>
                         </td>
                       </tr>
@@ -86,7 +87,7 @@
                     </div>
                     <div class="col-sm-12 col-md-6 text-md-end">
                         <div class="cart-total-amount">
-                            <h6>Total du Panier : <span>{{ number_format(Cart::getTotal(), 2, ',', ' ') }} €</span></h6>
+                            <h4 class="hs-6">Total du Panier : <span>{{ number_format(Cart::getTotal(), 2, ',', ' ') }} €</span></h4>
                         </div>
                         <a href="{{ route('checkout.index') }}" class="btn btn-primary">Valider la Commande</a>
                     </div>

@@ -16,7 +16,7 @@
     <div class="col-lg-4">
         <div class="card">
             <div class="card-body">
-                <h6 class="mb-3">Publication</h6>
+                <h3 class="h6 mb-3">Publication</h3>
                 <div class="form-check form-switch mb-2">
                     <input class="form-check-input" type="checkbox" role="switch" id="is_published" name="is_published" value="1" @checked(old('is_published', $page->is_published))>
                     <label class="form-check-label" for="is_published">Page publiée</label>
@@ -37,7 +37,7 @@
         </div>
         <div class="card">
             <div class="card-body">
-                <h6 class="mb-3">Référencement (SEO)</h6>
+                <h3 class="h6 mb-3">Référencement (SEO)</h3>
                 <div class="mb-3">
                     <label for="meta_title" class="form-label">Titre SEO</label>
                     <input type="text" id="meta_title" name="meta_title" class="form-control" value="{{ old('meta_title', $page->meta_title) }}" maxlength="255" placeholder="Par défaut : titre de la page">

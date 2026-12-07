@@ -14,7 +14,7 @@
 
     <div class="py-3 d-flex align-items-lg-center flex-lg-row flex-column gap-2">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Dashboard ERABA</h4>
+            <h2 class="fs-18 fw-semibold m-0">Dashboard ERABA</h2>
             <small class="text-muted">{{ $stats->label() }} · comparé aux {{ $stats->days() }} jours précédents</small>
         </div>
 
@@ -104,13 +104,13 @@
     <div class="row g-3">
         <div class="col-xl-8">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Évolution du trafic</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Évolution du trafic</h3></div>
                 <div class="card-body"><div id="traffic-chart" class="apex-charts"></div></div>
             </div>
         </div>
         <div class="col-xl-4">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Sources de trafic</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Sources de trafic</h3></div>
                 <div class="card-body">
                     @if(count($sources))
                         <div id="sources-chart" class="apex-charts"></div>
@@ -125,13 +125,13 @@
     <div class="row g-3 mt-0">
         <div class="col-xl-7">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Formulaires reçus</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Formulaires reçus</h3></div>
                 <div class="card-body"><div id="conversions-chart" class="apex-charts"></div></div>
             </div>
         </div>
         <div class="col-xl-5">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Pages les plus visitées</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Pages les plus visitées</h3></div>
                 <div class="card-body">
                     @php($maxViews = max(1, $topPages->max('total') ?? 1))
                     @forelse($topPages as $page)
@@ -156,7 +156,7 @@
     <div class="row g-3 mt-0">
         <div class="col-xl-6">
             <div class="card h-100">
-                <div class="card-header d-flex justify-content-between"><h5 class="card-title mb-0">Derniers messages</h5><a href="{{ route('admin.contacts.index') }}" class="fs-13">Tout voir</a></div>
+                <div class="card-header d-flex justify-content-between"><h3 class="card-title mb-0 fs-16">Derniers messages</h3><a href="{{ route('admin.contacts.index') }}" class="fs-13">Tout voir</a></div>
                 <div class="card-body">
                     <div class="table-responsive">
                         <table class="table table-sm table-centered mb-0">
@@ -179,7 +179,7 @@
         </div>
         <div class="col-xl-6">
             <div class="card h-100">
-                <div class="card-header d-flex justify-content-between"><h5 class="card-title mb-0">Dernières demandes d'initiation</h5><a href="{{ route('admin.initiations.index') }}" class="fs-13">Tout voir</a></div>
+                <div class="card-header d-flex justify-content-between"><h3 class="card-title mb-0 fs-16">Dernières demandes d'initiation</h3><a href="{{ route('admin.initiations.index') }}" class="fs-13">Tout voir</a></div>
                 <div class="card-body">
                     <div class="table-responsive">
                         <table class="table table-sm table-centered mb-0">

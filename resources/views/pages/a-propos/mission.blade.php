@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/1.jpg') }}" alt="Un chemin s'ouvrant vers la lumière" title="Un chemin s'ouvrant vers la lumière"></div>
+      <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/1.webp') }}" alt="Un chemin s'ouvrant vers la lumière" title="Un chemin s'ouvrant vers la lumière"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
@@ -26,7 +26,7 @@
                 <span>Nous Contacter</span>
               </a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Notre Mission</li>
@@ -45,15 +45,15 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-7 col-xl-6 order-2 order-xl-1">
             <div class="banner-img">
-              <img src="{{ asset('assets/images/banners/10.jpg') }}" alt="banner" class="w-100" title="banner" loading="lazy" decoding="async">
+              <img width="499" height="546" src="{{ asset('assets/images/banners/10.webp') }}" alt="banner" class="w-100" title="banner" loading="lazy" decoding="async">
               <div class="banner-statistics">
-                <h3 class="statistics-title">ROYAUME DE MAHOU ADIMOULA</h3>
+                <h2 class="statistics-title">ROYAUME DE MAHOU ADIMOULA</h2>
                 <p class="statistics-desc">"Votre paradis se trouve dans votre coeur. Nous vous donnons les clés pour
                   l'atteindre."
                 </p>
                 <ul class="features-list-layout1 features-light list-unstyled mb-0">
                   <li class="feature-item">
-                    <h4 class="feature-title mb-0">Révéler la Vérité cachée dans le Vodoun Sacré.</h4>
+                    <h3 class="feature-title mb-0">Révéler la Vérité cachée dans le Vodoun Sacré.</h3>
                   </li>
                   <li class="feature-item">
                     <h4 class="feature-title mb-0">Prouver que nul n'est voué à l'échec.</h4>
@@ -64,14 +64,14 @@
           </div><!-- /.col-xl-6 -->
           <div class="col-sm-12 col-md-12 col-lg-5 col-xl-6 order-1 order-xl-2">
             <div class="heading heading-layout2 mb-50">
-              <h2 class="heading-subtitle">Le Royaume d'Amour, de Bonheur et d'Abondance</h2>
-              <h3 class="heading-title">Accompagner chaque âme sur le chemin de son succès, telle est notre
-                raison d'être.</h3>
+              <p class="heading-subtitle">Le Royaume d'Amour, de Bonheur et d'Abondance</p>
+              <h2 class="heading-title">Accompagner chaque âme sur le chemin de son succès, telle est notre
+                raison d'être.</h2>
             </div><!-- /.heading-layout2 -->
             <div class="banner-text">
               <div class="banner-text-inner">
                 <p class="color-primary-200 fw-bold">Mahou-Adimoula, le créateur suprême, a montré le vrai chemin par son
-                messager, **le guide Edomahoussi**. Sa propre histoire, marquée par l'épreuve et la révélation, est le
+                messager, <strong>le guide Edomahoussi</strong>. Sa propre histoire, marquée par l'épreuve et la révélation, est le
                 témoignage vivant que la transformation est possible pour tous.
               </p>
               <p class="mb-30">ERABA n'est pas là pour offrir un paradis lointain et inaccessible. Notre mission est de
@@ -93,13 +93,13 @@
         Services Layout 2 - Le Hub de Découverte
     =========================== -->
     <section class="services-layout2 services-carousel py-130 bg-overlay bg-overlay-primary-gradient">
-      <div class="bg-img"><img src="{{ asset('assets/images/backgrounds/1.jpg') }}" alt="Fond spirituel abstrait" title="Fond spirituel abstrait"></div>
+      <div class="bg-img"><img width="1600" height="1099" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/1.webp') }}" alt="Fond spirituel abstrait" title="Fond spirituel abstrait"></div>
       <div class="container">
         <div class="row">
           <div class="col-12">
             <div class="heading heading-light mb-50 text-center">
-              <h2 class="heading-subtitle">Plongez au coeur de notre univers</h2>
-              <h3 class="heading-title">Explorez les fondements d'ERABA</h3>
+              <p class="heading-subtitle">Plongez au coeur de notre univers</p>
+              <h2 class="heading-title">Explorez les fondements d'ERABA</h2>
             </div>
           </div>
         </div>
@@ -110,7 +110,7 @@
               
               <div class="service-item">
                 <div class="service-body" style="margin-top: 50px;">
-                  <h4 class="service-title"><a href="{{ route('a-propos.histoire') }}">Notre Histoire</a></h4>
+                  <h3 class="service-title"><a href="{{ route('a-propos.histoire') }}">Notre Histoire</a></h3>
                   <p class="service-desc">Découvrez le récit de la révélation divine qui a donné naissance à une mission sacrée.</p>
                   <div class="divider"></div>
                   <a href="{{ route('a-propos.histoire') }}" class="btn btn-primary-200 btn-link btn-underlined"><span>Lire la suite</span><i class="icon-arrow-right-up"></i></a>

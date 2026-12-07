@@ -12,7 +12,12 @@ use App\Models\Album;
 class PageController extends Controller
 {
     // Pages principales
-    public function home() { return view('pages.home'); }
+    public function home()
+    {
+        $latestPosts = Post::published()->with('category')->orderByDesc('published_at')->orderByDesc('id')->take(4)->get();
+
+        return view('pages.home', compact('latestPosts'));
+    }
     public function contact() { return view('pages.contact'); }
     public function faq() { return $this->staticView('pages.faq'); }
 

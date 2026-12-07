@@ -9,7 +9,7 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/4.jpg') }}" alt="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA" title="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA"></div>
+      <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA" title="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
@@ -25,7 +25,7 @@
                 <span>Prendre Contact</span>
               </a>
             </div>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex align-items-center justify-content-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Le Guide Edomahoussi</li>
@@ -44,8 +44,8 @@
         <div class="row">
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
             <div class="heading-layout2 text-center px-xl-4 mb-50">
-              <h2 class="heading-subtitle">Le Vaisseau d'une Mission Sacrée</h2>
-              <h3 class="heading-title">Découvrez les facettes de l'homme qui incarne la vision et la sagesse d'ERABA.</h3>
+              <p class="heading-subtitle">Le Vaisseau d'une Mission Sacrée</p>
+              <h2 class="heading-title">Découvrez les facettes de l'homme qui incarne la vision et la sagesse d'ERABA.</h2>
             </div><!-- /heading -->
           </div><!-- /.col-lg-8 -->
         </div><!-- /.row -->
@@ -54,7 +54,7 @@
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="certificate text-center">
               <div class="certificate-body">
-                <h4 class="certificate-title">Le Messager Choisi</h4>
+                <h3 class="certificate-title">Le Messager Choisi</h3>
                 <p class="certificate-desc">Son parcours, marqué par la souffrance et la rédemption, a fait de lui le vaisseau parfait pour la mission d'ERABA. Son expérience personnelle est la source de sa légitimité et de sa compassion.</p>
               </div>
             </div>
@@ -91,32 +91,26 @@
             <div class="banner-text-wrap">
               <div class="banner-text">
                 <div class="heading-layout2 heading-light mb-50">
-                  <h2 class="heading-subtitle color-secondary">Une vie pour prouver que nul n'est voué à l'échec</h2>
-                  <h3 class="heading-title mb-30">Ses Croyances Fondamentales</h3>
+                  <p class="heading-subtitle color-secondary">Une vie pour prouver que nul n'est voué à l'échec</p>
+                  <h2 class="heading-title mb-30">Ses Croyances Fondamentales</h2>
                   <p class="heading-desc">Le Guide Edomahoussi est la preuve vivante des enseignements qu'il transmet. Sa philosophie, née de son expérience, est un guide pratique pour la transformation personnelle.</p>
                 </div>
               </div><!-- /.banner-text -->
               <div class="accordion accordion-light" id="accordion1">
                 <div class="accordion-item opened">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse1">
-                    <a class="accordion-title" href="#">Sur la Souffrance</a>
-                  </div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">Sur la Souffrance</button></h3></div>
                   <div id="collapse1" class="collapse show" data-bs-parent="#accordion1">
                     <div class="accordion-body"><p>La souffrance n'est pas une punition, mais une enseignante. C'est dans l'épreuve que l'on trouve la force de se transformer et d'accepter sa véritable mission de vie.</p></div>
                   </div>
                 </div>
                 <div class="accordion-item">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse2">
-                    <a class="accordion-title" href="#">Sur le Succès</a>
-                  </div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">Sur le Succès</button></h3></div>
                   <div id="collapse2" class="collapse" data-bs-parent="#accordion1">
                     <div class="accordion-body"><p>Le vrai succès n'est pas matériel. C'est un état intérieur d'harmonie, de paix et d'abondance qui devient accessible lorsque l'on s'aligne avec les principes divins.</p></div>
                   </div>
                 </div>
                 <div class="accordion-item">
-                  <div class="accordion-header" data-bs-toggle="collapse" data-bs-target="#collapse3">
-                    <a class="accordion-title" href="#">Sur la Mission de Vie</a>
-                  </div>
+                  <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">Sur la Mission de Vie</button></h3></div>
                   <div id="collapse3" class="collapse" data-bs-parent="#accordion1">
                     <div class="accordion-body"><p>Chaque être a une mission. La découvrir et l'accepter est la clé pour libérer son plein potentiel et contribuer au bien de l'humanité, tout en recevant les bénédictions qui en découlent.</p></div>
                   </div>
@@ -126,7 +120,7 @@
           </div><!-- /.col-xl-6 -->
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6">
             <div class="banner-img">
-              <img src="{{ asset('assets/images/banners/4.jpg') }}" alt="Le Guide Edomahoussi en posture de méditation ou d'enseignement" class="w-100" title="Le Guide Edomahoussi en posture de méditation ou d'enseignement" loading="lazy" decoding="async">
+              <img width="548" height="599" src="{{ asset('assets/images/banners/4.webp') }}" alt="Le Guide Edomahoussi en posture de méditation ou d'enseignement" class="w-100" title="Le Guide Edomahoussi en posture de méditation ou d'enseignement" loading="lazy" decoding="async">
               <div class="banner-statistics">
                 <h3 class="statistics-title">"Le Vodoun est sacré. Il contient la parole vivante. Les vérités cachées pendant des siècles à l'humanité."</h3>
                 <p class="statistics-desc">

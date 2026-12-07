@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3">
-        <h4 class="fs-18 fw-semibold m-0">Réglages Généraux</h4>
+        <h2 class="fs-18 fw-semibold m-0">Réglages Généraux</h2>
     </div>
 
     @if(session('success'))
@@ -21,7 +21,7 @@
             <div class="col-lg-6">
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Informations Générales</h5>
+                        <h3 class="card-title mb-4 fs-16">Informations Générales</h3>
                         
                         <div class="mb-3">
                             <label for="app_name" class="form-label">Nom du Site</label>
@@ -53,7 +53,7 @@
 
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Réseaux Sociaux</h5>
+                        <h3 class="card-title mb-4 fs-16">Réseaux Sociaux</h3>
                         <div class="mb-3">
                             <label for="social_facebook" class="form-label">Lien Facebook</label>
                             <input type="url" class="form-control" id="social_facebook" name="social_facebook" value="{{ $settings['social_facebook'] ?? '' }}" placeholder="https://facebook.com/eraba">
@@ -72,7 +72,7 @@
 
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Référencement (SEO)</h5>
+                        <h3 class="card-title mb-4 fs-16">Référencement (SEO)</h3>
                         <div class="mb-3">
                             <label for="seo_site_title" class="form-label">Titre du site (suffixe des balises &lt;title&gt;)</label>
                             <input type="text" class="form-control" id="seo_site_title" name="seo_site_title" maxlength="70" value="{{ $settings['seo_site_title'] ?? '' }}" placeholder="ERABA">
@@ -93,7 +93,7 @@
 
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Alertes de nouveaux formulaires</h5>
+                        <h3 class="card-title mb-4 fs-16">Alertes de nouveaux formulaires</h3>
                         <div class="mb-3">
                             <label for="notification_email" class="form-label">E-mail destinataire des alertes</label>
                             <input type="email" class="form-control" id="notification_email" name="notification_email" value="{{ $settings['notification_email'] ?? '' }}" placeholder="contact@erabaong.com">
@@ -108,7 +108,7 @@
 
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Outils de mesure</h5>
+                        <h3 class="card-title mb-4 fs-16">Outils de mesure</h3>
                         <div class="mb-3">
                             <label for="ga_measurement_id" class="form-label">Google Analytics 4 (ID de mesure)</label>
                             <input type="text" class="form-control" id="ga_measurement_id" name="ga_measurement_id" value="{{ $settings['ga_measurement_id'] ?? '' }}" placeholder="G-XXXXXXXXXX">
@@ -139,7 +139,7 @@
         <div class="card-body">
             <form action="{{ route('admin.settings.store') }}" method="POST">
                 @csrf
-                <h5 class="card-title mb-4">Moyens de Paiement</h5>
+                <h3 class="card-title mb-4 fs-16">Moyens de Paiement</h3>
 
                 {{-- PAIEMENT MANUEL --}}
                 <div class="row mb-3 align-items-center">
@@ -208,7 +208,7 @@
                 
                 <div class="card">
                     <div class="card-body">
-                        <h5 class="card-title mb-4">Configuration SMTP (Envoi d'e-mails)</h5>
+                        <h3 class="card-title mb-4 fs-16">Configuration SMTP (Envoi d'e-mails)</h3>
                         <p class="text-muted">Ces valeurs surchargent celles du fichier `.env`. Modifiez avec précaution.</p>
                         <div class="mb-3"><label for="mail_mailer" class="form-label">Mailer</label><input type="text" class="form-control" id="mail_mailer" name="mail_mailer" value="{{ $settings['mail_mailer'] ?? config('mail.default') }}" placeholder="smtp"></div>
                         <div class="mb-3"><label for="mail_host" class="form-label">Hôte SMTP</label><input type="text" class="form-control" id="mail_host" name="mail_host" value="{{ $settings['mail_host'] ?? config('mail.mailers.smtp.host') }}"></div>

@@ -9,12 +9,12 @@
        page title 
     =========================== -->
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
-      <div class="bg-img"><img src="{{ asset('assets/images/page-titles/1.jpg') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
+      <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/1.webp') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
       <div class="container">
         <div class="row">
           <div class="col-12 col-xl-6 offset-xl-3">
             <h1 class="pagetitle-heading">Mentions Légales</h1>
-            <nav>
+            <nav aria-label="Fil d\'Ariane">
               <ol class="breadcrumb d-flex justify-content-center align-items-center mt-90 mb-0">
                 <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Mentions Légales</li>
@@ -37,7 +37,7 @@
             </div>
             
             <div class="text-block">
-              <h4 class="text-block-title">1. Informations sur l'éditeur du site</h4>
+              <h2 class="text-block-title">1. Informations sur l'éditeur du site</h2>
               <p class="text-block-desc">
                 <strong>Dénomination sociale :</strong> Organisation Non Gouvernementale ERABA<br>
                 <strong>Siège social :</strong> Doudoua, Zone Nago, Bénin<br>
@@ -48,7 +48,7 @@
             </div>
 
             <div class="text-block">
-              <h4 class="text-block-title">2. Hébergement du site</h4>
+              <h3 class="text-block-title">2. Hébergement du site</h3>
               <p class="text-block-desc">
                 Le site ERABA est hébergé par :<br>
                 <strong>Nom de l'hébergeur :</strong> TRUEHOST<br>

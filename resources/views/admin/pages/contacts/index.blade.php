@@ -7,7 +7,7 @@
 
     <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
         <div class="flex-grow-1">
-            <h4 class="fs-18 fw-semibold m-0">Messages de Contact</h4>
+            <h2 class="fs-18 fw-semibold m-0">Messages de Contact</h2>
         </div>
     </div>
 
@@ -15,7 +15,7 @@
         <div class="col-12">
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-3">Liste des messages reçus</h5>
+                    <h3 class="card-title mb-3 fs-16">Liste des messages reçus</h3>
                     {{-- AJOUTER CE BLOC --}}
                     @if(session('success'))
                         <div class="alert alert-success">{{ session('success') }}</div>

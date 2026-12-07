@@ -26,7 +26,7 @@
 
 # --- Compression (gzip) ---
 <IfModule mod_deflate.c>
-    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/xhtml+xml
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/xhtml+xml application/manifest+json
     AddOutputFilterByType DEFLATE application/javascript text/javascript application/json application/ld+json
     AddOutputFilterByType DEFLATE image/svg+xml font/ttf font/otf application/vnd.ms-fontobject
 </IfModule>
@@ -41,6 +41,8 @@
     ExpiresByType image/avif "access plus 1 year"
     ExpiresByType image/svg+xml "access plus 1 year"
     ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType image/vnd.microsoft.icon "access plus 1 year"
+    ExpiresByType application/manifest+json "access plus 1 day"
     ExpiresByType font/woff "access plus 1 year"
     ExpiresByType font/woff2 "access plus 1 year"
     ExpiresByType text/css "access plus 1 month"
@@ -48,9 +50,26 @@
     ExpiresByType text/javascript "access plus 1 month"
 </IfModule>
 
+# --- Types MIME utilisés par le site (certains hébergements ne connaissent pas webp / woff2 / webmanifest) ---
+<IfModule mod_mime.c>
+    AddType image/webp .webp
+    AddType font/woff2 .woff2
+    AddType font/woff .woff
+    AddType application/manifest+json .webmanifest
+</IfModule>
+
 <IfModule mod_headers.c>
-    <FilesMatch "\.(jpe?g|png|gif|webp|avif|svg|ico|woff2?|css|js)$">
+    # Polices et images : un an (les noms de fichiers ne changent pas sans changement de contenu)
+    <FilesMatch "\.(woff2?|webp|png|jpe?g|gif|svg|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    # CSS et JS : 30 jours (les bundles app.min.* sont appelés avec ?v=date : cache longue durée sans risque)
+    <FilesMatch "\.(css|js)$">
         Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    # Manifeste de l'application : un jour
+    <FilesMatch "\.webmanifest$">
+        Header set Cache-Control "public, max-age=86400"
     </FilesMatch>
     # Les fichiers générés par Vite sont versionnés (hash dans le nom) : cache longue durée
     <FilesMatch "^app-.*\.(css|js)$">

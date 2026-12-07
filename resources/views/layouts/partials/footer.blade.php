@@ -4,19 +4,15 @@
             <div class="row">
                 <div class="col-12 col-lg-3">
                     <div class="footer-widget-about">
-                        <h6 class="footer-widget-title">À Propos d'ERABA</h6>
+                        <p class="footer-widget-title h6">À Propos d'ERABA</p>
                         <p class="footer-widget-desc color-gray-400">ERABA est une ONG qui accompagne les hommes sur le chemin de leur succès, en s'appuyant sur la sagesse ancestrale et la parole vivante de Mahou-Adimoula.</p>
-                        <ul class="social-icons list-unstyled mb-0">
-                            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                            <li><a href="#"><i class="fab fa-youtube"></i></a></li>
-                        </ul><!-- /.social-icons -->
+                        @include('layouts.partials.social-links')
                     </div><!-- /.footer-widget-about -->
                 </div><!-- /.col-lg-3 -->
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
-                        <h6 class="footer-widget-title">Navigation</h6>
-                        <nav>
+                        <p class="footer-widget-title h6">Navigation</p>
+                        <nav aria-label="Navigation du site">
                             <ul class="list-unstyled">
                                 <li><a href="{{ route('a-propos.mission') }}">Notre Mission</a></li>
                                 <li><a href="{{ route('a-propos.histoire') }}">Notre Histoire</a></li>
@@ -28,8 +24,8 @@
                 </div><!-- /.col-lg-2 -->
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
-                        <h6 class="footer-widget-title">Enseignements</h6>
-                        <nav>
+                        <p class="footer-widget-title h6">Enseignements</p>
+                        <nav aria-label="Enseignements">
                             <ul class="list-unstyled">
                                 <li><a href="{{ route('enseignements.principes') }}">Les 16 Principes</a></li>
                                 <li><a href="{{ route('enseignements.guidance') }}">Le Vodoun Sacré</a></li>
@@ -41,8 +37,8 @@
                 </div><!-- /.col-lg-2 -->
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
-                        <h6 class="footer-widget-title">Liens Utiles</h6>
-                        <nav>
+                        <p class="footer-widget-title h6">Liens Utiles</p>
+                        <nav aria-label="Liens utiles">
                             <ul class="list-unstyled">
                                 <li><a href="{{ route('contact') }}">Contact</a></li>
                                 <li><a href="{{ route('a-propos.temoignages') }}">Témoignages</a></li>
@@ -57,7 +53,7 @@
                 </div><!-- /.col-lg-2 -->
                 <div class="col-6 col-lg-3">
                     <div class="footer-widget-contact">
-                        <h6 class="footer-widget-title">Contact Rapide</h6>
+                        <p class="footer-widget-title h6">Contact Rapide</p>
                         <p class="color-gray-400">Pour toute question ou besoin d'aide, n'hésitez pas à nous contacter.</p>
                         <ul class="contact-list list-unstyled">
                             @php
@@ -66,16 +62,16 @@
                                 $siteHours = \App\Models\Setting::get('opening_hours');
                             @endphp
                             <li>
-                                <a href="mailto:{{ $siteEmail }}"><i class="contact-icon icon-email"></i> <span>{{ $siteEmail }}</span></a>
+                                <a href="mailto:{{ $siteEmail }}"><i class="contact-icon icon-email" aria-hidden="true"></i> <span>{{ $siteEmail }}</span></a>
                             </li>
                             <li>
-                                <a href="https://wa.me/{{ preg_replace('/\D+/', '', $sitePhone) }}"><i class="contact-icon icon-phone"></i> <span>{{ $sitePhone }}</span></a>
+                                <a href="https://wa.me/{{ preg_replace('/\D+/', '', $sitePhone) }}"><i class="contact-icon icon-phone" aria-hidden="true"></i> <span>{{ $sitePhone }}</span></a>
                             </li>
                             <li>
                                 <a class="contact-address" href="{{ route('a-propos.sanctuaire') }}#acces">{{ \App\Models\Setting::get('contact_address', 'Sanctuaire SOCLOGBO, Doudoua, Zone Nago, Bénin.') }}</a>
                             </li>
                             @if($siteHours)
-                            <li class="color-gray-400"><i class="contact-icon icon-clock"></i> <span>{!! nl2br(e($siteHours)) !!}</span></li>
+                            <li class="color-gray-400"><i class="contact-icon icon-clock" aria-hidden="true"></i> <span>{!! nl2br(e($siteHours)) !!}</span></li>
                             @endif
                         </ul>
 
@@ -91,7 +87,7 @@
                             @enderror
                             <div class="d-flex">
                                 <input type="email" id="newsletter_email" name="newsletter_email" class="form-control" placeholder="Votre e-mail" required autocomplete="email">
-                                <button type="submit" class="btn btn-primary ml-10"><span>OK</span></button>
+                                <button type="submit" class="btn btn-primary ml-10"><span>S'abonner</span></button>
                             </div>
                         </form>
                     </div>
@@ -103,8 +99,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 d-flex flex-column align-items-center text-center">
-                    <button class="scroll-btn" id="scrollTopBtn"><i class="btn-icon icon-arrow-up-long"></i><span class="btn-text">Retour en Haut</span></button>
-                    <nav>
+                    <button type="button" class="scroll-btn" id="scrollTopBtn"><i class="btn-icon icon-arrow-up-long" aria-hidden="true"></i><span class="btn-text">Retour en Haut</span></button>
+                    <nav aria-label="Informations légales">
                         <ul class="list-unstyled footer-copyright-links d-flex flex-wrap justify-content-center">
                             @if(\App\Models\Setting::get('ga_measurement_id') || \App\Models\Setting::get('meta_pixel_id') || \App\Models\Setting::get('tawk_property_id'))
                             <li><a href="#" data-consent-reopen>Gérer les cookies</a></li>
@@ -115,7 +111,7 @@
                         </ul>
                     </nav>
                     <div class="copyright-text">
-                        <span>© 2025 ERABA, Tous Droits Réservés.</span>
+                        <span>© {{ date('Y') }} ERABA, Tous Droits Réservés.</span>
                     </div>
                 </div><!-- /.col-12 -->
             </div><!-- /.row -->

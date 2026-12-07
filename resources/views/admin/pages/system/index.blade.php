@@ -9,14 +9,14 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3">
-        <h4 class="fs-18 fw-semibold m-0">Système et mises à jour</h4>
+        <h2 class="fs-18 fw-semibold m-0">Système et mises à jour</h2>
         <small class="text-muted">État de santé du site, versions installées et procédure de mise à jour.</small>
     </div>
 
     <div class="row g-3">
         <div class="col-xl-6">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Contrôles</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Contrôles</h3></div>
                 <div class="card-body">
                     <ul class="list-unstyled mb-0">
                         @foreach($checks as $check)
@@ -33,7 +33,7 @@
         </div>
         <div class="col-xl-6">
             <div class="card h-100">
-                <div class="card-header"><h5 class="card-title mb-0">Environnement</h5></div>
+                <div class="card-header"><h3 class="card-title mb-0 fs-16">Environnement</h3></div>
                 <div class="card-body">
                     <table class="table table-sm mb-0">
                         <tbody>
@@ -48,7 +48,7 @@
     </div>
 
     <div class="card mt-3">
-        <div class="card-header"><h5 class="card-title mb-0">Mettre à jour le site</h5></div>
+        <div class="card-header"><h3 class="card-title mb-0 fs-16">Mettre à jour le site</h3></div>
         <div class="card-body">
             <p class="mb-2">Les mises à jour du système, du thème et des extensions se font volontairement <strong>hors de l'interface web</strong> (sécurité) : une mise à jour mal passée peut rendre le site inaccessible.</p>
             <ol class="mb-2">
@@ -62,9 +62,9 @@
     </div>
 
     <div class="card mt-3">
-        <div class="card-header"><h5 class="card-title mb-0">Extensions installées ({{ count($packages) }})</h5></div>
+        <div class="card-header"><h3 class="card-title mb-0 fs-16">Extensions installées ({{ count($packages) }})</h3></div>
         <div class="card-body">
-            <div class="table-responsive" style="max-height: 420px;">
+            <div class="table-responsive" style="max-height: 420px;" tabindex="0" role="region" aria-label="Liste défilante">
                 <table class="table table-sm table-hover mb-0">
                     <thead class="table-light"><tr><th>Extension</th><th>Rôle</th><th>Version</th></tr></thead>
                     <tbody>

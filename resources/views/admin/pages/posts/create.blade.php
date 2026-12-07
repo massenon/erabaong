@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="container-fluid">
-    <div class="py-3"><h4 class="fs-18 fw-semibold m-0">Ajouter l'article</h4></div>
+    <div class="py-3"><h2 class="fs-18 fw-semibold m-0">Ajouter l'article</h2></div>
 
     @if ($errors->any())
         <div class="alert alert-danger">
@@ -32,7 +32,7 @@
                         {{-- Colonne de droite avec les options --}}
                         <div class="mb-3">
                             <label for="category_id" class="form-label">Catégorie</label>
-                            <select name="category_id" class="form-control" required>
+                            <select name="category_id" id="category_id" class="form-control" required>
                                 <option value="">Sélectionner...</option>
                                     @foreach($categories as $id => $name)
                                         <option value="{{ $id }}" @selected(old('category_id') == $id)>{{ $name }}</option>
@@ -53,7 +53,7 @@
                         {{-- === NOUVEAU BLOC POUR LE SEO === --}}
                         {{-- =============================================== --}}
                         <div class="mt-4 pt-3 border-top">
-                             <h5 class="card-title mb-3">Optimisation SEO</h5>
+                             <h3 class="card-title mb-3 fs-16">Optimisation SEO</h3>
                              <div class="mb-3">
                                 <label for="meta_title" class="form-label">Meta Titre</label>
                                 <input type="text" class="form-control" id="meta_title" name="meta_title" value="{{ old('meta_title') }}">

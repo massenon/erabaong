@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Commande <span class="font-monospace">{{ $order->order_number }}</span></h4>
+        <h2 class="fs-18 fw-semibold m-0">Commande <span class="font-monospace">{{ $order->order_number }}</span></h2>
         <a href="{{ route('admin.orders.index') }}" class="btn btn-secondary"><i class="mdi mdi-arrow-left"></i> Retour aux commandes</a>
     </div>
 
@@ -14,7 +14,7 @@
         <div class="col-lg-8">
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-3">Produits Commandés</h5>
+                    <h3 class="card-title mb-3 fs-16">Produits Commandés</h3>
                     <div class="table-responsive">
                         <table class="table table-centered mb-0">
                             <thead><tr><th>Produit</th><th>Prix Unitaire</th><th>Quantité</th><th>Total</th></tr></thead>
@@ -45,7 +45,7 @@
         <div class="col-lg-4">
             <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-3">Informations Client</h5>
+                    <h3 class="card-title mb-3 fs-16">Informations Client</h3>
                     <p class="mb-1"><strong>Nom :</strong> {{ $order->first_name }} {{ $order->last_name }}</p>
                     <p class="mb-1"><strong>Email :</strong> <a href="mailto:{{$order->email}}">{{ $order->email }}</a></p>
                     <p class="mb-1"><strong>Téléphone :</strong> <a href="tel:{{$order->phone}}">{{ $order->phone }}</a></p>
@@ -60,7 +60,7 @@
             </div>
              <div class="card">
                 <div class="card-body">
-                    <h5 class="card-title mb-3">Statut du Paiement</h5>
+                    <h3 class="card-title mb-3 fs-16">Statut du Paiement</h3>
                     <form action="{{ route('admin.orders.updateStatus', $order->id) }}" method="POST">
                         @csrf
                         <div class="input-group">

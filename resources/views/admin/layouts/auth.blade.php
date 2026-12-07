@@ -5,7 +5,7 @@
     <meta name="robots" content="noindex,nofollow">
     <title>@yield('title') | ERABA Admin</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="{{ asset('admin-assets/images/eraba-favicon.png') }}">
+    @include('layouts.partials.favicon')
     <link href="{{ asset('admin-assets/css/app.min.css') }}" rel="stylesheet" type="text/css" id="app-style" />
     <link href="{{ asset('admin-assets/css/icons.min.css') }}" rel="stylesheet" type="text/css" />
     <script src="{{ asset('admin-assets/js/head.js') }}"></script>

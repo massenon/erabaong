@@ -4,7 +4,7 @@
 @section('content')
 <div class="container-fluid">
     <div class="py-3 d-flex justify-content-between align-items-center">
-        <h4 class="fs-18 fw-semibold m-0">Gérer l'album : <strong>{{ $album->title }}</strong></h4>
+        <h2 class="fs-18 fw-semibold m-0">Gérer l'album : <strong>{{ $album->title }}</strong></h2>
         <a href="{{ route('admin.albums.index') }}" class="btn btn-secondary"><i class="mdi mdi-arrow-left"></i> Retour aux albums</a>
     </div>
 
@@ -19,7 +19,7 @@
     <!-- Formulaire d'upload -->
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title mb-3">Ajouter des photos</h5>
+            <h3 class="card-title mb-3 fs-16">Ajouter des photos</h3>
             <form action="{{ route('admin.photos.store', $album->id) }}" method="POST" enctype="multipart/form-data">
                 @csrf
                 <div class="mb-3">
@@ -34,7 +34,7 @@
     <!-- Galerie des photos existantes -->
     <div class="card">
         <div class="card-body">
-            <h5 class="card-title mb-3">Photos dans l'album ({{ $album->photos->count() }})</h5>
+            <h3 class="card-title mb-3 fs-16">Photos dans l'album ({{ $album->photos->count() }})</h3>
             <div class="row">
                 @forelse($album->photos as $photo)
                     <div class="col-md-3 mb-3">
