@@ -9388,3 +9388,37 @@ iframe {
   right: 0;
   color: var(--color-primary-600);
 }/*# sourceMappingURL=style.css.map */
+/* ==========================================================================
+   Hero de l'accueil sur petits écrans : la hauteur s'adapte au contenu
+   (avant : hauteur fixe, les boutons débordaient et le dernier était coupé).
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .slider .slide-item {
+    height: auto;
+    min-height: calc(100svh - 160px);
+    padding-top: 56px;
+    padding-bottom: 72px; /* laisse la place aux points de navigation */
+  }
+  .slider .slide-content {
+    padding-right: 0;
+    padding-left: 0;
+  }
+  .slider .slide-content .d-flex {
+    gap: 12px;
+  }
+  .slider .slide-content .btn {
+    margin: 0 !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .slider .slide-content .d-flex {
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+  .slider .slide-content .btn,
+  .slider .slide-content .btn.btn-xl {
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+  }
+}
