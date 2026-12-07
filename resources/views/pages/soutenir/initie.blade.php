@@ -3,6 +3,8 @@
 @section('title', 'Devenir Initié - Rejoindre la Communauté ERABA')
 @section('description', 'Entamez votre cheminement spirituel et devenez un initié d\'ERABA. Découvrez les étapes pour rejoindre notre communauté, recevoir les enseignements et créer votre paradis sur Terre.')
 
+@include('layouts.partials.jq-assets')
+
 @section('content')
 
     <!-- ========================

@@ -3,6 +3,8 @@
 @section('title', 'Organiser une Visite au Sanctuaire')
 @section('description', 'Planifiez et organisez votre visite au Sanctuaire sacré de SOCLOGBO. Remplissez notre formulaire pour une visite de recueillement, une visite guidée ou un séjour d\'immersion.')
 
+@include('layouts.partials.jq-assets')
+
 @section('content')
 
     <!-- ========================

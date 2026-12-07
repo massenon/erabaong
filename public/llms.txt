@@ -1,0 +1,44 @@
+# ERABA : Royaume d'Amour, de Bonheur et d'Abondance
+
+> Site officiel de l'ONG ERABA (Doudoua, Zone Nago, Bénin) : enseignements de Mahou-Adimoula sur le Vodoun et les 16 principes, sanctuaire SOCLOGBO, guidance spirituelle, initiations, visites, boutique et dons. Contenu en français. Les pages d'administration, de connexion, de panier et de paiement ne sont pas destinées aux robots.
+
+## À propos
+
+- [Notre mission](https://erabaong.com/a-propos/notre-mission): la raison d'être d'ERABA et ses valeurs
+- [Notre histoire](https://erabaong.com/a-propos/notre-histoire): l'histoire de l'ONG et de son fondateur
+- [Le Guide Edomahoussi](https://erabaong.com/a-propos/le-guide-edomahoussi): présentation du guide spirituel
+- [Le sanctuaire SOCLOGBO](https://erabaong.com/a-propos/le-sanctuaire-soclogbo): le lieu, ses trésors et comment y accéder
+- [Témoignages](https://erabaong.com/a-propos/temoignages): paroles d'initiés
+- [Galerie](https://erabaong.com/a-propos/galerie): photos des cérémonies et du sanctuaire
+
+## Enseignements
+
+- [Les principes](https://erabaong.com/enseignements/les-principes): vue d'ensemble des principes
+- [Les 16 principes de Mahou](https://erabaong.com/enseignements/les-16-principes-de-mahou): le cœur de l'enseignement
+- [Le Vodoun, parole vivante](https://erabaong.com/enseignements/le-vodoun-parole-vivante): le sens du Vodoun
+- [Créer son paradis sur terre](https://erabaong.com/enseignements/creer-son-paradis-sur-terre): mettre les principes en pratique
+- [Guidance spirituelle](https://erabaong.com/enseignements/guidance-spirituelle): demander un accompagnement
+- [Consultation personnelle](https://erabaong.com/enseignements/consultation-personnelle): consulter le guide
+- [Bain de purification](https://erabaong.com/enseignements/bain-de-purification): rituel de purification
+- [Rituels de bénédiction](https://erabaong.com/enseignements/rituels-de-benediction): rituels proposés
+- [Désenvoûtement](https://erabaong.com/enseignements/desenvoutement): accompagnement en cas d'épreuve
+
+## Participer et soutenir
+
+- [Devenir initié](https://erabaong.com/nous-soutenir/devenir-initie): demande d'initiation
+- [Organiser une visite](https://erabaong.com/nous-soutenir/organiser-une-visite): visiter le sanctuaire
+- [Faire un don](https://erabaong.com/nous-soutenir/faire-un-don): soutenir l'action d'ERABA
+- [Boutique](https://erabaong.com/boutique): produits de la boutique
+- [Actualités](https://erabaong.com/actualites): nouvelles de l'ONG
+
+## Aide et informations légales
+
+- [Questions fréquentes](https://erabaong.com/faq): réponses aux questions les plus posées
+- [Contact](https://erabaong.com/contact): écrire à l'équipe
+- [Plan du site](https://erabaong.com/plan-du-site): toutes les pages
+- [Mentions légales](https://erabaong.com/mentions-legales)
+- [Politique de confidentialité](https://erabaong.com/politique-de-confidentialite)
+
+## Optional
+
+- [Plan du site XML](https://erabaong.com/sitemap.xml): liste complète des pages indexables

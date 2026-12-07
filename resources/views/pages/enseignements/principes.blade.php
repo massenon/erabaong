@@ -3,6 +3,8 @@
 @section('title', 'Nos Enseignements - Les Principes de Vie')
 @section('description', 'Découvrez les enseignements sacrés d\'ERABA : les 16 principes de Mahou-Adimoula, la philosophie du Vodoun comme parole vivante, et comment créer votre paradis sur Terre.')
 
+@include('layouts.partials.jq-assets')
+
 @section('content')
 
     <!-- ========================

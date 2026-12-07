@@ -3,6 +3,8 @@
 @section('title', 'Boutique Spirituelle - Objets Sacrés & Livres')
 @section('description', 'Découvrez la boutique spirituelle d\'ERABA. Obtenez des objets sacrés, des livres de sagesse, des noix de palmier et de l\'eau de purification pour vous accompagner dans votre cheminement.')
 
+@include('layouts.partials.jq-assets')
+
 @section('content')
 
     <!-- ========================

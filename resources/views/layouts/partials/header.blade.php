@@ -35,7 +35,7 @@
     <nav class="navbar navbar-expand-lg sticky-navbar" aria-label="Navigation principale">
         <div class="container-fluid">
             <a class="navbar-brand" href="{{ route('home') }}">
-                <img width="480" height="150" src="{{ asset('assets/images/logo/eraba-logo.png') }}" alt="Logo de l'ONG ERABA" title="ERABA - Accueil" fetchpriority="high">
+                <img width="480" height="150" src="{{ asset('assets/images/logo/eraba-logo.webp') }}" srcset="{{ asset('assets/images/logo/eraba-logo-280.webp') }} 280w, {{ asset('assets/images/logo/eraba-logo.webp') }} 480w" sizes="(min-width: 1440px) 160px, 140px" alt="Logo de l'ONG ERABA" title="ERABA - Accueil">
             </a>
             <button class="navbar-toggler" type="button" aria-label="Ouvrir le menu" aria-controls="mainNavigation" aria-expanded="false">
                 <span class="menu-lines"><span></span></span>

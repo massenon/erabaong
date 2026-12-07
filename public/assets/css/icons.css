@@ -1,7 +1,9 @@
 /* Template custom icon Font*/
 @font-face {
   font-family: icomoon;
-  src: url(../fonts/icomoon.woff2) format("woff2"), url(../fonts/icomoon.woff) format("woff");
+  /* Sous-ensemble de icomoon.woff2 limité aux 18 icônes réellement utilisées (102 Ko -> quelques Ko).
+     Pour ajouter une icône : régénérer icomoon-subset.woff2 depuis icomoon.woff2 (voir docs/PERFORMANCE.md). */
+  src: url(../fonts/icomoon-subset.woff2) format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap

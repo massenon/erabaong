@@ -389,10 +389,37 @@ main > section.cv-auto,
   text-align: center;
 }
 
-/* Anti-CLS : l'image « .bg-img » du balisage est remplacée par un arrière-plan CSS par le script ; en attendant,
-   elle ne doit pas occuper de place dans le flux (sinon le contenu saute vers le haut quand le script s'exécute). */
-div.bg-img > img:only-child {
-  display: none;
+/* ==========================================================================
+   Images de fond (.bg-img) en CSS pur : l'<img> couvre son parent (object-fit), sans JavaScript.
+   Avant, un script la remplaçait par un arrière-plan CSS : l'image principale (LCP) n'apparaissait qu'après
+   l'exécution de tout le JavaScript. Désormais elle s'affiche dès que le CSS est prêt, avec ses attributs
+   alt et title conservés dans le DOM. Le parent devient un contexte d'empilement (isolation) et l'image passe
+   derrière son contenu et son voile (.bg-overlay:before, z-index: -1).
+   ========================================================================== */
+/* width/height des <img> : ils ne servent qu'à réserver le ratio, la hauteur reste automatique
+   sauf règle explicite (:where() = spécificité nulle). */
+:where(img[height]) {
+  height: auto;
+}
+*:has(> .bg-img > img) {
+  position: relative;
+  isolation: isolate;
+}
+.bg-img:has(> img) {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+.bg-img > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.bg-img.background-size-auto > img {
+  object-fit: none;
 }
 
 /* Anti-CLS : images envoyées depuis l'administration (dimensions inconnues du balisage) : un ratio provisoire
@@ -402,4 +429,63 @@ div.bg-img > img:only-child {
 }
 .product-img img {
   aspect-ratio: auto 130 / 167;
+}
+
+/*--------------------------------------------------------------------------
+   8. Diaporama d'ouverture en JavaScript natif (hero-slider.js)
+   La première diapositive (.is-active) est affichée par le HTML et le CSS seuls : l'image principale ne dépend
+   d'aucun script. Les diapositives sont empilées dans la même cellule de grille (même hauteur pour toutes) et
+   on passe de l'une à l'autre par fondu enchaîné.
+ --------------------------------------------------------------------------*/
+.hero-slider {
+  position: relative;
+  display: grid;
+}
+.hero-slider > .slide-item {
+  grid-area: 1 / 1;
+  min-width: 0;
+  opacity: 0;
+  z-index: 0;
+  transition: opacity 0.7s linear;
+}
+.hero-slider > .slide-item:not(.is-active):not(.is-leaving):not(.is-entering) {
+  display: none !important; /* retirées du clavier, des lecteurs d'écran et du chargement différé des images ;
+                                !important car .align-v-h impose display:flex !important */
+}
+.hero-slider > .slide-item.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slider > .slide-item {
+    transition: none;
+  }
+}
+
+/* Texture décorative du diaporama : chargée une fois la page prête (classe .is-loaded posée par core.js),
+   pour ne pas concurrencer l'image principale (LCP) pendant le chargement. */
+.slider .slide-item.bg-overlay:before {
+  background-image: none;
+}
+.is-loaded .slider .slide-item.bg-overlay:before {
+  background-image: url(../images/patterns/5.webp);
+}
+
+/*--------------------------------------------------------------------------
+   9. Contrastes révélés par les états dynamiques (sous-menu mobile ouvert, liste déroulante ouverte, messages vides)
+ --------------------------------------------------------------------------*/
+.alert > p {
+  color: #3f524c; /* 7,6:1 sur le fond bleu pâle des messages d'information (avant : 4,2:1) */
+}
+@media (max-width: 991.98px) {
+  /* Sous-menu du menu mobile : texte gris clair (#a6b2ae, 2,2:1) sur fond blanc -> gris foncé de la charte */
+  .navbar .dropdown-menu .nav-item > .nav-item-link {
+    color: var(--color-gray-300);
+  }
+  .navbar .dropdown-menu .nav-item > .nav-item-link:hover {
+    color: var(--color-primary);
+  }
+}
+.nice-select .option.selected {
+  color: var(--color-gray-300); /* option choisie : 4,2:1 -> 6,5:1 */
 }

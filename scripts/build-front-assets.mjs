@@ -1,7 +1,11 @@
 // Construit les bundles du site public (CSS + JS minifiés).
 // Sources conservées : public/assets/css/{fonts,libraries,style,icons,fontawesome,a11y,rich-content}.css
-//                      public/assets/js/{jquery-3.7.1.min,plugins,main}.js
-// Sorties : public/assets/css/app.min.css et public/assets/js/app.min.js (référencés par layouts/app.blade.php).
+//                      public/assets/js/{hero-slider,core}.js                 -> app.min.js (toutes les pages, JavaScript natif)
+//                      public/assets/js/{jquery-3.7.1.min,vendor-nice-select,vendor-slick,vendor-magnific,jq-features}.js
+//                                                                             -> jq.min.js (pages avec carrousel, liste Nice Select
+//                                                                                ou fenêtre Magnific Popup)
+// Sorties : public/assets/css/app.min.css, public/assets/js/app.min.js (layouts/app.blade.php) et jq.min.js
+//           (layouts/partials/jq-assets.blade.php, ou chargé à la demande par core.js).
 // Usage : npm run build:front   (à relancer après toute modification d'un fichier source).
 import { transform } from 'esbuild';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -15,13 +19,15 @@ let css = ['fonts', 'libraries', 'style', 'icons', 'fontawesome', 'a11y', 'rich-
 // La liste blanche couvre les classes posées dynamiquement (Slick, Magnific Popup, Bootstrap JS, éditeur Quill,
 // icônes saisies en administration).
 const [purged] = await new PurgeCSS().purge({
-    content: ['resources/views/**/*.php', 'app/**/*.php', 'public/assets/js/main.js', 'public/assets/js/plugins.js'],
+    content: ['resources/views/**/*.php', 'app/**/*.php', 'public/assets/js/core.js', 'public/assets/js/hero-slider.js', 'public/assets/js/jq-features.js', 'public/assets/js/vendor-slick.js', 'public/assets/js/vendor-magnific.js'],
     css: [{ raw: css }],
     keyframes: false,
     fontFace: false,
     variables: false,
     safelist: {
-        standard: ['html', 'body', /^(slick|mfp|modal|show|fade|collapse|collapsing|active|inActive|open|opened|actived|scrolled|sticky|is-|has-|was-|ql-|icon-|fa-|swal|offcanvas|dropdown|tooltip|popover|carousel|alert|toast|spinner|placeholder|invalid|valid|disabled|nice-select|fixed|menu|sub-menu|rotate|animate|visually|skip|rich|wide|progress|work-process)/],
+        // Classes posées par les scripts ou par Bootstrap CSS selon l'état (menu, volets, carrousels, fenêtres d'images).
+        // Plus de Bootstrap JS : ses composants modal, offcanvas, toast, tooltip, popover et carousel ne sont donc plus conservés.
+        standard: ['html', 'body', /^(slick|mfp|show|fade|collapse|collapsing|active|inActive|open|opened|actived|scrolled|sticky|is-|has-|was-|ql-|fa-|dropdown|disabled|nice-select|fixed|menu|sub-menu|rotate|animate|visually|skip|rich|wide|progress|work-process|alert|spinner|invalid|valid)/],
         deep: [/slick/, /mfp/, /nice-select/],
         greedy: [/^ql-/, /^mfp-/, /^slick-/],
     },
@@ -30,10 +36,16 @@ css = purged.css;
 const outCss = await transform(css, { loader: 'css', minify: true, legalComments: 'none' });
 writeFileSync('public/assets/css/app.min.css', outCss.code);
 
-const parts = [];
-for (const n of ['jquery-3.7.1.min', 'plugins', 'main']) {
-    const src = readFileSync(`public/assets/js/${n}.js`, 'utf8');
-    parts.push(n.includes('.min') ? src : (await transform(src, { minify: true, legalComments: 'none', target: 'es2017' })).code);
-}
-writeFileSync('public/assets/js/app.min.js', parts.join(';\n'));
-console.log('OK', outCss.code.length, 'octets CSS /', parts.join('').length, 'octets JS');
+const minify = async (src) => (await transform(src, { minify: true, legalComments: 'none', target: 'es2017' })).code;
+const read = (n) => readFileSync(`public/assets/js/${n}.js`, 'utf8');
+
+// Bundle principal : diaporama d'accueil et scripts de base, en JavaScript natif (sans jQuery ni Bootstrap JS).
+const main = [await minify(read('hero-slider')), await minify(read('core'))];
+writeFileSync('public/assets/js/app.min.js', main.join(';\n'));
+
+// Module « jq » : jQuery et ses extensions, chargé seulement quand une page en a besoin.
+const jq = [read('jquery-3.7.1.min')];
+for (const n of ['vendor-nice-select', 'vendor-slick', 'vendor-magnific', 'jq-features']) { jq.push(await minify(read(n))); }
+writeFileSync('public/assets/js/jq.min.js', jq.join(';\n'));
+
+console.log('OK', outCss.code.length, 'octets CSS /', main.join('').length, 'octets JS principal /', jq.join('').length, 'octets du module jq');

@@ -3,6 +3,8 @@
 @section('title', 'Notre Histoire - La Naissance d\'une Mission Divine')
 @section('description', 'Découvrez l\'histoire de la naissance d\'ERABA : la révélation divine de Dagbo Cica au guide Edomahoussi, ses années d\'épreuves et l\'épiphanie qui a fondé notre mission sacrée.')
 
+@include('layouts.partials.jq-assets')
+
 @section('content')
 
     <!-- ========================

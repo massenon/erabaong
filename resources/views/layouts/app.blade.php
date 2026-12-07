@@ -12,7 +12,6 @@
   {{-- Polices auto-hébergées : préchargées pour éviter le décalage de mise en page et le blocage du rendu --}}
   <link rel="preload" href="{{ asset('assets/fonts/web/FiraSans-700.woff2') }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ asset('assets/fonts/web/Roboto-400.woff2') }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{{ asset('assets/fonts/web/Roboto-700.woff2') }}" as="font" type="font/woff2" crossorigin>
   @stack('preload')
   <link rel="stylesheet" href="{{ asset('assets/css/app.min.css') }}?v={{ @filemtime(public_path('assets/css/app.min.css')) }}">
   @stack('styles')

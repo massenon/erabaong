@@ -15,10 +15,10 @@
     {{-- Titre principal de la page (le diaporama ci-dessous n'en contient pas : ses titres sont des h2) --}}
     <h1 class="visually-hidden">ERABA : Royaume d'Amour, de Bonheur et d'Abondance</h1>
     <section class="slider" aria-roledescription="carrousel" aria-label="Messages d'accueil">
-      <div class="slick-carousel carousel-dots-light m-slides-0"
-        data-slick='{"slidesToShow": 1,"autoplay": true, "arrows": true, "dots": true, "speed": 700,"fade": true,"cssEase": "linear"}'>
+      {{-- Diaporama en JavaScript natif (hero-slider.js) : la première diapositive s'affiche sans script (LCP) --}}
+      <div class="hero-slider carousel-dots-light m-slides-0" data-hero-autoplay="true" data-hero-delay="3000">
         
-        <div class="slide-item bg-overlay align-v-h">
+        <div class="slide-item bg-overlay align-v-h is-active">
           <div class="slide-bg"><img width="628" height="471" src="{{ asset('assets/images/sliders/2.webp') }}" alt="Sanctuaire SOCLOGBO au lever du soleil" title="Sanctuaire SOCLOGBO au lever du soleil" fetchpriority="high" decoding="async"></div>
           <div class="container">
             <div class="row align-items-center">
@@ -72,7 +72,7 @@
               <div class="col-12 col-xl-6">
                 <div class="slide-content">
                   <span class="slide-subtitle">Royaume de Mahou Adimoula</span>
-                  <h3 class="slide-title">ERABA : Votre porte vers l'Amour, le Bonheur et l'Abondance.</h3>
+                  <h2 class="slide-title">ERABA : Votre porte vers l'Amour, le Bonheur et l'Abondance.</h2>
                   <p class="slide-desc">ERABA vous accompagne pour révéler le paradis qui est en vous. Le Vodoun est sacré, il contient la parole vivante et les clés pour réussir votre vie sur terre.</p>
                   <div class="d-flex flex-wrap align-items-center">
                     <a href="{{ route('enseignements.guidance') }}" class="btn btn-primary btn-xl btn-xhight mr-30">
