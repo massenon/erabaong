@@ -141,4 +141,5 @@
       </div>{{-- /.container --}}
     </section>{{-- /.Services Layout 2 --}}
 
+@include('layouts.partials.carousel-script')
 @endsection

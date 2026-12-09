@@ -8,13 +8,17 @@ Ce document explique comment le JavaScript du site public est organisé pour res
 |---|---|---|
 | `hero-slider.js` | Diaporama d'ouverture de l'accueil, en JavaScript natif | `app.min.js` |
 | `core.js` | Menu mobile, sous-menus, accordéons, panier, barre collante, retour en haut, chargement du module jQuery à la demande | `app.min.js` |
-| `jquery-3.7.1.min.js`, `vendor-nice-select.js`, `vendor-slick.js`, `vendor-magnific.js`, `jq-features.js` | jQuery et ses extensions (listes déroulantes stylées, carrousels, fenêtres d'images et de vidéos) | `jq.min.js` |
+| `carousel.js` | Carrousels natifs (mêmes classes `.slick-*` que Slick : feuilles de style inchangées), défilement automatique avec bouton pause | `carousel.min.js` |
+| `jquery-3.7.1.min.js`, `vendor-magnific.js`, `jq-features.js` | jQuery et Magnific Popup (fenêtres d'images et de vidéos) | `jq.min.js` |
 | `tracking.js` | Clics WhatsApp, téléphone, e-mail et consentement aux cookies | servi tel quel |
 
+- **`carousel.min.js`** (environ 5 Ko) est chargé (`defer`) par les seules pages qui ont un bloc `.slick-carousel` (accueil, mission,
+  témoignages, visite) via `@include('layouts.partials.carousel-script')`. Slick et jQuery ne servent plus aux carrousels.
+- Les listes déroulantes sont des `<select class="form-control">` natifs (chevron en CSS, `a11y.css`) : plus de Nice Select.
 - **`app.min.js`** (environ 11 Ko) est chargé par toutes les pages, avec `defer`. Il n'utilise ni jQuery ni Bootstrap JS.
-- **`jq.min.js`** (environ 156 Ko, 55 Ko compressé) est chargé à la demande par `core.js` : quand une liste déroulante, un carrousel
-  ou une fenêtre d'images/vidéos approche de l'écran (marge de 300 px), ou à la première interaction de l'utilisateur (toucher,
-  clic, clavier). Une page qui n'en montre aucun au chargement ne l'exécute pas.
+- **`jq.min.js`** (environ 108 Ko) est chargé à la demande par `core.js` : quand une fenêtre d'images/vidéos (galerie, histoire)
+  approche de l'écran (marge de 300 px), ou à la première interaction de l'utilisateur (toucher, clic, clavier). Seules ces deux
+  pages le demandent ; une page qui n'en montre aucune au chargement ne l'exécute pas.
 - Les attributs `data-bs-toggle="dropdown"` et `data-bs-toggle="collapse"` des vues sont conservés : `core.js` les interprète
   (ouverture et fermeture des sous-menus et des volets, `aria-expanded`, un seul volet ouvert par groupe, Échap).
 
@@ -42,17 +46,21 @@ Après toute modification d'un fichier source CSS ou JS du site public : `npm ru
 `scripts/build-front-assets.mjs`). Il produit `public/assets/css/app.min.css`, `public/assets/js/app.min.js` et
 `public/assets/js/jq.min.js`, qui sont versionnés : aucune étape npm n'est nécessaire en production.
 
-## CSS critique
+## CSS sur mesure par page
 
-Chaque page publique nommée (accueil, contact, boutique, etc.) a un fichier `public/assets/css/critical/<nom-de-route>.css` : les
-règles de `app.min.css` utilisées par ce qui est visible au chargement, pour six largeurs d'écran. `layouts/app.blade.php` l'insère
-en ligne dans le `<head>`, puis charge `app.min.css` sans bloquer l'affichage (`media="print"` puis `all`, avec repli `<noscript>`).
-Une page sans fichier critique (article, produit, page libre, erreurs) garde la feuille de style bloquante.
+Chaque page publique nommée (accueil, contact, boutique, etc.) a un fichier `public/assets/css/pages/<nom-de-route>.css` : les règles
+de `app.min.css` dont un élément existe dans la page (états `:hover`/`:focus` et pseudo-éléments compris), mesurées à 390 et 1350 px
+après un défilement complet. `layouts/app.blade.php` l'insère en ligne dans le `<head>` : aucune feuille de style bloquante.
+Sont écartés : les règles sans élément correspondant, les `@font-face`, `@keyframes` et `@property` inutilisés, les propriétés
+personnalisées (`--bs-*`...) que rien ne lit. Sont gardés d'office : les états posés par les scripts (`.show`, `.menu-opened`,
+`.is-sticky`...) quand le reste du sélecteur concerne la page, et, pour les pages qui ont un bloc `.slick-carousel`, toutes les règles
+`.slick-*` et `carousel-*` (la piste déborde sans elles). Une page sans fichier (article, produit, panier, page libre, erreurs) et
+toute page affichée avec un message (erreur de validation, confirmation) ou une version personnalisée gardent `app.min.css`.
 
 Régénération, après `npm run build:front`, avec le site local qui répond :
 
 ```
-npm i --no-save puppeteer-core
+npm i --no-save puppeteer-core esbuild
 node scripts/build-critical-css.mjs http://127.0.0.1:8000
 ```
 

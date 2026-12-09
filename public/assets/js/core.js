@@ -2,7 +2,7 @@
     ERABA : scripts de base du site public, en JavaScript natif (sans jQuery ni Bootstrap JS)
 
     Sommaire
-    01- Chargement à la demande du module jQuery (carrousels Slick, fenêtres Magnific Popup, listes Nice Select)
+    01- Chargement à la demande du module jQuery (fenêtres Magnific Popup uniquement)
     02- Menu mobile (accessible : Échap, focus, aria-expanded)
     03- Menus déroulants et volets repliables (remplacent Bootstrap « dropdown » et « collapse »)
     04- Barre collante et bouton « retour en haut » (un seul écouteur de défilement)
@@ -13,8 +13,8 @@
     09- Changement de quantité du panier
 
     Pourquoi sans jQuery : le bundle principal passait de nombreuses ms à s'exécuter sur mobile avant
-    la première peinture. jQuery, Slick, Magnific Popup et Nice Select ne sont chargés (module « jq »)
-    que par les pages qui en ont besoin, ou à l'approche d'un carrousel.
+    la première peinture. jQuery et Magnific Popup ne sont chargés (module « jq ») que par les pages qui ont
+    une fenêtre d'images ou de vidéos. Les listes déroulantes sont natives ; les carrousels sont dans carousel.js.
 --------------------------------------------------------------------------*/
 (function () {
     'use strict';
@@ -61,10 +61,10 @@
     };
 
     ready(function () {
-        // Le module jq (≈ 150 Ko) n'est chargé que lorsqu'un de ses éléments (liste Nice Select, fenêtre Magnific Popup,
-        // carrousel Slick) approche de l'écran, ou à la première interaction de l'utilisateur : une page qui n'en montre
-        // aucun au chargement ne l'exécute pas, ce qui préserve le temps de blocage du fil principal.
-        var targets = $$('select, .popup-video, .popup-gallery-item, .slider-has-navs, .slider-nav-thumbnails, .slick-carousel');
+        // Le module jq (≈ 100 Ko) n'est chargé que lorsqu'une fenêtre Magnific Popup approche de l'écran, ou à la
+        // première interaction de l'utilisateur : une page qui n'en montre aucune au chargement ne l'exécute pas,
+        // ce qui préserve le temps de blocage du fil principal.
+        var targets = $$('.popup-video, .popup-gallery-item');
         if (!targets.length) { return; }
         var started = false;
         function start() {

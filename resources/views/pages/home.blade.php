@@ -526,4 +526,5 @@
       </div>
     </section>
 
+@include('layouts.partials.carousel-script')
 @endsection

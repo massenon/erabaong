@@ -41,7 +41,7 @@
             <div class="sorting-options d-flex flex-wrap justify-content-between align-items-center mb-30">
               <strong>Affichage de {{ $products->firstItem() }}-{{ $products->lastItem() }} sur {{ $products->total() }} produits</strong>
               {{-- Le tri peut être ajouté plus tard avec une logique dans le contrôleur --}}
-              <select>
+              <select class="form-control" aria-label="Trier les produits">
                 <option selected="" value="0">Trier par défaut</option>
               </select>
             </div>

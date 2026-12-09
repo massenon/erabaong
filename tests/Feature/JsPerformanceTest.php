@@ -48,16 +48,13 @@ class JsPerformanceTest extends TestCase
         }
     }
 
-    public function test_pages_with_a_carousel_select_or_lightbox_load_the_jq_module_on_demand(): void
+    public function test_pages_with_a_lightbox_load_the_jq_module_on_demand(): void
     {
-        $urls = ['/a-propos/temoignages', '/enseignements/les-principes', '/nous-soutenir/organiser-une-visite',
-            '/nous-soutenir/devenir-initie', '/contact', '/boutique', '/enseignements/guidance-spirituelle',
-            '/a-propos/galerie', '/a-propos/notre-histoire'];
-        foreach ($urls as $url) {
+        foreach (['/a-propos/galerie', '/a-propos/notre-histoire'] as $url) {
             $html = $this->get($url)->assertOk()->getContent();
             // Aucune balise ne télécharge jQuery au chargement : core.js le demande à l'approche de l'élément qui en a besoin.
             $this->assertStringNotContainsString('jq.min.js', $html, "$url ne doit pas télécharger jQuery au chargement.");
-            $this->assertMatchesRegularExpression('/<select|slick-carousel|popup-video|popup-gallery-item|slider-has-navs|slider-nav-thumbnails/', $html, "$url doit contenir un élément qui déclenche le module jq.");
+            $this->assertMatchesRegularExpression('/popup-video|popup-gallery-item/', $html, "$url doit contenir un élément qui déclenche le module jq.");
         }
 
         $core = $this->read('public/assets/js/core.js');
@@ -65,9 +62,29 @@ class JsPerformanceTest extends TestCase
         $this->assertStringContainsString("jq.min.js", $core);
     }
 
+    public function test_carousels_and_selects_no_longer_need_jquery(): void
+    {
+        // Carrousels natifs : script dédié (defer) sur les seules pages qui ont un bloc .slick-carousel, jamais jQuery.
+        foreach (['/', '/a-propos/notre-mission', '/a-propos/temoignages', '/nous-soutenir/organiser-une-visite'] as $url) {
+            $html = $this->get($url)->assertOk()->getContent();
+            $this->assertStringContainsString('slick-carousel', $html, $url);
+            $this->assertMatchesRegularExpression('#<script src="[^"]*assets/js/carousel\.min\.js[^"]*"[^>]* defer>#', $html, "$url charge les carrousels natifs.");
+            $this->assertStringNotContainsString('jq.min.js', $html, $url);
+        }
+        foreach (['/faq', '/contact', '/boutique', '/mentions-legales'] as $url) {
+            $this->assertStringNotContainsString('carousel.min.js', $this->get($url)->assertOk()->getContent(), $url);
+        }
+
+        // Listes déroulantes natives, avec un nom accessible.
+        $this->assertStringContainsString('<select id="subject" name="subject" class="form-control"', $this->get('/contact')->getContent());
+        $this->assertMatchesRegularExpression('/<select class="form-control" aria-label="[^"]+">/', $this->get('/boutique')->getContent());
+        $this->assertStringContainsString('select.form-control', $this->read('public/assets/css/a11y.css'));
+        $this->assertStringNotContainsString("'select", $this->read('public/assets/js/core.js'), 'Une liste déroulante ne déclenche plus le chargement de jQuery.');
+    }
+
     public function test_built_assets_are_split_and_present(): void
     {
-        foreach (['app.min.js', 'jq.min.js'] as $file) {
+        foreach (['app.min.js', 'carousel.min.js', 'jq.min.js'] as $file) {
             $this->assertFileExists(public_path('assets/js/'.$file));
             $this->assertGreaterThan(1000, filesize(public_path('assets/js/'.$file)), $file);
         }
@@ -79,10 +96,15 @@ class JsPerformanceTest extends TestCase
         $this->assertStringNotContainsString('bootstrap', strtolower(substr($main, 0, 400)));
         $this->assertLessThan(30000, filesize(public_path('assets/js/app.min.js')), 'Le bundle principal doit rester très léger.');
 
+        $carousel = $this->read('public/assets/js/carousel.min.js');
+        $this->assertStringContainsString('slick-track', $carousel, 'Le carrousel natif reprend les classes de Slick.');
+        $this->assertStringNotContainsString('jQuery', $carousel);
+        $this->assertLessThan(8000, filesize(public_path('assets/js/carousel.min.js')));
+
         $jq = $this->read('public/assets/js/jq.min.js');
-        $this->assertStringContainsString('slickGoTo', $jq);
         $this->assertStringContainsString('magnificPopup', $jq);
-        $this->assertStringContainsString('niceSelect', $jq);
+        $this->assertStringNotContainsString('slickGoTo', $jq, 'Slick est retiré, il n est plus embarqué.');
+        $this->assertStringNotContainsString('niceSelect', $jq, 'Nice Select est retiré, il n est plus embarqué.');
         $this->assertStringContainsString('erabaJqLoaded', $jq, 'Le module jq doit prévenir core.js quand il est prêt.');
     }
 
