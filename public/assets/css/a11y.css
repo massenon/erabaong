@@ -489,3 +489,5 @@ main > section.cv-auto,
 .nice-select .option.selected {
   color: var(--color-gray-300); /* option choisie : 4,2:1 -> 6,5:1 */
 }
+
+.work-process-layout2{overflow-x:clip}

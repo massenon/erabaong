@@ -186,7 +186,9 @@ for (const [name, path] of Object.entries(PAGES)) {
     }
     if (!ok) continue;
 
-    const ruleUsed = (it) => splitSelectors(it.prelude).some((s) => matched.has(s));
+    // Les règles du carrousel Slick sont toujours gardées : il s'initialise après le chargement (jQuery à la demande),
+    // sans elles la piste déborde et la page défile horizontalement.
+    const ruleUsed = (it) => /\.slick-|carousel-/.test(it.prelude) || splitSelectors(it.prelude).some((s) => matched.has(s));
     const kept = [];
     for (const it of tree) {
         if (it.kind === 'rule') { if (ruleUsed(it)) kept.push(it.text); }
