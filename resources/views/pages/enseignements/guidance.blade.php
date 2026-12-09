@@ -3,7 +3,6 @@
 @section('title', 'Guidance Spirituelle & Rituels Sacrés')
 @section('description', 'Recevez une guidance spirituelle personnalisée avec le Guide Edomahoussi. Services de consultation, bains de purification, rituels de bénédiction et désenvoûtement pour votre bien-être.')
 
-@include('layouts.partials.jq-assets')
 
 @section('content')
 

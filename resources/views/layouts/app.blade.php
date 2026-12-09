@@ -9,11 +9,28 @@
   <meta name="csrf-token" content="{{ csrf_token() }}">
   @include('layouts.partials.seo')
 
-  {{-- Polices auto-hébergées : préchargées pour éviter le décalage de mise en page et le blocage du rendu --}}
+  @stack('preload')
+  {{-- Polices auto-hébergées, préchargées après l'image principale : les quatre graisses utilisées au-dessus de la ligne de
+       flottaison arrivent ensemble (font-display: block), donc aucun changement de police ni recalcul de mise en page après la première peinture --}}
   <link rel="preload" href="{{ asset('assets/fonts/web/FiraSans-700.woff2') }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ asset('assets/fonts/web/Roboto-400.woff2') }}" as="font" type="font/woff2" crossorigin>
-  @stack('preload')
-  <link rel="stylesheet" href="{{ asset('assets/css/app.min.css') }}?v={{ @filemtime(public_path('assets/css/app.min.css')) }}">
+  <link rel="preload" href="{{ asset('assets/fonts/web/FiraSans-500.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ asset('assets/fonts/web/Roboto-700.woff2') }}" as="font" type="font/woff2" crossorigin>
+  {{-- Découverte par les agents (Agentic Resource Discovery) --}}
+  <link rel="ard" type="application/json" href="{{ asset('.well-known/ard.json') }}">
+  @php
+    $cssUrl = asset('assets/css/app.min.css').'?v='.@filemtime(public_path('assets/css/app.min.css'));
+    // Feuille de style sur mesure de la page (scripts/build-critical-css.mjs), insérée en ligne : aucune requête bloquante.
+    // Une page affichée avec un message (erreur de validation, confirmation) ou sans fichier dédié garde la feuille complète.
+    $pageCssFile = ($routeName = request()->route()?->getName()) ? public_path('assets/css/pages/'.$routeName.'.css') : null;
+    $hasMessage = $errors->any() || session()->hasOldInput() || session()->has('success') || session()->has('error') || session()->has('status') || session()->has('newsletter_success') || isset($override);
+    $pageCss = ($pageCssFile && ! $hasMessage && is_file($pageCssFile)) ? str_replace('url(/assets/', 'url('.asset('assets').'/', (string) file_get_contents($pageCssFile)) : null;
+  @endphp
+  @if($pageCss)
+  <style>{!! $pageCss !!}</style>
+  @else
+  <link rel="stylesheet" href="{{ $cssUrl }}">
+  @endif
   @stack('styles')
 </head>
 

@@ -61,20 +61,26 @@
     };
 
     ready(function () {
-        // Pages dont le carrousel, la liste ou la fenêtre est visible dès l'ouverture : balise defer dans la vue,
-        // sinon chargement à l'approche (carrousels) ou après le chargement de la page (listes et fenêtres).
-        var needsAtLoad = $$('select, .popup-video, .popup-gallery-item, .slider-has-navs, .slider-nav-thumbnails').length > 0;
-        var carousels = $$('.slick-carousel');
-        if (needsAtLoad) { window.erabaWithJq(function () {}); }
-        if (carousels.length && !needsAtLoad) {
-            if (!('IntersectionObserver' in window)) { window.erabaWithJq(function () {}); }
-            else {
-                var io = new IntersectionObserver(function (entries) {
-                    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); window.erabaWithJq(function () {}); }
-                }, { rootMargin: '400px 0px' });
-                carousels.forEach(function (c) { io.observe(c); });
-            }
+        // Le module jq (≈ 150 Ko) n'est chargé que lorsqu'un de ses éléments (liste Nice Select, fenêtre Magnific Popup,
+        // carrousel Slick) approche de l'écran, ou à la première interaction de l'utilisateur : une page qui n'en montre
+        // aucun au chargement ne l'exécute pas, ce qui préserve le temps de blocage du fil principal.
+        var targets = $$('select, .popup-video, .popup-gallery-item, .slider-has-navs, .slider-nav-thumbnails, .slick-carousel');
+        if (!targets.length) { return; }
+        var started = false;
+        function start() {
+            if (started) { return; }
+            started = true;
+            if (io) { io.disconnect(); }
+            ['pointerdown', 'keydown', 'touchstart'].forEach(function (t) { window.removeEventListener(t, start); });
+            window.erabaWithJq(function () {});
         }
+        var io = null;
+        if (!('IntersectionObserver' in window)) { start(); return; }
+        io = new IntersectionObserver(function (entries) {
+            if (entries.some(function (e) { return e.isIntersecting; })) { start(); }
+        }, { rootMargin: '300px 0px' });
+        targets.forEach(function (t) { io.observe(t); });
+        ['pointerdown', 'keydown', 'touchstart'].forEach(function (t) { window.addEventListener(t, start, { passive: true, once: true }); });
     });
 
     /*==========  02- Menu mobile  ==========*/
@@ -233,7 +239,7 @@
     var topBtn = doc.getElementById('scrollTopBtn');
     var ticking = false;
     function onScroll() {
-        var y = window.pageYOffset || doc.documentElement.scrollTop;
+        var y = window.pageYOffset;
         if (sticky && window.innerWidth >= 992) { sticky.classList.toggle('is-sticky', y > 150); }
         if (topBtn) { topBtn.classList.toggle('actived', y > 700); }
         ticking = false;
@@ -241,7 +247,9 @@
     window.addEventListener('scroll', function () {
         if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
     }, { passive: true });
-    onScroll();
+    // Pas d'appel initial : lire la position de défilement forcerait un calcul de mise en page pendant le chargement ;
+    // le navigateur envoie un événement « scroll » quand il restaure une position.
+
     on(topBtn, 'click', function () {
         window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
     });

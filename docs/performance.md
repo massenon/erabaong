@@ -12,11 +12,9 @@ Ce document explique comment le JavaScript du site public est organisé pour res
 | `tracking.js` | Clics WhatsApp, téléphone, e-mail et consentement aux cookies | servi tel quel |
 
 - **`app.min.js`** (environ 11 Ko) est chargé par toutes les pages, avec `defer`. Il n'utilise ni jQuery ni Bootstrap JS.
-- **`jq.min.js`** (environ 156 Ko, 55 Ko compressé) n'est chargé que par les pages qui en ont besoin :
-  - par une balise `<script defer>` posée par `layouts/partials/jq-assets.blade.php` quand la liste déroulante, le carrousel
-    ou la fenêtre d'images est visible dès l'ouverture (contact, boutique, guidance, initiation, visite, témoignages,
-    principes, galerie, histoire) ;
-  - sinon à la demande par `core.js`, par exemple à l'approche d'un carrousel plus bas dans la page (accueil, mission).
+- **`jq.min.js`** (environ 156 Ko, 55 Ko compressé) est chargé à la demande par `core.js` : quand une liste déroulante, un carrousel
+  ou une fenêtre d'images/vidéos approche de l'écran (marge de 300 px), ou à la première interaction de l'utilisateur (toucher,
+  clic, clavier). Une page qui n'en montre aucun au chargement ne l'exécute pas.
 - Les attributs `data-bs-toggle="dropdown"` et `data-bs-toggle="collapse"` des vues sont conservés : `core.js` les interprète
   (ouverture et fermeture des sous-menus et des volets, `aria-expanded`, un seul volet ouvert par groupe, Échap).
 
@@ -43,6 +41,25 @@ code de l'icône ajoutée, au format `woff2`), puis relancer la construction.
 Après toute modification d'un fichier source CSS ou JS du site public : `npm run build:front` (voir
 `scripts/build-front-assets.mjs`). Il produit `public/assets/css/app.min.css`, `public/assets/js/app.min.js` et
 `public/assets/js/jq.min.js`, qui sont versionnés : aucune étape npm n'est nécessaire en production.
+
+## CSS critique
+
+Chaque page publique nommée (accueil, contact, boutique, etc.) a un fichier `public/assets/css/critical/<nom-de-route>.css` : les
+règles de `app.min.css` utilisées par ce qui est visible au chargement, pour six largeurs d'écran. `layouts/app.blade.php` l'insère
+en ligne dans le `<head>`, puis charge `app.min.css` sans bloquer l'affichage (`media="print"` puis `all`, avec repli `<noscript>`).
+Une page sans fichier critique (article, produit, page libre, erreurs) garde la feuille de style bloquante.
+
+Régénération, après `npm run build:front`, avec le site local qui répond :
+
+```
+npm i --no-save puppeteer-core
+node scripts/build-critical-css.mjs http://127.0.0.1:8000
+```
+
+## Découverte par les agents
+
+`public/.well-known/ard.json` (manifeste ARD, annoncé par `<link rel="ard">`), `public/llms.txt` et `public/robots.txt` décrivent le site aux agents.
+Le manifeste doit rester sans avertissement : types de média reconnus, 2 à 5 `representativeQueries` par entrée.
 
 ## Mesurer
 

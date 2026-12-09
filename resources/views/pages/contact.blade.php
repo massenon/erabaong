@@ -3,7 +3,6 @@
 @section('title', 'Contactez-nous')
 @section('description', 'Contactez l\'ONG ERABA pour toute question sur nos enseignements, nos rituels, le Sanctuaire ou pour une demande de guidance. Nous sommes à votre écoute.')
 
-@include('layouts.partials.jq-assets')
 
 @section('content')
 

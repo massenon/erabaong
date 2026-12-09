@@ -5,7 +5,7 @@
 //                                                                             -> jq.min.js (pages avec carrousel, liste Nice Select
 //                                                                                ou fenêtre Magnific Popup)
 // Sorties : public/assets/css/app.min.css, public/assets/js/app.min.js (layouts/app.blade.php) et jq.min.js
-//           (layouts/partials/jq-assets.blade.php, ou chargé à la demande par core.js).
+//           (chargé à la demande par core.js : à l'approche d'un carrousel, d'une liste ou d'une fenêtre, ou à la première interaction).
 // Usage : npm run build:front   (à relancer après toute modification d'un fichier source).
 import { transform } from 'esbuild';
 import { readFileSync, writeFileSync } from 'node:fs';

@@ -2,10 +2,8 @@
     ERABA : extensions jQuery du site public (module « jq », chargé seulement par les pages qui en ont besoin)
 
     Contenu du module (voir scripts/build-front-assets.mjs) : jQuery 3.7.1, Nice Select, Slick, Magnific Popup
-    et ce fichier. Il est chargé :
-      - par une balise <script defer> dans les vues dont la liste, le carrousel ou la fenêtre est visible dès
-        l'ouverture (layouts/partials/jq-assets.blade.php) ;
-      - sinon à la demande par core.js (à l'approche d'un carrousel, après le chargement de la page).
+    et ce fichier. Il est chargé à la demande par core.js : à l'approche d'un carrousel, d'une liste ou d'une fenêtre,
+    ou à la première interaction de l'utilisateur.
 
     Sommaire
     09- Carrousels Slick accessibles (pause, mouvement réduit, ARIA) ; le diaporama d'accueil est natif (hero-slider.js)

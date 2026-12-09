@@ -48,18 +48,21 @@ class JsPerformanceTest extends TestCase
         }
     }
 
-    public function test_pages_with_a_carousel_select_or_lightbox_declare_the_jq_module_after_the_main_bundle(): void
+    public function test_pages_with_a_carousel_select_or_lightbox_load_the_jq_module_on_demand(): void
     {
         $urls = ['/a-propos/temoignages', '/enseignements/les-principes', '/nous-soutenir/organiser-une-visite',
             '/nous-soutenir/devenir-initie', '/contact', '/boutique', '/enseignements/guidance-spirituelle',
             '/a-propos/galerie', '/a-propos/notre-histoire'];
         foreach ($urls as $url) {
             $html = $this->get($url)->assertOk()->getContent();
-            $this->assertSame(1, substr_count($html, 'jq.min.js'), "$url doit déclarer le module jq une seule fois.");
-            // Le module jq doit venir après le bundle principal (core.js définit le rappel « erabaJqLoaded »).
-            $this->assertLessThan(strpos($html, 'jq.min.js'), strpos($html, 'app.min.js'), "$url : app.min.js doit précéder jq.min.js.");
-            $this->assertMatchesRegularExpression('/<script src="[^"]*jq\.min\.js[^"]*"[^>]* defer><\/script>/', $html);
+            // Aucune balise ne télécharge jQuery au chargement : core.js le demande à l'approche de l'élément qui en a besoin.
+            $this->assertStringNotContainsString('jq.min.js', $html, "$url ne doit pas télécharger jQuery au chargement.");
+            $this->assertMatchesRegularExpression('/<select|slick-carousel|popup-video|popup-gallery-item|slider-has-navs|slider-nav-thumbnails/', $html, "$url doit contenir un élément qui déclenche le module jq.");
         }
+
+        $core = $this->read('public/assets/js/core.js');
+        $this->assertStringContainsString('IntersectionObserver', $core);
+        $this->assertStringContainsString("jq.min.js", $core);
     }
 
     public function test_built_assets_are_split_and_present(): void

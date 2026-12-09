@@ -3,7 +3,6 @@
 @section('title', 'Nos Enseignements - Les Principes de Vie')
 @section('description', 'Découvrez les enseignements sacrés d\'ERABA : les 16 principes de Mahou-Adimoula, la philosophie du Vodoun comme parole vivante, et comment créer votre paradis sur Terre.')
 
-@include('layouts.partials.jq-assets')
 
 @section('content')
 
@@ -49,7 +48,7 @@
           <!-- Pilier #1 -->
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
-              <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/5.webp') }}" alt="Symbole des 16 principes" title="Symbole des 16 principes" loading="lazy" decoding="async"></div>
+              <div class="service-img"><img width="800" height="534" src="{{ asset('assets/images/services/5.webp') }}" alt="Symbole des 16 principes" title="Symbole des 16 principes" loading="lazy" decoding="async"></div>
               <div class="service-body">
                 <div class="service-icon"><i class="fas fa-list-ol"></i></div>
                 <h3 class="service-title"><a href="{{ route('enseignements.les-16-principes') }}">Les 16 Principes de Mahou</a></h3>

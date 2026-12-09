@@ -164,7 +164,7 @@
             start();
         });
         var host = root.parentNode;
-        if (window.getComputedStyle(host).position === 'static') { host.style.position = 'relative'; }
+        // (.slider est positionné par le CSS : aucune lecture de style ici, qui forcerait un calcul de mise en page)
         host.appendChild(btn);
     }
 

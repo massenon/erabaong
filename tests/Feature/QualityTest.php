@@ -271,9 +271,32 @@ class QualityTest extends TestCase
 
         $this->assertStringNotContainsString('fonts.googleapis.com', $html);
         $this->assertStringNotContainsString('use.fontawesome.com', $html);
-        $this->assertStringContainsString('assets/css/app.min.css', $html);
+        // Feuille de style sur mesure en ligne (assets/css/pages/home.css) : aucune feuille de style bloquante sur l'accueil.
+        $this->assertMatchesRegularExpression('/<style>@font-face/', $html);
+        $this->assertStringNotContainsString('rel="stylesheet"', $html);
         $this->assertMatchesRegularExpression('/<script src="[^"]*app\.min\.js[^"]*"[^>]*defer>/', $html);
         $this->assertStringContainsString('rel="preload" href="' . asset('assets/fonts/web/FiraSans-700.woff2') . '"', $html);
+    }
+
+    public function test_pages_without_a_tailored_stylesheet_or_with_a_message_keep_the_full_bundle(): void
+    {
+        // Le panier (contenu variable) n'a pas de feuille sur mesure : il garde app.min.css.
+        $this->get('/panier')->assertSee('assets/css/app.min.css', false);
+
+        // Une page affichée avec des erreurs de validation garde aussi la feuille complète.
+        $this->followingRedirects()->from('/contact')->post('/contact', [])->assertSee('assets/css/app.min.css', false);
+    }
+
+    public function test_tailored_stylesheets_exist_for_main_pages_and_keep_font_paths_absolute(): void
+    {
+        foreach (['home', 'contact', 'boutique', 'enseignements.guidance', 'a-propos.mission'] as $name) {
+            $file = public_path('assets/css/pages/'.$name.'.css');
+            $this->assertFileExists($file);
+            $css = file_get_contents($file);
+            $this->assertStringNotContainsString('url(../', $css, $name);
+            $this->assertStringContainsString('/assets/fonts/web/', $css, $name);
+            $this->assertLessThan(120 * 1024, strlen($css), $name);
+        }
     }
 
     public function test_hero_image_is_a_real_img_with_high_priority(): void

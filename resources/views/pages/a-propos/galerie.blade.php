@@ -3,7 +3,6 @@
 @section('title', 'Galerie - L\'Univers d\'ERABA en Images')
 @section('description', 'Plongez dans l\'univers visuel d\'ERABA. Découvrez les photos du Sanctuaire SOCLOGBO, du Guide Edomahoussi, de notre communauté et de nos cérémonies sacrées.')
 
-@include('layouts.partials.jq-assets')
 
 @section('content')
 

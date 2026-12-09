@@ -3,7 +3,6 @@
 @section('title', 'Témoignages et Paroles d\'Initiés')
 @section('description', 'Lisez les témoignages poignants et les histoires de transformation des initiés d\'ERABA. Découvrez comment nos enseignements ont apporté abondance, guérison et paix.')
 
-@include('layouts.partials.jq-assets')
 
 @section('content')
 

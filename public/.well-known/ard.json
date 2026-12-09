@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:erabaong.com:plan-du-site:sitemap",
+      "displayName": "Plan du site ERABA",
+      "type": "application/xml",
+      "url": "https://erabaong.com/sitemap.xml",
+      "description": "Plan du site XML listant toutes les pages publiques du site officiel de l'ONG ERABA : enseignements, sanctuaire, guidance spirituelle, boutique, actualités et contact.",
+      "representativeQueries": [
+        "Quelles sont les pages du site de l'ONG ERABA ?",
+        "Où trouver les enseignements de Mahou-Adimoula sur le Vodoun ?",
+        "Comment demander une guidance spirituelle à ERABA ?"
+      ],
+      "tags": ["vodoun", "sitemap"],
+      "version": "1.0"
+    },
+    {
+      "identifier": "urn:air:erabaong.com:application-web:webmanifest",
+      "displayName": "Manifeste de l'application web ERABA",
+      "type": "application/manifest+json",
+      "url": "https://erabaong.com/site.webmanifest",
+      "description": "Manifeste de l'application web du site ERABA : nom, couleurs et icônes.",
+      "representativeQueries": [
+        "Quelle est l'identité visuelle du site ERABA ?",
+        "Quelles icônes utilise le site de l'ONG ERABA ?"
+      ],
+      "tags": ["manifest"],
+      "version": "1.0"
+    }
+  ]
+}
