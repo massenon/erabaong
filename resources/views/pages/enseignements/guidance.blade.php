@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/7.webp') }}" alt="Le Guide Edomahoussi en posture d'écoute et de guidance" title="Le Guide Edomahoussi en posture d'écoute et de guidance"></div>
       <div class="container">
@@ -35,9 +35,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
         Services Layout 4 - Nos Accompagnements
-    =========================== -->
+    =========================== --}}
     <section class="services-layout4 pt-130 pb-100">
       <div class="container">
         <div class="row">
@@ -49,7 +49,7 @@
           </div>
         </div>
         <div class="row">
-          <!-- Service item #1: Consultation -->
+          {{-- Service item #1: Consultation --}}
           <div class="col-sm-6 col-md-6 col-lg-3">
             <div class="service-item">
               <div class="service-body">
@@ -61,7 +61,7 @@
               <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/13.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
-          <!-- Service item #2: Bain de Purification -->
+          {{-- Service item #2: Bain de Purification --}}
           <div class="col-sm-6 col-md-6 col-lg-3">
             <div class="service-item">
               <div class="service-body">
@@ -73,7 +73,7 @@
               <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/12.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
-          <!-- Service item #3: Rituels de Bénédiction -->
+          {{-- Service item #3: Rituels de Bénédiction --}}
           <div class="col-sm-6 col-md-6 col-lg-3">
             <div class="service-item">
               <div class="service-body">
@@ -85,7 +85,7 @@
               <div class="service-overlay bg-overlay bg-overlay-primary"><div class="bg-img"><img width="400" height="540" loading="lazy" decoding="async" src="{{ asset('assets/images/services/11.webp') }}" alt="service" title="service"></div></div>
             </div>
           </div>
-          <!-- Service item #4: Désenvoûtement -->
+          {{-- Service item #4: Désenvoûtement --}}
           <div class="col-sm-6 col-md-6 col-lg-3">
             <div class="service-item">
               <div class="service-body">
@@ -108,9 +108,9 @@
       </div>
     </section>
 
-    <!-- ==========================
+    {{-- ==========================
         contact layout 3 - Formulaire de Demande
-    =========================== -->
+    =========================== --}}
     <section id="demande-guidance" class="contact-layout3 pt-100 pb-100 bg-overlay bg-overlay-primary-200-gradient">
       <div class="bg-img"><img width="1600" height="1286" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/2.webp') }}" alt="backgrounds" title="backgrounds"></div>
       <div class="container">

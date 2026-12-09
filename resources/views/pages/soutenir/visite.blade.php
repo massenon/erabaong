@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Un chemin accueillant menant au Sanctuaire SOCLOGBO" title="Un chemin accueillant menant au Sanctuaire SOCLOGBO"></div>
       <div class="container">
@@ -33,9 +33,9 @@
       </div>
     </section>
 
-    <!-- ========================= 
+    {{-- ========================= 
          Types de Visites
-    ========================= -->
+    ========================= --}}
     <section class="careers carousel-section overflow-x-hidden pb-70">
       <div class="container">
         <div class="row">
@@ -73,9 +73,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
       Banner Layout 3 - Formulaire de Demande de Visite
-    =========================== -->
+    =========================== --}}
     <section id="formulaire-visite" class="banner-layout3 py-0">
         <div class="container-fluid px-0">
           <div class="row row-gutter-0 align-items-center bg-primary-300">

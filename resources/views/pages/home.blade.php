@@ -9,9 +9,9 @@
 
 @section('content')
 
-    <!-- ============================
+    {{-- ============================
         Slider
-    ============================== -->
+    ============================== --}}
     {{-- Titre principal de la page (le diaporama ci-dessous n'en contient pas : ses titres sont des h2) --}}
     <h1 class="visually-hidden">ERABA : Royaume d'Amour, de Bonheur et d'Abondance</h1>
     <section class="slider" aria-roledescription="carrousel" aria-label="Messages d'accueil">
@@ -36,11 +36,11 @@
                       <span>Notre Histoire</span>
                     </a>
                   </div>
-                </div><!-- /.slide-content -->
-              </div><!-- /.col-xl-7 -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
-        </div><!-- /.slide-item -->
+                </div>{{-- /.slide-content --}}
+              </div>{{-- /.col-xl-7 --}}
+            </div>{{-- /.row --}}
+          </div>{{-- /.container --}}
+        </div>{{-- /.slide-item --}}
         <div class="slide-item bg-overlay align-v-h">
           <div class="slide-bg"><img width="628" height="471" src="{{ asset('assets/images/sliders/1.webp') }}" alt="Guide spirituel Edomahoussi" title="Guide spirituel Edomahoussi" loading="lazy" decoding="async"></div>
           <div class="container">
@@ -59,10 +59,10 @@
                       <span>Nous Contacter</span>
                     </a>
                   </div>
-                </div><!-- /.slide-content -->
-              </div><!-- /.col-xl-7 -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
+                </div>{{-- /.slide-content --}}
+              </div>{{-- /.col-xl-7 --}}
+            </div>{{-- /.row --}}
+          </div>{{-- /.container --}}
         </div>
 
         <div class="slide-item bg-overlay align-v-h">
@@ -83,11 +83,11 @@
                       <span>Notre Histoire</span>
                     </a>
                   </div>
-                </div><!-- /.slide-content -->
-              </div><!-- /.col-xl-7 -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
-        </div><!-- /.slide-item -->
+                </div>{{-- /.slide-content --}}
+              </div>{{-- /.col-xl-7 --}}
+            </div>{{-- /.row --}}
+          </div>{{-- /.container --}}
+        </div>{{-- /.slide-item --}}
         <div class="slide-item bg-overlay align-v-h">
           <div class="slide-bg"><img width="628" height="471" src="{{ asset('assets/images/sliders/4.webp') }}" alt="Guide spirituel Edomahoussi" title="Guide spirituel Edomahoussi" loading="lazy" decoding="async"></div>
           <div class="container">
@@ -106,19 +106,19 @@
                       <span>Nous Contacter</span>
                     </a>
                   </div>
-                </div><!-- /.slide-content -->
-              </div><!-- /.col-xl-7 -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
+                </div>{{-- /.slide-content --}}
+              </div>{{-- /.col-xl-7 --}}
+            </div>{{-- /.row --}}
+          </div>{{-- /.container --}}
         </div>
 
-        <!-- /.slide-item -->
-      </div><!-- /.carousel -->
-    </section><!-- /.slider -->
+        {{-- /.slide-item --}}
+      </div>{{-- /.carousel --}}
+    </section>{{-- /.slider --}}
 
-    <!-- ======================
+    {{-- ======================
       fancybox layout3 - Nos Valeurs Fondamentales
-      ========================= -->
+      ========================= --}}
     <section class="fancybox-layout3 fancybox-light bg-overlay bg-overlay-secondary-gradient pt-70">
       <div class="bg-img"><img width="1600" height="315" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/6.webp') }}" alt="texture de roche naturelle" title="texture de roche naturelle"></div>
       <div class="container">
@@ -159,18 +159,18 @@
               <h4 class="fancybox-title mb-0">Guidance & <br> Soutien</h4>
             </div>
           </div>
-        </div><!-- /.row -->
-      </div><!-- /.container -->
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
       <div class="curve-top-shape">
         <svg class="curve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
           <path class="curve-path" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z"></path>
         </svg>
-      </div><!-- /.curve -->
-    </section><!-- /.fancybox-layout3 -->
+      </div>{{-- /.curve --}}
+    </section>{{-- /.fancybox-layout3 --}}
 
-    <!-- ========================
+    {{-- ========================
       services layout 8 - Nos Piliers
-    =========================== -->
+    =========================== --}}
         <section class="services-layout8 pt-0 pb-30 border-bottom">
       <div class="container">
         <div class="row justify-content-center">
@@ -227,9 +227,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
       About Layout 1 - Notre Histoire
-    =========================== -->
+    =========================== --}}
     <section class="about-layout1  overflow-x-hidden pb-90">
       <div class="container">
         <div class="row align-items-center">
@@ -239,7 +239,7 @@
               </p>
               <h2 class="heading-title mb-50">Guidé par la parole de Dagbo Cica, le 5ème guide spirituel Edomahoussi a fondé ERABA.
               </h2>
-            </div><!-- /heading -->
+            </div>{{-- /heading --}}
             <div class="about-img">
               <img width="642" height="481" src="{{ asset('assets/images/about/1.webp') }}" alt="Illustration de la vision d'Edomahoussi" class="w-100" title="Illustration de la vision d'Edomahoussi" loading="lazy" decoding="async">
               <div class="about-banner">
@@ -275,13 +275,13 @@
               </ul>
             </div>
           </div>
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.About Layout 1 -->
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.About Layout 1 --}}
     
-    <!-- ========================
+    {{-- ========================
       Section FAQ
-    =========================== -->
+    =========================== --}}
     <section class="banner-layout1 pt-0 pb-130">
       <div class="container">
         <div class="row">
@@ -293,7 +293,7 @@
                 <p class="heading-desc">Nous répondons ici aux questions les plus courantes pour vous aider à mieux comprendre la voie que propose ERABA et la profondeur de nos enseignements.
                 </p>
                 <p class="heading-desc">Le Vodoun est une parole vivante, une source de vie pour l'humanité.</p>
-              </div><!-- /.heading-layout2 -->
+              </div>{{-- /.heading-layout2 --}}
               <div class="nav custom-accordion-tabs flex-column" role="tablist" aria-label="Questions fréquentes">
                 <a class="accordion-item opened active" data-bs-toggle="tab" href="#faq1" role="tab" id="tab-faq1" aria-controls="faq1">
                   <div class="accordion-header"><h3 class="accordion-title">Qu'est-ce que le Vodoun pour ERABA ?</h3></div>
@@ -368,9 +368,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
      clients - Nos Initiés et Témoins
-    =========================== -->
+    =========================== --}}
     <section class="clients pt-40 pb-40 border-bottom">
       <div class="container">
         <div class="row text-center mb-40">
@@ -392,16 +392,16 @@
               <div class="client"><img width="240" height="320" src="{{ asset('assets/images/clients/4.webp') }}" alt="Symbole de gratitude" title="Symbole de gratitude" loading="lazy" decoding="async"></div>
               <div class="client"><img width="240" height="320" src="{{ asset('assets/images/clients/7.webp') }}" alt="Symbole de gratitude" title="Symbole de gratitude" loading="lazy" decoding="async"></div>
               <div class="client"><img width="240" height="320" src="{{ asset('assets/images/clients/8.webp') }}" alt="Symbole de gratitude" title="Symbole de gratitude" loading="lazy" decoding="async"></div>
-            </div><!-- /.carousel -->
-          </div><!-- /.col-xl-8 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.clients -->
+            </div>{{-- /.carousel --}}
+          </div>{{-- /.col-xl-8 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.clients --}}
 
 
-    <!-- ========================
+    {{-- ========================
       Blog Grid - Nos Actualités
-    ========================= -->
+    ========================= --}}
     @if($latestPosts->isNotEmpty())
     <section class="blog-layout2" aria-labelledby="home-news-title">
       <div class="container">
@@ -410,8 +410,8 @@
             <div class="heading-layout2">
               <h2 class="heading-title mb-50" id="home-news-title">Nos Dernières Actualités et Réflexions</h2>
             </div>
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
+          </div>{{-- /.col-12 --}}
+        </div>{{-- /.row --}}
         <div class="row">
           @php($featured = $latestPosts->first())
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-7">
@@ -426,9 +426,9 @@
                 <div class="post-meta d-flex align-items-center mt-0">
                   <time class="post-meta-date" datetime="{{ ($featured->published_at ?? $featured->created_at)->toDateString() }}">{{ ($featured->published_at ?? $featured->created_at)->translatedFormat('j F Y') }}</time>
                 </div>
-              </div><!-- /.post-body -->
-            </article><!-- /.post-item -->
-          </div><!-- /.col-xl-7 -->
+              </div>{{-- /.post-body --}}
+            </article>{{-- /.post-item --}}
+          </div>{{-- /.col-xl-7 --}}
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-5">
             <div class="posts-wrap">
               @foreach($latestPosts->skip(1) as $post)
@@ -446,11 +446,11 @@
                 <span>Voir toutes les actualités</span>
                 <i class="icon-arrow-right-up rotate-right-45" aria-hidden="true"></i>
               </a>
-            </div><!-- /.posts-wrap -->
-          </div><!-- /.col-xl-5 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.blog-Grid -->
+            </div>{{-- /.posts-wrap --}}
+          </div>{{-- /.col-xl-5 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.blog-Grid --}}
     @endif
 
 

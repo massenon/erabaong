@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/1.webp') }}" alt="Un chemin s'ouvrant vers la lumière" title="Un chemin s'ouvrant vers la lumière"></div>
       <div class="container">
@@ -32,14 +32,14 @@
                 <li class="breadcrumb-item active" aria-current="page">Notre Mission</li>
               </ol>
             </nav>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.page-title -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.page-title --}}
 
-    <!-- ========================
+    {{-- ========================
       About Layout 1 - Le Coeur de la Mission
-    =========================== -->
+    =========================== --}}
     <section class="banner-layout7 section-with-space-end pt-140 pb-0">
       <div class="container-fluid">
         <div class="row">
@@ -59,15 +59,15 @@
                     <h4 class="feature-title mb-0">Prouver que nul n'est voué à l'échec.</h4>
                   </li>
                 </ul>
-              </div><!-- /.banner-statistics -->
-            </div><!-- /.banner-img -->
-          </div><!-- /.col-xl-6 -->
+              </div>{{-- /.banner-statistics --}}
+            </div>{{-- /.banner-img --}}
+          </div>{{-- /.col-xl-6 --}}
           <div class="col-sm-12 col-md-12 col-lg-5 col-xl-6 order-1 order-xl-2">
             <div class="heading heading-layout2 mb-50">
               <p class="heading-subtitle">Le Royaume d'Amour, de Bonheur et d'Abondance</p>
               <h2 class="heading-title">Accompagner chaque âme sur le chemin de son succès, telle est notre
                 raison d'être.</h2>
-            </div><!-- /.heading-layout2 -->
+            </div>{{-- /.heading-layout2 --}}
             <div class="banner-text">
               <div class="banner-text-inner">
                 <p class="color-primary-200 fw-bold">Mahou-Adimoula, le créateur suprême, a montré le vrai chemin par son
@@ -84,14 +84,14 @@
                 </a>
               </div>
             </div>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.Banner Layout 7 -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.Banner Layout 7 --}}
 
-    <!-- ========================
+    {{-- ========================
         Services Layout 2 - Le Hub de Découverte
-    =========================== -->
+    =========================== --}}
     <section class="services-layout2 services-carousel py-130 bg-overlay bg-overlay-primary-gradient">
       <div class="bg-img"><img width="1600" height="1099" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/1.webp') }}" alt="Fond spirituel abstrait" title="Fond spirituel abstrait"></div>
       <div class="container">
@@ -135,10 +135,10 @@
                 </div>
               </div>
 
-            </div><!-- /.carousel -->
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.Services Layout 2 -->
+            </div>{{-- /.carousel --}}
+          </div>{{-- /.col-12 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.Services Layout 2 --}}
 
 @endsection

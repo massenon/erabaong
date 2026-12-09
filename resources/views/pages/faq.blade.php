@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay bg-parallax">
       <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Un ciel clair et serein" title="Un ciel clair et serein"></div>
       <div class="container">
@@ -31,19 +31,19 @@
                 <li class="breadcrumb-item active" aria-current="page">FAQ</li>
               </ol>
             </nav>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
       <div class="curve-top-shape">
         <svg class="curve-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
           <path class="curve-path" d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z"></path>
         </svg>
-      </div><!-- /.curve -->
-    </section><!-- /.page-title -->
+      </div>{{-- /.curve --}}
+    </section>{{-- /.page-title --}}
 
-    <!-- ======================
+    {{-- ======================
        FAQ - Catégorie 1
-    ========================= -->
+    ========================= --}}
     <section class="faq pt-90 pb-0">
       <div class="container">
         <div class="row">
@@ -86,9 +86,9 @@
       </div>
     </section>
 
-    <!-- ======================
+    {{-- ======================
        FAQ - Catégorie 2
-    ========================= -->
+    ========================= --}}
     <section class="faq pt-90 pb-0">
       <div class="container">
         <div class="row">
@@ -125,9 +125,9 @@
       </div>
     </section>
 
-    <!-- ======================
+    {{-- ======================
        FAQ - Catégorie 3
-    ========================= -->
+    ========================= --}}
     <section class="faq pt-90">
       <div class="container">
         <div class="row">

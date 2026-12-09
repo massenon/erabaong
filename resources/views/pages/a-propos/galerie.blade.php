@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/6.jpg') }}" alt="Magnifique photo du Sanctuaire au coucher du soleil" title="Magnifique photo du Sanctuaire au coucher du soleil"></div>
       <div class="container">
@@ -28,9 +28,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
      gallery 
-    =========================== -->
+    =========================== --}}
     <section class="gallery pt-130 pb-90">
       <div class="container">
         

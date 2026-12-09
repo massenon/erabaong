@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1600" height="577" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/9.webp') }}" alt="Symboles anciens gravés dans la pierre" title="Symboles anciens gravés dans la pierre"></div>
       <div class="container">

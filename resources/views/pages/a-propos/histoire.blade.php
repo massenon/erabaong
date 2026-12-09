@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1600" height="1200" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/2.webp') }}" alt="Un chemin long et sinueux dans un paysage aride" title="Un chemin long et sinueux dans un paysage aride"></div>
       <div class="container">
@@ -37,9 +37,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
      work-process : Le Récit Chronologique
-    =========================== -->
+    =========================== --}}
     <section class="work-process-layout1 pt-130 pb-130">
       <div class="container">
         <div class="row">
@@ -122,9 +122,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
       Banner Layout 3 - La Vision qui en découle
-    =========================== -->
+    =========================== --}}
     <section class="banner-layout3 py-0">
       <div class="row row-gutter-0 align-items-center bg-primary-300">
         <div class="col-sm-12 col-md-12 col-lg-6 d-flex flex-column banner-text-col flex-column">

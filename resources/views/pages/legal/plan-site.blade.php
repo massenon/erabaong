@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/6.jpg') }}" alt="Fond abstrait pour page légale" title="Fond abstrait pour page légale"></div>
       <div class="container">
@@ -25,9 +25,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
        Contenu de la page
-    =========================== -->
+    =========================== --}}
     <section class="pb-80">
       <div class="container">
         <div class="row">

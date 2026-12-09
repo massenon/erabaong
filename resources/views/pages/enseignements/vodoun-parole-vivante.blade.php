@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
    <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/7.webp') }}" alt="Feu sacré lors d'une cérémonie nocturne" title="Feu sacré lors d'une cérémonie nocturne"></div>
       <div class="container">

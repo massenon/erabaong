@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA" title="Portrait du Guide Spirituel Edomahoussi, fondateur de ERABA"></div>
       <div class="container">
@@ -31,14 +31,14 @@
                 <li class="breadcrumb-item active" aria-current="page">Le Guide Edomahoussi</li>
               </ol>
             </nav>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.page-title -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.page-title --}}
 
-    <!-- ========================
+    {{-- ========================
     Awards - Section transformée en "Les Facettes du Guide"
-    ========================== -->
+    ========================== --}}
     <section class="awards">
       <div class="container">
         <div class="row">
@@ -46,11 +46,11 @@
             <div class="heading-layout2 text-center px-xl-4 mb-50">
               <p class="heading-subtitle">Le Vaisseau d'une Mission Sacrée</p>
               <h2 class="heading-title">Découvrez les facettes de l'homme qui incarne la vision et la sagesse d'ERABA.</h2>
-            </div><!-- /heading -->
-          </div><!-- /.col-lg-8 -->
-        </div><!-- /.row -->
+            </div>{{-- /heading --}}
+          </div>{{-- /.col-lg-8 --}}
+        </div>{{-- /.row --}}
         <div class="row">
-          <!-- Facette #1 : Le Messager -->
+          {{-- Facette #1 : Le Messager --}}
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="certificate text-center">
               <div class="certificate-body">
@@ -59,7 +59,7 @@
               </div>
             </div>
           </div>
-          <!-- Facette #2 : Le Gardien -->
+          {{-- Facette #2 : Le Gardien --}}
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="certificate text-center">
               <div class="certificate-body">
@@ -68,7 +68,7 @@
               </div>
             </div>
           </div>
-          <!-- Facette #3 : Le Bâtisseur -->
+          {{-- Facette #3 : Le Bâtisseur --}}
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="certificate text-center">
               <div class="certificate-body">
@@ -81,9 +81,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
       Banner Layout 4 - La Philosophie du Guide
-    =========================== -->
+    =========================== --}}
     <section class="banner-layout4 py-0">
       <div class="container-fluid px-0">
         <div class="row row-gutter-0 align-items-center bg-primary-300">
@@ -95,7 +95,7 @@
                   <h2 class="heading-title mb-30">Ses Croyances Fondamentales</h2>
                   <p class="heading-desc">Le Guide Edomahoussi est la preuve vivante des enseignements qu'il transmet. Sa philosophie, née de son expérience, est un guide pratique pour la transformation personnelle.</p>
                 </div>
-              </div><!-- /.banner-text -->
+              </div>{{-- /.banner-text --}}
               <div class="accordion accordion-light" id="accordion1">
                 <div class="accordion-item opened">
                   <div class="accordion-header"><h3 class="accordion-heading"><button type="button" class="accordion-title" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">Sur la Souffrance</button></h3></div>
@@ -115,9 +115,9 @@
                     <div class="accordion-body"><p>Chaque être a une mission. La découvrir et l'accepter est la clé pour libérer son plein potentiel et contribuer au bien de l'humanité, tout en recevant les bénédictions qui en découlent.</p></div>
                   </div>
                 </div>
-              </div><!-- /.accordion -->
+              </div>{{-- /.accordion --}}
             </div>
-          </div><!-- /.col-xl-6 -->
+          </div>{{-- /.col-xl-6 --}}
           <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6">
             <div class="banner-img">
               <img width="548" height="599" src="{{ asset('assets/images/banners/4.webp') }}" alt="Le Guide Edomahoussi en posture de méditation ou d'enseignement" class="w-100" title="Le Guide Edomahoussi en posture de méditation ou d'enseignement" loading="lazy" decoding="async">
@@ -126,10 +126,10 @@
                 <p class="statistics-desc">
                   - Edomahoussi, 5ème Guide de SOCLOGBO.
                 </p>
-              </div><!-- /.banner-statistics -->
-            </div><!-- /.banner-img -->
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.row -->
-    </section><!-- /.Banner Layout 4 -->
+              </div>{{-- /.banner-statistics --}}
+            </div>{{-- /.banner-img --}}
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.row --}}
+    </section>{{-- /.Banner Layout 4 --}}
 @endsection

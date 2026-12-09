@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/11.webp') }}" alt="Une porte s'ouvrant sur un chemin lumineux" title="Une porte s'ouvrant sur un chemin lumineux"></div>
       <div class="container">
@@ -22,10 +22,10 @@
                 <li class="breadcrumb-item active" aria-current="page">Devenir Initié</li>
               </ol>
             </nav>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.page-title -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.page-title --}}
 
     <section>
       <div class="container">
@@ -44,10 +44,10 @@
                     <li><strong>Comment commencer ?</strong> Simplement en faisant le premier pas. Remplissez ce formulaire et un guide vous contactera.</li>
                   </ul>
                   <a href="{{ route('contact') }}" class="btn btn-white-style2 mt-30 btn-block"><span>Poser une autre question</span><i class="icon-arrow-right-up"></i></a>
-                </div><!-- /.widget-content -->
-              </div><!-- /.widget-banner -->
-            </div><!-- /.sidebar -->
-          </div><!-- /.col-lg-4 -->
+                </div>{{-- /.widget-content --}}
+              </div>{{-- /.widget-banner --}}
+            </div>{{-- /.sidebar --}}
+          </div>{{-- /.col-lg-4 --}}
           <div class="col-sm-12 col-md-12 col-lg-8">
             <div class="contact-panel">
 

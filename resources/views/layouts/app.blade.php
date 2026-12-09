@@ -38,25 +38,25 @@
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <div class="wrapper">
 
-    <!-- =========================
+    {{-- =========================
         Header
-    =========================== -->
+    =========================== --}}
     @include('layouts.partials.header')
-    <!-- /.Header -->
+    {{-- /.Header --}}
 
-    <!-- Contenu principal de la page -->
+    {{-- Contenu principal de la page --}}
     <main id="contenu" tabindex="-1">
         @yield('content')
         @include('layouts.partials.related-links')
     </main>
 
-    <!-- ========================
+    {{-- ========================
       Footer
-    ========================== -->
+    ========================== --}}
     @include('layouts.partials.footer')
-    <!-- /.Footer -->
+    {{-- /.Footer --}}
 
-  </div><!-- /.wrapper -->
+  </div>{{-- /.wrapper --}}
 
   <script src="{{ asset('assets/js/app.min.js') }}?v={{ @filemtime(public_path('assets/js/app.min.js')) }}" nonce="{{ $cspNonce ?? '' }}" defer></script>
   <script src="{{ asset('assets/js/tracking.js') }}" data-track-endpoint="{{ route('track.click') }}" nonce="{{ $cspNonce ?? '' }}" defer></script>

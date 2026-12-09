@@ -31,9 +31,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1600" height="492" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/13.webp') }}" alt="Page d'actualités" title="Page d'actualités"></div>
       <div class="container">
@@ -52,9 +52,9 @@
       </div>
     </section>
 
-    <!-- ======================
+    {{-- ======================
       Blog Single
-    ========================= -->
+    ========================= --}}
     <section class="blog blog-single pt-120 pb-80">
       <div class="container">
         <div class="row">
@@ -64,21 +64,21 @@
                 @if($post->image)
                     <img src="{{ asset('storage/' . $post->image) }}" alt="{{ $post->title }}" loading="lazy" title="{{ $post->title }}">
                 @endif
-              </div><!-- /.post-img -->
+              </div>{{-- /.post-img --}}
               <div class="post-body">
                 <div class="post-meta d-flex align-items-center mb-20">
                   <div class="post-meta-cat">
                     <a href="#">{{ $post->category->name ?? 'Non classé' }}</a>
-                  </div><!-- /.post-meta-cat -->
+                  </div>{{-- /.post-meta-cat --}}
                   <span class="post-meta-date">{{ $post->created_at->format('d M, Y') }}</span>
                   <a class="post-meta-author" href="#">Par ERABA</a>
-                </div><!-- /.post-meta -->
+                </div>{{-- /.post-meta --}}
                 <h2 class="post-title">{{ $post->title }}</h2>
                 <div class="post-content rich-content">
                     {!! \App\Support\RichText::sanitize($post->content) !!}
-                </div><!-- /.post-content -->
-              </div><!-- /.post-body -->
-            </div><!-- /.post-item -->
+                </div>{{-- /.post-content --}}
+              </div>{{-- /.post-body --}}
+            </div>{{-- /.post-item --}}
             
             <div class="widget-nav d-flex justify-content-between mb-40">
               {{-- Logique pour afficher l'article précédent/suivant (facultatif mais pro) --}}
@@ -108,11 +108,11 @@
               @endif
             </div>
 
-          </div><!-- /.col-lg-8 -->
+          </div>{{-- /.col-lg-8 --}}
           <div class="col-sm-12 col-md-12 col-lg-4">
             <div class="sidebar">
 
-              <!-- Articles Récents -->
+              {{-- Articles Récents --}}
               <div class="widget widget-posts">
                 <h2 class="widget-title hs-4">Articles Récents</h2>
                 <div class="widget-content">
@@ -136,9 +136,9 @@
                   <p>Aucun autre article à afficher.</p>
                   @endforelse
                 </div>
-              </div><!-- /.widget-posts -->
+              </div>{{-- /.widget-posts --}}
 
-              <!-- Catégories -->
+              {{-- Catégories --}}
               @php
                 $categories = \App\Models\Category::withCount('posts')->get();
               @endphp
@@ -151,12 +151,12 @@
                     @endforeach
                   </ul>
                 </div>
-              </div><!-- /.widget-categories -->
+              </div>{{-- /.widget-categories --}}
               
-            </div><!-- /.sidebar -->
-          </div><!-- /.col-lg-4 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.blog Single -->
+            </div>{{-- /.sidebar --}}
+          </div>{{-- /.col-lg-4 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.blog Single --}}
 
 @endsection

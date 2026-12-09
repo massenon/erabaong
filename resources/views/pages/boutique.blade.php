@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Boutique spirituelle ERABA" title="Boutique spirituelle ERABA"></div>
       <div class="container">
@@ -27,9 +27,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
        shop 
-    =========================== -->
+    =========================== --}}
     <section class="shop">
       <div class="container">
         <div class="row">
@@ -48,7 +48,7 @@
             <div class="row">
 
               @forelse ($products as $product)
-              <!-- Produit #{{ $loop->iteration }} -->
+              {{-- Produit #{{ $loop->iteration }} --}}
               <div class="col-sm-6 col-md-4">
                 <div class="product-item">
                   <div class="product-img">
@@ -85,7 +85,7 @@
                 </div>
               @endforelse
 
-            </div><!-- /.row -->
+            </div>{{-- /.row --}}
 
             <div class="row">
               <div class="col-12 text-center">
@@ -94,9 +94,9 @@
                   {{ $products->links() }}
                 </nav>
               </div>
-            </div><!-- /.row -->
+            </div>{{-- /.row --}}
 
-          </div><!-- /.col-lg-9 -->
+          </div>{{-- /.col-lg-9 --}}
 
           <div class="col-sm-12 col-md-4 col-lg-3">
             <div class="sidebar-layout2 has-marign-start">

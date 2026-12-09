@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
         <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Mains tenant avec soin une jeune plante symbolisant le don et la croissance" title="Mains tenant avec soin une jeune plante symbolisant le don et la croissance"></div>
         <div class="container">
@@ -27,9 +27,9 @@
         </div>
     </section>
 
-    <!-- ==========================
+    {{-- ==========================
         contact layout 2 - Transformé en page de don
-    =========================== -->
+    =========================== --}}
     <section class="contact-layout2 bg-overlay bg-overlay-primary-200-gradient pb-0">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/backgrounds/4.webp') }}" alt="bg" title="bg"></div>
       <div class="container">

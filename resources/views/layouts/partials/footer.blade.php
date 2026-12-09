@@ -7,8 +7,8 @@
                         <p class="footer-widget-title h6">À Propos d'ERABA</p>
                         <p class="footer-widget-desc color-gray-400">ERABA est une ONG qui accompagne les hommes sur le chemin de leur succès, en s'appuyant sur la sagesse ancestrale et la parole vivante de Mahou-Adimoula.</p>
                         @include('layouts.partials.social-links')
-                    </div><!-- /.footer-widget-about -->
-                </div><!-- /.col-lg-3 -->
+                    </div>{{-- /.footer-widget-about --}}
+                </div>{{-- /.col-lg-3 --}}
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
                         <p class="footer-widget-title h6">Navigation</p>
@@ -21,7 +21,7 @@
                             </ul>
                         </nav>
                     </div>
-                </div><!-- /.col-lg-2 -->
+                </div>{{-- /.col-lg-2 --}}
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
                         <p class="footer-widget-title h6">Enseignements</p>
@@ -34,7 +34,7 @@
                             </ul>
                         </nav>
                     </div>
-                </div><!-- /.col-lg-2 -->
+                </div>{{-- /.col-lg-2 --}}
                 <div class="col-6 col-lg-2">
                     <div class="footer-widget-nav">
                         <p class="footer-widget-title h6">Liens Utiles</p>
@@ -50,7 +50,7 @@
                         </ul>
                         </nav>
                     </div>
-                </div><!-- /.col-lg-2 -->
+                </div>{{-- /.col-lg-2 --}}
                 <div class="col-6 col-lg-3">
                     <div class="footer-widget-contact">
                         <p class="footer-widget-title h6">Contact Rapide</p>
@@ -91,14 +91,13 @@
                             </div>
                         </form>
                     </div>
-                </div><!-- /.col-lg-3 -->
-            </div><!-- /.row -->
-        </div><!-- /.container -->
-    </div><!-- /.footer-primary -->
+                </div>{{-- /.col-lg-3 --}}
+            </div>{{-- /.row --}}
+        </div>{{-- /.container --}}
+    </div>{{-- /.footer-primary --}}
     <div class="footer-secondary">
         <div class="container">
-            <div class="row">
-                <div class="col-12 d-flex flex-column align-items-center text-center">
+            <div class="d-flex flex-column align-items-center text-center">
                     <button type="button" class="scroll-btn" id="scrollTopBtn"><i class="btn-icon icon-arrow-up-long" aria-hidden="true"></i><span class="btn-text">Retour en Haut</span></button>
                     <nav aria-label="Informations légales">
                         <ul class="list-unstyled footer-copyright-links d-flex flex-wrap justify-content-center">
@@ -113,8 +112,7 @@
                     <div class="copyright-text">
                         <span>© {{ date('Y') }} ERABA, Tous Droits Réservés.</span>
                     </div>
-                </div><!-- /.col-12 -->
-            </div><!-- /.row -->
-        </div><!-- /.container -->
-    </div><!-- /.footer-secondary -->
+                </div>
+        </div>{{-- /.container --}}
+    </div>{{-- /.footer-secondary --}}
 </footer>

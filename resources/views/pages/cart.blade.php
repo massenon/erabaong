@@ -4,9 +4,9 @@
 
 @section('content')
     <h1 class="visually-hidden">Votre panier</h1>
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout5 py-0">
       <div class="breadcrumb-area">
         <div class="container">
@@ -21,9 +21,9 @@
       </div>
     </section>
 
-    <!-- =========================
+    {{-- =========================
 				Shopping Cart
-		=========================== -->
+		=========================== --}}
     <section class="shopping-cart pt-0 pb-100">
       <div class="container">
         <div class="row">

@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="628" height="471" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/5.webp') }}" alt="Communauté d'initiés ERABA partageant un moment de joie" title="Communauté d'initiés ERABA partageant un moment de joie"></div>
       <div class="container">
@@ -32,14 +32,14 @@
                 <li class="breadcrumb-item active" aria-current="page">Témoignages</li>
               </ol>
             </nav>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.page-title -->
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.page-title --}}
 
-    <!-- ========================= 
+    {{-- ========================= 
       Testimonials layout 1
-      =========================  -->
+      =========================  --}}
     <section class="testimonials-layout1 carousel-section pb-0">
       <div class="container">
         <div class="row">
@@ -47,15 +47,15 @@
             <div class="heading-layout2 text-center px-xl-5 mb-50">
               <p class="heading-subtitle">La Preuve par la Transformation</p>
               <h2 class="heading-title">Ils ont fait confiance à ERABA. Leurs vies ont changé.</h2>
-            </div><!-- /heading -->
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
+            </div>{{-- /heading --}}
+          </div>{{-- /.col-xl-6 --}}
+        </div>{{-- /.row --}}
         <div class="row">
           <div class="col-12">
             <div class="slick-carousel"
               data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "arrows": false, "dots": true, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
               
-              <!-- Témoignage #1 -->
+              {{-- Témoignage #1 --}}
               <div class="testimonial-item">
                 <div class="testimonial-rating"><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i></div>
                 <h3 class="testimonial-title">"J'étais perdu dans les difficultés financières. Les 16 principes m'ont ouvert les yeux. Aujourd'hui, mon commerce prospère et j'ai retrouvé la paix intérieure. ERABA m'a sauvé."</h3>
@@ -65,7 +65,7 @@
                 </div>
               </div>
 
-              <!-- Témoignage #2 -->
+              {{-- Témoignage #2 --}}
               <div class="testimonial-item">
                 <div class="testimonial-rating"><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i><i class="fa fa-star active"></i></div>
                 <h3 class="testimonial-title">"Après mon divorce, je pensais ma vie finie. Le rituel à l'étang de SOCLOGBO a été une renaissance. J'ai laissé mon passé derrière moi et j'ai rencontré l'amour à nouveau."</h3>
@@ -75,15 +75,15 @@
                 </div>
               </div>
 
-            </div><!-- /.carousel -->
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.testimonials layout 1 -->
+            </div>{{-- /.carousel --}}
+          </div>{{-- /.col-12 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.testimonials layout 1 --}}
 
-    <!-- ========================
+    {{-- ========================
      Banner Layout 7 - Appel à Témoignage
-    =========================== -->
+    =========================== --}}
     <section id="partager" class="banner-layout7 section-with-space-end pt-140 pb-0">
       <div class="container-fluid">
         <div class="row">

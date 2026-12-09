@@ -5,9 +5,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1600" height="492" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/13.webp') }}" alt="Un livre ancien ouvert sur une table en bois" title="Un livre ancien ouvert sur une table en bois"></div>
       <div class="container">
@@ -26,15 +26,15 @@
       </div>
     </section>
 
-    <!-- ======================
+    {{-- ======================
       Blog Grid
-    ========================= -->
+    ========================= --}}
     <section class="blog-layout1">
       <div class="container">
         <div class="row">
 
             @forelse ($posts as $post)
-            <!-- Article #{{ $loop->iteration }} -->
+            {{-- Article #{{ $loop->iteration }} --}}
             <div class="col-sm-12 col-md-6 col-lg-4">
                 <div class="post-item">
                 <div class="post-img">
@@ -73,7 +73,7 @@
             </div>
             @endforelse
 
-        </div><!-- /.row -->
+        </div>{{-- /.row --}}
 
         <div class="row">
           <div class="col-12 text-center">
@@ -81,10 +81,10 @@
               {{-- Cette ligne va générer les liens de pagination (1, 2, 3...) stylisés par Laravel --}}
               {{ $posts->links() }}
             </nav>
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
+          </div>{{-- /.col-12 --}}
+        </div>{{-- /.row --}}
 
-      </div><!-- /.container -->
-    </section><!-- /.blog Grid -->
+      </div>{{-- /.container --}}
+    </section>{{-- /.blog Grid --}}
 
 @endsection

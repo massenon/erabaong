@@ -29,9 +29,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout1 page-title-light text-center bg-overlay">
       <div class="bg-img"><img width="1280" height="960" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/4.webp') }}" alt="Boutique ERABA" title="Boutique ERABA"></div>
       <div class="container">
@@ -50,9 +50,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
        shop single
-    =========================== -->
+    =========================== --}}
     <section class="shop-single">
       <div class="container">
         <div class="row">
@@ -69,8 +69,8 @@
                     @else
                         <img width="130" height="167" loading="lazy" decoding="async" src="{{ asset('assets/images/products/1.webp') }}" alt="{{ $product->name }}" title="{{ $product->name }}">
                     @endif
-                </div><!-- /.product-img -->
-              </div><!-- /.col-md-5 -->
+                </div>{{-- /.product-img --}}
+              </div>{{-- /.col-md-5 --}}
               <div class="col-sm-12 col-md-7">
                 <div class="product-content">
                   <h2 class="product-title">{{ $product->name }}</h2>
@@ -79,7 +79,7 @@
                   </div>
                   <div class="product-desc">
                     <div class="product-description rich-content">{!! \App\Support\RichText::sanitize($product->description) !!}</div>
-                  </div><!-- /.product-desc -->
+                  </div>{{-- /.product-desc --}}
                   
                   {{-- FORMULAIRE D'AJOUT AU PANIER --}}
                   <form class="product-action-form" action="{{ route('cart.add') }}" method="POST">
@@ -88,23 +88,23 @@
                     <div class="product-quantity d-flex align-items-center mb-30">
                       <label class="mr-20">Quantité:</label>
                       <input type="number" name="quantity" value="1" min="1" class="form-control text-center" aria-label="Quantité" id="product-quantity">
-                    </div><!-- /.product-quantity -->
+                    </div>{{-- /.product-quantity --}}
                     <button type="submit" class="btn btn-primary btn-block">
                       <i class="icon-cart"></i> <span>Ajouter au Panier</span>
                     </button>
-                  </form><!-- /.product-action-form -->
+                  </form>{{-- /.product-action-form --}}
 
                   <div class="product-meta-details">
                     <ul class="list-unstyled mb-0">
                       <li><span>Catégorie :</span> <span>{{ $product->category->name ?? 'Non classé' }}</span></li>
                     </ul>
-                  </div><!-- /.product-meta-details -->
-                </div><!-- /.product-content -->
-              </div><!-- /.col-md-7 -->
-            </div><!-- /.row -->
-          </div><!-- /.col-12 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section><!-- /.shop single -->
+                  </div>{{-- /.product-meta-details --}}
+                </div>{{-- /.product-content --}}
+              </div>{{-- /.col-md-7 --}}
+            </div>{{-- /.row --}}
+          </div>{{-- /.col-12 --}}
+        </div>{{-- /.row --}}
+      </div>{{-- /.container --}}
+    </section>{{-- /.shop single --}}
 
 @endsection

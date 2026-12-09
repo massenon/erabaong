@@ -6,9 +6,9 @@
 
 @section('content')
 
-    <!-- ========================
+    {{-- ========================
        page title 
-    =========================== -->
+    =========================== --}}
     <section class="page-title-layout2 page-title-light bg-overlay">
       <div class="bg-img"><img width="1600" height="707" loading="lazy" decoding="async" src="{{ asset('assets/images/page-titles/8.webp') }}" alt="Un livre de sagesse ancien ouvert" title="Un livre de sagesse ancien ouvert"></div>
       <div class="container">
@@ -31,9 +31,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
         Services Layout 2 - Les Piliers de la Connaissance
-    =========================== -->
+    =========================== --}}
     <section class="services-layout2">
       <div class="container">
         <div class="row">
@@ -45,7 +45,7 @@
           </div>
         </div>
         <div class="row">
-          <!-- Pilier #1 -->
+          {{-- Pilier #1 --}}
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
               <div class="service-img"><img width="800" height="534" src="{{ asset('assets/images/services/5.webp') }}" alt="Symbole des 16 principes" title="Symbole des 16 principes" loading="lazy" decoding="async"></div>
@@ -58,7 +58,7 @@
               </div>
             </div>
           </div>
-          <!-- Pilier #2 -->
+          {{-- Pilier #2 --}}
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
               <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/6.webp') }}" alt="Symbole du Vodoun Sacré" title="Symbole du Vodoun Sacré" loading="lazy" decoding="async"></div>
@@ -71,7 +71,7 @@
               </div>
             </div>
           </div>
-          <!-- Pilier #3 -->
+          {{-- Pilier #3 --}}
           <div class="col-sm-6 col-md-6 col-lg-4">
             <div class="service-item">
               <div class="service-img"><img width="400" height="267" src="{{ asset('assets/images/services/7.webp') }}" alt="Personne épanouie dans un lieu paradisiaque" title="Personne épanouie dans un lieu paradisiaque" loading="lazy" decoding="async"></div>
@@ -88,9 +88,9 @@
       </div>
     </section>
 
-    <!-- ========================
+    {{-- ========================
       Banner Layout 4 - Section Les 16 Principes
-    =========================== -->
+    =========================== --}}
     <section id="les-16-principes" class="banner-layout4 py-0">
       <div class="container-fluid px-0">
         <div class="row row-gutter-0 align-items-center bg-primary-300">
@@ -129,9 +129,9 @@
       </div>
     </section>
 
-    <!-- ========================= 
+    {{-- ========================= 
       Testimonials layout 2 - Section Le Vodoun Sacré
-      =========================  -->
+      =========================  --}}
     <section id="le-vodoun-sacre" class="testimonials-layout2 m-slides-0 overflow-x-hidden">
       <div class="container">
         <div class="row">
@@ -171,9 +171,9 @@
       </div>
     </section>
 
-    <!-- ======================
+    {{-- ======================
      banner map layout 2 - Section Créer son Paradis
-    ========================= -->
+    ========================= --}}
     <section id="creer-son-paradis" class="banner-map-layout2 pt-130 overflow-x-hidden">
       <div class="container">
         <div class="row">

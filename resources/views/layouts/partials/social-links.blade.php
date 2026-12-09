@@ -11,5 +11,5 @@
     @foreach($socials as $name => [$url, $icon])
     <li><a href="{{ $url }}" target="_blank" rel="noopener noreferrer" aria-label="ERABA sur {{ $name }} (nouvel onglet)" title="ERABA sur {{ $name }}"><i class="{{ $icon }}" aria-hidden="true"></i></a></li>
     @endforeach
-</ul><!-- /.social-icons -->
+</ul>{{-- /.social-icons --}}
 @endif
