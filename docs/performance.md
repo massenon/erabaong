@@ -64,6 +64,14 @@ npm i --no-save puppeteer-core esbuild
 node scripts/build-critical-css.mjs http://127.0.0.1:8000
 ```
 
+## Polices : préchargement
+
+`layouts/app.blade.php` précharge les quatre polices de texte **et** les deux polices d'icônes (`icomoon-subset.woff2`,
+`fa-solid-900.woff2`). Sans les polices d'icônes, la première mise en page se fait avec des glyphes sans police, puis est refaite
+à leur arrivée : sur l'accueil (Lighthouse mobile, 14 passes entrelacées) le TBT médian passe de 140 à 89 ms, l'Indice de vitesse de
+1436 à 1328 ms, et le pire score de 86 à 97. Essayé sans gain net, donc non gardé : image du bandeau des pages internes en
+`fetchpriority="high"` sans `loading="lazy"` (LCP -200 ms, score inchangé) ; préchargement de `fa-brands` ; retrait des polices web (pire).
+
 ## Découverte par les agents
 
 `public/.well-known/ard.json` (manifeste ARD, annoncé par `<link rel="ard">`), `public/llms.txt` et `public/robots.txt` décrivent le site aux agents.
